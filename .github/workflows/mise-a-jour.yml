@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "0 6 * * *"   # 7h en hiver, 8h en été (heure suisse)
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+  push:                    # le PC a poussé un nouvel état : on republie seulement la page
+    paths: ["donnees/etat.json"]
 
 permissions:
   contents: write
@@ -29,7 +31,12 @@ jobs:
 
       # Le 2.21 et l'Arsenic se lisent avec un navigateur : on ne l'installe que les jours
       # où il sert (tous les 3 jours, ou si un nouveau spectacle de ces salles apparaît)
+      - name: Republier la page avec l'état envoyé par le PC
+        if: github.event_name == 'push'
+        run: python lancer.py --page-seulement
+
       - name: Faut-il le navigateur aujourd'hui ?
+        if: github.event_name != 'push'
         id: nav
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
@@ -50,18 +57,20 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Lire les sites, alerter, générer la page
+        if: github.event_name != 'push'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TZ: Europe/Zurich
         run: python lancer.py
 
       - name: Garder l'état pour demain
+        if: github.event_name != 'push'
         run: |
           git config user.name "spectacles-bot"
           git config user.email "spectacles-bot@users.noreply.github.com"
           git add donnees/etat.json
           git diff --cached --quiet || git commit -m "Mise à jour du $(date +%F)"
-          git push
+          git pull --rebase --quiet && git push
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

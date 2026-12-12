@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Passe sur toutes les sources, compare avec l'état précédent, alerte, génère la page.
 
-Usage : ./lancer.py [--sans-alerte]
+Usage : ./lancer.py [--sans-alerte] [--sans-navigateur] [--page-seulement]
 """
 import json
 import os
@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER
-from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur
+from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur, billetteries
 from commun import Representation
 import page
 
@@ -154,6 +154,11 @@ def main():
     cfg = json.loads((ICI / "config.json").read_text())
     # le canal ntfy vaut un mot de passe : sur GitHub il vient d'un secret, pas du dépôt public
     cfg["ntfy_topic"] = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic")
+    if "--page-seulement" in sys.argv:
+        # le PC a poussé un nouvel état : GitHub n'a qu'à refaire la page
+        SORTIE.parent.mkdir(exist_ok=True)
+        SORTIE.write_text(page.generer(charger_etat(), cfg))
+        return
     ancien = charger_etat()
     maintenant = datetime.now()
 
@@ -166,8 +171,17 @@ def main():
             # source en panne : on reprend ses spectacles de la veille pour ne pas
             # les perdre (et ne pas les re-signaler comme nouveaux demain)
             if ancien:
-                spectacles += [Spectacle.depuis_dict(d["donnees"]) for d in ancien["spectacles"].values()
-                               if d["donnees"]["source"] == nom]
+                repris = [Spectacle.depuis_dict(d["donnees"]) for d in ancien["spectacles"].values()
+                          if d["donnees"]["source"] == nom]
+                # l'agenda bloque les serveurs de GitHub : on relit quand même les places
+                # directement sur les billetteries déjà connues
+                for s in repris:
+                    if nom == "leprogramme":
+                        try:
+                            billetteries.rafraichir(s)
+                        except Exception:
+                            pass
+                spectacles += repris
 
     spectacles = [s for s in sans_doublons(spectacles) if pour_nous(s, cfg)]
     cache_navigateur = avec_navigateur(spectacles, ancien, cfg, maintenant)

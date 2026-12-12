@@ -6,7 +6,11 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
 - `./lancer.py` : passe sur les sources, met à jour `donnees/etat.json`, génère `site/index.html`, envoie les alertes.
   `--sans-alerte` pour tester sans notifier.
 - `config.json` : tranche d'âge, villes retenues pour l'agenda, mots exclus (bébé…), canal ntfy, notifications bureau.
-- Timer systemd utilisateur `spectacles-lausanne.timer` : tous les jours vers 8h (rattrapé au démarrage si le PC était éteint).
+- Deux mises à jour quotidiennes qui partagent `donnees/etat.json` (donc pas d'alerte en double) :
+  - GitHub Actions vers 7h (`.github/workflows/mise-a-jour.yml`), publie https://bloodinugami.github.io/spectacles-lausanne/ ;
+    leprogramme.ch bloque les serveurs de GitHub : l'agenda y est repris de l'état, places relues sur les billetteries.
+  - Le PC vers 8h : timer systemd `spectacles-lausanne.timer` → `synchroniser.sh` (pull, mise à jour complète, push) ;
+    le push déclenche la republication de la page. Rattrapé au démarrage si le PC était éteint.
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
 - `donnees/alertes.log` : historique des alertes.
 

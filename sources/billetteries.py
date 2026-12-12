@@ -37,6 +37,14 @@ def enrichir(sp):
     if not lien:
         return
     sp.billetterie = lien
+    rafraichir(sp)
+
+
+def rafraichir(sp):
+    """Relit les places sur la billetterie déjà connue (sans repasser par l'agenda)."""
+    lien = sp.billetterie
+    if not lien or "leprogramme.ch" in lien:
+        return
     page = telecharger(lien)
     reps = depuis_schema_org(page, lien) or (depuis_opera(page, lien) if "opera-lausanne.ch" in lien else [])
     if reps:
