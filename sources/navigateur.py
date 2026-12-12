@@ -8,7 +8,7 @@ Si Playwright n'est pas installé, on ne fait rien : les spectacles restent « �
 import re
 from datetime import date, datetime
 
-from commun import Representation, DISPO, COMPLET
+from commun import Representation, politesse, DISPO, COMPLET
 
 MOTIFS = (r"theatre221\.ch/events/", r"arsenic\.ch/(?:en/)?spectacle/")
 MOIS_COURTS = {"janv": 1, "févr": 2, "fevr": 2, "mars": 3, "avr": 4, "mai": 5, "juin": 6, "juil": 7,
@@ -38,6 +38,7 @@ def lire(urls):
         page = navigateur.new_page(locale="fr-CH")
         for url in urls:
             try:
+                politesse(url)   # même délai qu'ailleurs (robots.txt du site, avec marge)
                 page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 if "theatre221.ch" in url:
                     resultats[url] = (deux_vingt_et_un(page, url), tarifs_ticketack(page))

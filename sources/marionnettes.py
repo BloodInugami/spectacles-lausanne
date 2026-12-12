@@ -23,7 +23,9 @@ def date_fr(t):
     return date(int(m.group(3)), MOIS[m.group(2).lower()], int(m.group(1))) if m else None
 
 
-def recuperer():
+def recuperer(a_relire=None, prix_connus=None):
+    """a_relire(clé) -> bool : en passage rapide, on ne relit que les spectacles utiles.
+    prix_connus : {clé: (adulte, enfant)} déjà lus, pour ne pas rouvrir chaque fiche."""
     accueil = telecharger(SITE)
     billetterie = telecharger(MAPADO + "/")
     evenements = {}
@@ -54,11 +56,15 @@ def recuperer():
             duree=duree.group(0) if duree else "",
             image=image[-1] if image else "",
         )
+        if a_relire and not a_relire(sp.cle):
+            continue
         lien = evenements.get(normaliser(titre))
         if lien:
             sp.billetterie = lien
             sp.representations = dates_mapado(lien)
-        if sp.url != SITE:
+        if prix_connus and sp.cle in prix_connus:
+            sp.prix_adulte, sp.prix_enfant = prix_connus[sp.cle]
+        elif sp.url != SITE:
             sp.prix_adulte, sp.prix_enfant = prix_fiche(sp.url)
         resultats.append(sp)
     return resultats

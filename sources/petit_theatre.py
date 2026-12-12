@@ -16,7 +16,8 @@ NOM = "Petit Théâtre"
 BASE = "https://lepetittheatre.ch"
 
 
-def recuperer():
+def recuperer(a_relire=None):
+    """a_relire(clé) -> bool : en passage rapide, on ne relit que les fiches utiles."""
     prog = telecharger(f"{BASE}/programme/")
     # On s'arrête aux « Saisons passées » pour ne garder que la saison en cours
     prog = prog.split("Saisons passées")[0]
@@ -31,6 +32,8 @@ def recuperer():
             prix.setdefault(m.group(1), float(special.group(1)) if special else 15.0)
     spectacles = []
     for slug in slugs:
+        if a_relire and not a_relire(f"petit-theatre:{slug}"):
+            continue
         sp = lire_fiche(slug)
         sp.prix_adulte = sp.prix_enfant = prix.get(slug, 15.0)
         spectacles.append(sp)

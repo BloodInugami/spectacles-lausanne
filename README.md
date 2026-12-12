@@ -12,7 +12,17 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
   - Le PC vers 8h : timer systemd `spectacles-lausanne.timer` → `synchroniser.sh` (pull, mise à jour complète, push) ;
     le push déclenche la republication de la page. Rattrapé au démarrage si le PC était éteint.
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
+- Passage rapide (`--rapide`) chaque heure ~7h-22h chez GitHub : seulement le Petit Théâtre et les Marionnettes,
+  et seulement les spectacles retenus ou nouveaux ; le reste vient du dernier passage complet.
+  L'état n'est réécrit (et commité) que s'il a vraiment changé.
 - `donnees/alertes.log` : historique des alertes.
+
+## Politesse envers les sites
+
+- `robots.txt` respecté (chemins interdits, `Crawl-delay` × 1,5 ; 3 s minimum entre deux pages d'un même site).
+- Au premier refus (401/403/429), on ne retourne plus sur ce site jusqu'au passage suivant ; la page garde les données d'avant.
+- Identification honnête (User-Agent avec l'adresse du dépôt), départ des passages horaires décalé au hasard.
+- Pas de contournement : pas de faux navigateur, pas de changement d'IP. leprogramme.ch bloque GitHub, il est lu depuis le PC.
 
 ## Alertes (ntfy)
 

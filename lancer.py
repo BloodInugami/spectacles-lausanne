@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Passe sur toutes les sources, compare avec l'état précédent, alerte, génère la page.
 
-Usage : ./lancer.py [--sans-alerte] [--sans-navigateur] [--page-seulement]
+Usage : ./lancer.py [--rapide] [--sans-alerte] [--sans-navigateur] [--page-seulement]
 """
 import json
 import os
@@ -23,12 +23,21 @@ import page
 ICI = Path(__file__).resolve().parent
 # Lecteurs dédiés d'abord (ils connaissent les places), l'agenda en dernier comme filet
 SOURCES = {
-    "petit-theatre": lambda cfg: petit_theatre.recuperer(),
-    "marionnettes": lambda cfg: marionnettes.recuperer(),
-    "vidy": lambda cfg: vidy.recuperer(),
-    "leprogramme": lambda cfg: leprogramme.recuperer(cfg["villes"]),
-    "cinemas": lambda cfg: cinemas.recuperer(),
+    "petit-theatre": lambda cfg, ctx: petit_theatre.recuperer(ctx["a_relire"]),
+    "marionnettes": lambda cfg, ctx: marionnettes.recuperer(ctx["a_relire"], ctx["prix_connus"]),
+    "vidy": lambda cfg, ctx: vidy.recuperer(),
+    "leprogramme": lambda cfg, ctx: leprogramme.recuperer(cfg["villes"]),
+    "cinemas": lambda cfg, ctx: cinemas.recuperer(),
 }
+# Passage rapide (toutes les heures en journée) : seulement les sources où les places bougent vite
+# et sont publiées précisément ; les autres sont reprises du dernier passage complet
+RAPIDES = ("petit-theatre", "marionnettes")
+# Une source peut produire des spectacles sous plusieurs noms (un par cinéma)
+PRODUITS = {"cinemas": ("cityclub", "cinematheque", "cinerive")}
+
+
+def de_la_source(s, nom):
+    return s.source in PRODUITS.get(nom, (nom,))
 # Salles déjà suivies par un lecteur dédié : on ignore leurs entrées dans l'agenda
 SALLES_SUIVIES = ("petit theatre", "marionnettes de lausanne", "vidy")
 ETAT = ICI / "donnees" / "etat.json"
@@ -63,13 +72,13 @@ def sans_doublons(spectacles):
     return garder
 
 
-def avec_navigateur(spectacles, ancien, cfg, maintenant):
+def avec_navigateur(spectacles, ancien, cfg, maintenant, lire=True):
     """Places du 2.21 et de l'Arsenic : lues au navigateur tous les N jours, sinon reprises du cache."""
     cache = (ancien or {}).get("navigateur", {"maj": None, "resultats": {}})
     urls = sorted({s.billetterie for s in spectacles if navigateur.concerne(s.billetterie)})
     nouvelles = [u for u in urls if u not in cache["resultats"]]
     age = (maintenant - datetime.fromisoformat(cache["maj"])).days if cache["maj"] else None
-    if urls and (age is None or age >= cfg.get("navigateur_tous_les_n_jours", 3) or nouvelles) \
+    if lire and urls and (age is None or age >= cfg.get("navigateur_tous_les_n_jours", 3) or nouvelles) \
             and navigateur.disponible() and "--sans-navigateur" not in sys.argv:
         lus = navigateur.lire(urls)
         cache = {"maj": maintenant.isoformat(timespec="minutes"),
@@ -188,18 +197,31 @@ def main():
         return
     ancien = charger_etat()
     maintenant = datetime.now()
+    rapide = "--rapide" in sys.argv and ancien is not None
+    anciens = {} if ancien is None else {k: Spectacle.depuis_dict(v["donnees"]) for k, v in ancien["spectacles"].items()}
+    vus_avant = set((ancien or {}).get("vus", []))
+    ctx = {
+        # en passage rapide : les spectacles retenus, et ceux jamais vus (nouveautés)
+        "a_relire": (lambda cle: cle in anciens or cle not in vus_avant) if rapide else None,
+        "prix_connus": {k: (s.prix_adulte, s.prix_enfant) for k, s in anciens.items()
+                        if s.prix_adulte is not None} if rapide else None,
+    }
 
     spectacles, erreurs = [], {}
     for nom, module in SOURCES.items():
+        if rapide and nom not in RAPIDES:
+            spectacles += [s for s in anciens.values() if de_la_source(s, nom)]
+            if nom in ancien.get("erreurs", {}):
+                erreurs[nom] = ancien["erreurs"][nom]
+            continue
         try:
-            spectacles += module(cfg)
+            spectacles += module(cfg, ctx)
         except Exception:
             erreurs[nom] = traceback.format_exc(limit=3)
             # source en panne : on reprend ses spectacles de la veille pour ne pas
             # les perdre (et ne pas les re-signaler comme nouveaux demain)
             if ancien:
-                repris = [Spectacle.depuis_dict(d["donnees"]) for d in ancien["spectacles"].values()
-                          if d["donnees"]["source"] == nom]
+                repris = [s for s in anciens.values() if de_la_source(s, nom)]
                 # l'agenda bloque les serveurs de GitHub : on relit quand même les places
                 # directement sur les billetteries déjà connues
                 for s in repris:
@@ -210,8 +232,9 @@ def main():
                             pass
                 spectacles += repris
 
+    vus = sorted(vus_avant | {s.cle for s in spectacles})   # y compris les spectacles écartés (âge…)
     spectacles = [s for s in sans_doublons(spectacles) if pour_nous(s, cfg)]
-    cache_navigateur = avec_navigateur(spectacles, ancien, cfg, maintenant)
+    cache_navigateur = avec_navigateur(spectacles, ancien, cfg, maintenant, lire=not rapide)
     spectacles = [s for s in spectacles if s.statut() != PASSE]
 
     liberees, nouvelles_liberations = liberations(ancien, spectacles, maintenant)
@@ -222,18 +245,23 @@ def main():
     premiers = {} if ancien is None else {k: v.get("premier_vu") for k, v in ancien["spectacles"].items()}
     etat = {
         "maj": maintenant.isoformat(timespec="minutes"),
+        "vus": vus,
         "erreurs": erreurs,
         "navigateur": cache_navigateur,
         "liberations": liberees,
         "spectacles": {s.cle: {"statut": s.statut(), "premier_vu": premiers.get(s.cle) or maintenant.date().isoformat(),
                                "donnees": s.vers_dict()} for s in spectacles},
     }
-    ETAT.parent.mkdir(exist_ok=True)
-    ETAT.write_text(json_dump(etat))
+    # rien de neuf à part l'heure : on garde l'ancien fichier (pas de commit inutile chaque heure)
+    if ancien is not None and {**etat, "maj": None} == {**ancien, "maj": None}:
+        etat["maj"] = ancien["maj"]
+    else:
+        ETAT.parent.mkdir(exist_ok=True)
+        ETAT.write_text(json_dump(etat))
     SORTIE.parent.mkdir(exist_ok=True)
-    SORTIE.write_text(page.generer(etat, cfg))
+    SORTIE.write_text(page.generer(etat, cfg, verifie=maintenant))
 
-    print(f"{len(spectacles)} spectacles, {sum(s.statut() == OUVERT for s in spectacles)} avec des places, "
+    print(f"{'Passage rapide : ' if rapide else ''}{len(spectacles)} spectacles, {sum(s.statut() == OUVERT for s in spectacles)} avec des places, "
           f"{len(alertes)} alerte(s), sources en panne : {', '.join(erreurs) or 'aucune'}")
     for nom, tb in erreurs.items():
         print(f"--- {nom}\n{tb}", file=sys.stderr)

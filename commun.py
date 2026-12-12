@@ -4,11 +4,24 @@ import json
 import re
 import time
 import unicodedata
+import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass, field, asdict
 from datetime import datetime
 
-UA = "Mozilla/5.0 (X11; Linux x86_64) spectacles-lausanne/1.0 (usage personnel)"
+UA = "spectacles-lausanne/1.0 (veille personnelle, une famille ; +https://github.com/BloodInugami/spectacles-lausanne)"
+
+# Politesse envers les sites : on suit leur robots.txt, avec de la marge
+MARGE = 1.5            # Crawl-delay demandé × 1,5
+DELAI_MINIMUM = 3.0    # secondes entre deux pages d'un même site, même sans consigne
+_robots = {}           # domaine -> (délai, [chemins interdits])
+_dernier_acces = {}    # domaine -> instant de la dernière requête
+_en_retrait = set()    # domaines qui ont refusé (403/429) : on n'y retourne pas avant le prochain passage
+
+
+class SiteEnRetrait(Exception):
+    """Le site a refusé ou interdit l'accès : on le laisse tranquille."""
 
 # Statut d'une représentation
 DISPO = "dispo"
@@ -24,16 +37,70 @@ PASSE = "passe"            # toutes les dates sont passées
 A_VERIFIER = "a_verifier"  # places inconnues, à vérifier sur le site du lieu
 
 
-def telecharger(url, essais=3):
-    for i in range(essais):
+def _brut(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", errors="replace")
+
+
+def regles(domaine):
+    """(délai à respecter, chemins interdits) d'après le robots.txt du site, section « User-agent: * »."""
+    if domaine not in _robots:
+        delai, interdits = DELAI_MINIMUM, []
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", errors="replace")
+            robots = _brut(f"https://{domaine}/robots.txt")
         except Exception:
-            if i == essais - 1:
-                raise
-            time.sleep(3 * (i + 1))
+            robots = ""
+        pour_tous = False
+        for ligne in robots.splitlines():
+            cle, _, valeur = ligne.split("#")[0].partition(":")
+            cle, valeur = cle.strip().lower(), valeur.strip()
+            if cle == "user-agent":
+                pour_tous = valeur == "*"
+            elif pour_tous and cle == "crawl-delay":
+                try:
+                    delai = max(delai, float(valeur) * MARGE)
+                except ValueError:
+                    pass
+            elif pour_tous and cle == "disallow" and valeur:
+                interdits.append(valeur)
+        _robots[domaine] = (delai, interdits)
+        _dernier_acces[domaine] = time.monotonic()
+    return _robots[domaine]
+
+
+def politesse(url):
+    """À appeler avant chaque page : vérifie robots.txt et attend le délai du site."""
+    morceaux = urllib.parse.urlsplit(url)
+    domaine, chemin = morceaux.netloc, morceaux.path or "/"
+    if domaine in _en_retrait:
+        raise SiteEnRetrait(domaine)
+    delai, interdits = regles(domaine)
+    if any(chemin.startswith(i.rstrip("$*")) for i in interdits):
+        raise SiteEnRetrait(f"{url} interdit par robots.txt")
+    attente = _dernier_acces.get(domaine, 0) + delai - time.monotonic()
+    if attente > 0:
+        time.sleep(attente)
+    _dernier_acces[domaine] = time.monotonic()
+
+
+def telecharger(url):
+    """Télécharge une page poliment : délai du site, et au premier refus on se retire du site."""
+    politesse(url)
+    try:
+        return _brut(url)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 429):
+            _en_retrait.add(urllib.parse.urlsplit(url).netloc)
+            raise SiteEnRetrait(f"{url} : refus {e.code}") from e
+        if e.code < 500:
+            raise
+    except urllib.error.URLError:
+        pass
+    # erreur serveur ou réseau : une seule nouvelle tentative, après une pause
+    time.sleep(30)
+    politesse(url)
+    return _brut(url)
 
 
 def texte(fragment):

@@ -97,7 +97,7 @@ def carte(s, statut, liberees=None):
     </article>"""
 
 
-def generer(etat, cfg):
+def generer(etat, cfg, verifie=None):
     tout = [(Spectacle.depuis_dict(v["donnees"]), v["statut"]) for v in etat["spectacles"].values()]
     spectacles = [(s, st) for s, st in tout if s.genre != "cinema"]
     films = [(s, st) for s, st in tout if s.genre == "cinema" and st != TOUT_COMPLET]
@@ -244,7 +244,7 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
 <body>
 <header>
   <h1>Spectacles enfants à Lausanne</h1>
-  <p class="sous-titre">Pour les {cfg['age_enfant_min']}–{cfg['age_enfant_max']} ans · mis à jour le {maj:%d.%m.%Y à %H:%M}</p>
+  <p class="sous-titre">Pour les {cfg['age_enfant_min']}–{cfg['age_enfant_max']} ans · dernière vérification le {(verifie or maj):%d.%m.%Y à %H:%M}</p>
   {onglets}
   {filtres}
   {pannes}

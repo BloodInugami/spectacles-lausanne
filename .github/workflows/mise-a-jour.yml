@@ -1,8 +1,9 @@
-name: Mise à jour quotidienne
+name: Mise à jour
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # 7h en hiver, 8h en été (heure suisse)
+    - cron: "0 6 * * *"     # passage complet : 7h en hiver, 8h en été (heure suisse)
+    - cron: "23 6-21 * * *" # passage rapide chaque heure, ~7h-22h en hiver (8h-23h en été)
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
   push:                    # le PC a poussé un nouvel état : on republie seulement la page
     paths: ["donnees/etat.json", "page.py"]
@@ -35,8 +36,17 @@ jobs:
         if: github.event_name == 'push'
         run: python lancer.py --page-seulement
 
+      - name: Passage rapide ou complet ?
+        id: mode
+        run: |
+          if [ "${{ github.event.schedule }}" = "23 6-21 * * *" ]; then
+            echo "options=--rapide" >> "$GITHUB_OUTPUT"
+            # départ décalé au hasard (0 à 5 min) pour ne pas arriver pile à l'heure sur les sites
+            sleep $((RANDOM % 300))
+          fi
+
       - name: Faut-il le navigateur aujourd'hui ?
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.mode.outputs.options == ''
         id: nav
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
@@ -61,7 +71,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TZ: Europe/Zurich
-        run: python lancer.py
+        run: python lancer.py ${{ steps.mode.outputs.options }}
 
       - name: Garder l'état pour demain
         if: github.event_name != 'push'
@@ -69,8 +79,9 @@ jobs:
           git config user.name "spectacles-bot"
           git config user.email "spectacles-bot@users.noreply.github.com"
           git add donnees/etat.json
-          git diff --cached --quiet || git commit -m "Mise à jour du $(date +%F)"
-          git pull --rebase --quiet && git push
+          git diff --cached --quiet || git commit -m "Mise à jour du $(date '+%F %H:%M')"
+          # si le PC a poussé entre-temps, sa version l'emporte (lui seul lit l'agenda)
+          git pull --rebase -X ours --quiet && git push
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
