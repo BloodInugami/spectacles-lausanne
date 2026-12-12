@@ -2,20 +2,19 @@
 from datetime import datetime
 from html import escape
 
-from commun import Spectacle, OUVERT, TOUT_COMPLET, BIENTOT, A_VERIFIER, DISPO
+from commun import Spectacle, OUVERT, BIENTOT, A_VERIFIER, DISPO
 
 JOURS = "lun mar mer jeu ven sam dim".split()
 NOMS_SOURCES = {"petit-theatre": "Petit Théâtre", "marionnettes": "Marionnettes", "vidy": "Vidy",
                 "leprogramme": "Autres salles"}
 SECTIONS = [
     (OUVERT, "Places disponibles", "On peut réserver maintenant."),
-    (A_VERIFIER, "Autres salles : places à vérifier",
+    (A_VERIFIER, "Places à vérifier",
      "Repérés dans l'agenda leprogramme.ch, qui n'indique pas les places restantes. Une alerte partira à chaque nouveauté."),
     (BIENTOT, "Bientôt en vente", "Annoncés, billetterie pas encore ouverte : une alerte partira à l'ouverture."),
-    (TOUT_COMPLET, "Complet", "Pour mémoire. Une alerte partira si des places se libèrent."),
 ]
-COURTS = {OUVERT: "✅ Places disponibles", A_VERIFIER: "❔ À vérifier", BIENTOT: "⏳ Bientôt en vente",
-          TOUT_COMPLET: "⛔ Complet"}
+# Les spectacles complets ne sont pas affichés ; ils restent suivis pour l'alerte « places libérées »
+COURTS = {OUVERT: "✅ Places disponibles", A_VERIFIER: "❔ À vérifier", BIENTOT: "⏳ Bientôt en vente"}
 
 
 def date_courte(iso):
@@ -37,10 +36,8 @@ def carte(s, statut):
             detail += f'<p class="note">{len(fut) - len(dispo)} autre(s) date(s) complète(s)</p>'
     elif statut == A_VERIFIER:
         detail = ""
-    elif statut == BIENTOT:
-        detail = f'<p class="note">{escape(s.ouverture or "Date d’ouverture de la billetterie non communiquée")}</p>'
     else:
-        detail = f'<p class="note">{len(fut)} date(s), toutes complètes</p>'
+        detail = f'<p class="note">{escape(s.ouverture or "Date d’ouverture de la billetterie non communiquée")}</p>'
 
     tri = dispo[0].debut if dispo else (fut[0].debut if fut else "9999")
     meta = " · ".join(x for x in [escape(s.lieu), s.age_texte, escape(s.duree)] if x)
@@ -51,7 +48,7 @@ def carte(s, statut):
               if statut == A_VERIFIER else
               f'<a class="lien" href="{escape(s.url)}" target="_blank" rel="noopener">Voir la fiche</a>')
     return f"""
-    <article class="carte {statut}" data-lieu="{escape(s.source)}" data-age="{s.age_min if s.age_min is not None else ''}" data-tri="{tri}">
+    <article class="carte {statut}" data-lieu="{escape(s.lieu)}" data-tri="{tri}">
       {image}
       <div class="corps">
         <h3><a href="{escape(s.url)}" target="_blank" rel="noopener">{escape(s.titre)}</a></h3>
@@ -91,19 +88,14 @@ def generer(etat, cfg):
         f'<button class="puce" data-filtre="statut" data-valeur="{st}" '
         f'aria-pressed="{"true" if st == OUVERT else "false"}">{COURTS[st]} <span>{comptes[st]}</span></button>'
         for st, _, _ in SECTIONS if comptes[st])
-    lieux = sorted({s.source for s, _ in spectacles})
-    puces_lieux = "".join(f'<button class="puce" data-filtre="lieu" data-valeur="{l}" aria-pressed="false">'
-                          f'{NOMS_SOURCES.get(l, l)}</button>' for l in lieux)
-    ages = "".join(f'<option value="{a}">{a} ans</option>'
-                   for a in range(cfg["age_enfant_min"], cfg["age_enfant_max"] + 1))
+    # Filtre par théâtre : liste déroulante (une rangée de boutons prendrait tout l'écran du téléphone)
+    lieux = sorted({s.lieu for s, st in spectacles if st in COURTS}, key=str.lower)
+    options = "".join(f'<option value="{escape(l)}">{escape(l)}</option>' for l in lieux)
     filtres = f"""
   <div class="filtres" role="group" aria-label="Disponibilité">{puces_dispo}</div>
-  <div class="filtres">
-    <label class="age">Âge de l'enfant
-      <select id="age"><option value="">tous</option>{ages}</select>
-    </label>
-    {puces_lieux}
-  </div>
+  <label class="theatre">Théâtre
+    <select id="lieu"><option value="">Tous les théâtres</option>{options}</select>
+  </label>
   <p class="resultat" id="resultat"></p>"""
 
     return f"""<!doctype html>
@@ -132,9 +124,9 @@ h1 {{ font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 0 0 4px; letter-spacing: -0
 .sous-titre {{ color: var(--doux); margin: 0 0 16px; }}
 .filtres {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }}
 .puce span {{ opacity: .7; margin-left: 2px; }}
-.age {{ font-size: .9rem; color: var(--doux); display: flex; align-items: center; gap: 6px; margin-right: 6px; }}
-.age select {{ font: inherit; color: var(--texte); background: var(--carte); border: 1px solid var(--ligne);
-  border-radius: 8px; padding: 5px 8px; }}
+.theatre {{ display: flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; margin: 4px 0; }}
+.theatre select {{ flex: 1; max-width: 320px; font: inherit; font-weight: 400; color: var(--texte);
+  background: var(--carte); border: 1px solid var(--ligne); border-radius: 10px; padding: 7px 10px; }}
 .resultat {{ color: var(--doux); font-size: .88rem; margin: 2px 0 0; }}
 .puce {{ border: 1px solid var(--ligne); background: var(--carte); color: var(--texte);
   padding: 6px 12px; border-radius: 999px; font: inherit; font-size: .9rem; cursor: pointer; }}
@@ -148,7 +140,6 @@ h2 {{ font-size: 1.25rem; margin: 0; display: flex; align-items: center; gap: 8p
 .carte {{ background: var(--carte); border: 1px solid var(--ligne); border-radius: 14px; overflow: hidden;
   display: flex; flex-direction: column; }}
 .carte img, .img-vide {{ width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--gris-fond); display: block; }}
-.carte.complet img {{ filter: grayscale(.8); opacity: .7; }}
 .corps {{ padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; flex: 1; }}
 h3 {{ margin: 0; font-size: 1.08rem; }}
 h3 a {{ color: inherit; text-decoration: none; }}
@@ -177,22 +168,20 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
 <footer>Sources : lepetittheatre.ch, marionnettes-lausanne.ch (billetterie Mapado), vidy.ch, vd.leprogramme.ch (agenda enfants). Vérification une fois par jour.</footer>
 <script>
 const puces = [...document.querySelectorAll('.puce')];
-const age = document.getElementById('age');
-const CLE = 'spectacles-filtres';
+const lieu = document.getElementById('lieu');
 
 function actifs(groupe) {{
   return puces.filter(p => p.dataset.filtre === groupe && p.getAttribute('aria-pressed') === 'true')
               .map(p => p.dataset.valeur);
 }}
 function filtrer() {{
-  const statuts = actifs('statut'), lieux = actifs('lieu'), a = parseFloat(age.value);
+  const statuts = actifs('statut');
   let n = 0;
   document.querySelectorAll('section').forEach(s => {{
     const okStatut = statuts.length === 0 || statuts.includes(s.dataset.statut);
     s.querySelectorAll('.carte').forEach(c => {{
-      const okLieu = lieux.length === 0 || lieux.includes(c.dataset.lieu);
-      const okAge = isNaN(a) || c.dataset.age === '' || parseFloat(c.dataset.age) <= a;
-      const visible = okStatut && okLieu && okAge;
+      const okLieu = lieu.value === '' || c.dataset.lieu === lieu.value;
+      const visible = okStatut && okLieu;
       c.classList.toggle('cache', !visible);
       if (visible) n++;
     }});
@@ -200,26 +189,12 @@ function filtrer() {{
   }});
   document.getElementById('resultat').textContent =
     n === 0 ? 'Aucun spectacle avec ces filtres.' : `${{n}} spectacle${{n > 1 ? 's' : ''}}`;
-  try {{
-    localStorage.setItem(CLE, JSON.stringify({{statuts, lieux, age: age.value}}));
-  }} catch (e) {{}}
 }}
-// on retrouve les filtres de la dernière visite (si le navigateur le permet)
-try {{
-  const f = JSON.parse(localStorage.getItem(CLE) || 'null');
-  if (f) {{
-    puces.forEach(p => {{
-      const liste = p.dataset.filtre === 'statut' ? f.statuts : f.lieux;
-      p.setAttribute('aria-pressed', liste.includes(p.dataset.valeur) ? 'true' : 'false');
-    }});
-    age.value = f.age || '';
-  }}
-}} catch (e) {{}}
 puces.forEach(p => p.addEventListener('click', () => {{
   p.setAttribute('aria-pressed', p.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
   filtrer();
 }}));
-age.addEventListener('change', filtrer);
+lieu.addEventListener('change', filtrer);
 filtrer();
 </script>
 </body>
