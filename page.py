@@ -2,7 +2,7 @@
 from datetime import datetime
 from html import escape
 
-from commun import Spectacle, OUVERT, BIENTOT, A_VERIFIER, DISPO
+from commun import Spectacle, OUVERT, BIENTOT, A_VERIFIER, TOUT_COMPLET, DISPO
 
 JOURS = "lun mar mer jeu ven sam dim".split()
 NOMS_SOURCES = {"petit-theatre": "Petit Théâtre", "marionnettes": "Marionnettes", "vidy": "Vidy",
@@ -12,8 +12,9 @@ SECTIONS = [
     (A_VERIFIER, "Places à vérifier",
      "Repérés dans l'agenda leprogramme.ch, qui n'indique pas les places restantes. Une alerte partira à chaque nouveauté."),
     (BIENTOT, "Bientôt en vente", "Annoncés, billetterie pas encore ouverte : une alerte partira à l'ouverture."),
+    # visible seulement dans l'onglet Favoris : un favori reste affiché même complet
+    (TOUT_COMPLET, "Complet", "Une alerte partira si une date se libère."),
 ]
-# Les spectacles complets ne sont pas affichés ; ils restent suivis pour l'alerte « places libérées »
 COURTS = {OUVERT: "✅ Places disponibles", A_VERIFIER: "❔ À vérifier", BIENTOT: "⏳ Bientôt en vente"}
 
 
@@ -22,20 +23,28 @@ def date_courte(iso):
     return f"{JOURS[d.weekday()]} {d:%d.%m} · {d:%H}h{d:%M}".replace("h00", "h")
 
 
-def carte(s, statut):
+def carte(s, statut, liberees=None):
+    """liberees : {debut: date de détection} des dates de ce spectacle qui se sont libérées."""
+    liberees = liberees or {}
     fut = s.futures()
     dispo = [r for r in fut if r.statut == DISPO]
     if statut == OUVERT:
         pastilles = "".join(
-            f'<a class="date" href="{escape(r.lien or s.billetterie or s.url)}" target="_blank" rel="noopener">'
-            f'{date_courte(r.debut)}'
+            f'<a class="date{" liberee" if r.debut in liberees else ""}" href="{escape(r.lien or s.billetterie or s.url)}" '
+            f'target="_blank" rel="noopener">'
+            f'{"🔓 " if r.debut in liberees else ""}{date_courte(r.debut)}'
             f'{f"<small>{r.places} pl.</small>" if r.places is not None else ("<small>peu</small>" if r.niveau == "low" else "")}'
             f'</a>' for r in dispo)
         detail = f'<div class="dates">{pastilles}</div>'
+        if liberees:
+            quand = ", ".join(sorted({datetime.fromisoformat(d).strftime("%d.%m") for d in liberees.values()}))
+            detail += f'<p class="note">🔓 Date(s) libérée(s), repérée(s) le {quand}</p>'
         if len(dispo) < len(fut):
             detail += f'<p class="note">{len(fut) - len(dispo)} autre(s) date(s) complète(s)</p>'
     elif statut == A_VERIFIER:
         detail = ""
+    elif statut == TOUT_COMPLET:
+        detail = f'<p class="note">{len(fut)} date(s), toutes complètes</p>'
     else:
         detail = f'<p class="note">{escape(s.ouverture or "Date d’ouverture de la billetterie non communiquée")}</p>'
 
@@ -48,8 +57,11 @@ def carte(s, statut):
               if statut == A_VERIFIER else
               f'<a class="lien" href="{escape(s.url)}" target="_blank" rel="noopener">Voir la fiche</a>')
     return f"""
-    <article class="carte {statut}" data-lieu="{escape(s.lieu)}" data-tri="{tri}">
-      {image}
+    <article class="carte {statut}" data-cle="{escape(s.cle)}" data-lieu="{escape(s.lieu)}" data-tri="{tri}">
+      <div class="visuel">
+        {image}
+        <button class="etoile" type="button" aria-pressed="false" aria-label="Ajouter aux favoris">☆</button>
+      </div>
       <div class="corps">
         <h3><a href="{escape(s.url)}" target="_blank" rel="noopener">{escape(s.titre)}</a></h3>
         <p class="meta">{meta}</p>
@@ -63,15 +75,30 @@ def carte(s, statut):
 def generer(etat, cfg):
     spectacles = [(Spectacle.depuis_dict(v["donnees"]), v["statut"]) for v in etat["spectacles"].values()]
     maj = datetime.fromisoformat(etat["maj"])
-    blocs = []
+    par_cle = {}
+    for l in etat.get("liberations", []):
+        par_cle.setdefault(l["cle"], {})[l["debut"]] = l["detecte"]
+
+    def trier(cartes):
+        return sorted(cartes, key=lambda h: h.split('data-tri="')[1][:19])
+
+    # Onglet « Places libérées » : les spectacles dont une date complète s'est libérée
+    lib = [(s, st) for s, st in spectacles if s.cle in par_cle and st == OUVERT]
+    blocs = [f"""
+  <section data-statut="liberees" data-vue="liberees">
+    <h2>Places libérées <span class="compte">{len(lib)}</span></h2>
+    <p class="aide">Des dates qui étaient complètes ont de nouveau des places (marquées 🔓). Elles quittent cette liste
+      si elles redeviennent complètes.</p>
+    <div class="grille">{''.join(trier(carte(s, st, par_cle[s.cle]) for s, st in lib))
+      or '<p class="vide">Aucune place libérée pour le moment. Une alerte partira dès qu’une date complète se libère.</p>'}</div>
+  </section>"""]
     for statut, titre, aide in SECTIONS:
         liste = [(s, st) for s, st in spectacles if st == statut]
         if not liste:
             continue
-        cartes = sorted((carte(s, st) for s, st in liste),
-                        key=lambda h: h.split('data-tri="')[1][:19])
+        cartes = trier(carte(s, st, par_cle.get(s.cle)) for s, st in liste)
         blocs.append(f"""
-  <section data-statut="{statut}">
+  <section data-statut="{statut}" data-vue="{'favoris' if statut == TOUT_COMPLET else 'tous favoris'}">
     <h2>{titre} <span class="compte">{len(liste)}</span></h2>
     <p class="aide">{aide}</p>
     <div class="grille">{''.join(cartes)}</div>
@@ -87,12 +114,18 @@ def generer(etat, cfg):
     puces_dispo = "".join(
         f'<button class="puce" data-filtre="statut" data-valeur="{st}" '
         f'aria-pressed="{"true" if st == OUVERT else "false"}">{COURTS[st]} <span>{comptes[st]}</span></button>'
-        for st, _, _ in SECTIONS if comptes[st])
+        for st, _, _ in SECTIONS if st in COURTS and comptes[st])
     # Filtre par théâtre : liste déroulante (une rangée de boutons prendrait tout l'écran du téléphone)
-    lieux = sorted({s.lieu for s, st in spectacles if st in COURTS}, key=str.lower)
+    lieux = sorted({s.lieu for s, _ in spectacles}, key=str.lower)
     options = "".join(f'<option value="{escape(l)}">{escape(l)}</option>' for l in lieux)
+    onglets = f"""
+  <nav class="onglets">
+    <a href="#" data-onglet="tous">Tous</a>
+    <a href="#favoris" data-onglet="favoris">★ Favoris <span id="nb-favoris"></span></a>
+    <a href="#liberees" data-onglet="liberees">🔓 Libérées <span>{len(lib)}</span></a>
+  </nav>"""
     filtres = f"""
-  <div class="filtres" role="group" aria-label="Disponibilité">{puces_dispo}</div>
+  <div class="filtres" id="filtres-dispo" role="group" aria-label="Disponibilité">{puces_dispo}</div>
   <label class="theatre">Théâtre
     <select id="lieu"><option value="">Tous les théâtres</option>{options}</select>
   </label>
@@ -155,12 +188,26 @@ h3 a {{ color: inherit; text-decoration: none; }}
 .lien {{ margin-top: 10px; color: var(--accent); font-size: .9rem; }}
 footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var(--doux); font-size: .85rem; }}
 .cache {{ display: none !important; }}
+.onglets {{ display: flex; gap: 2px; margin: 0 0 14px; border-bottom: 1px solid var(--ligne); overflow-x: auto;
+  scrollbar-width: none; }}
+.onglets a {{ padding: 8px 10px; color: var(--doux); text-decoration: none; white-space: nowrap; font-weight: 600;
+  border-bottom: 3px solid transparent; margin-bottom: -1px; }}
+.onglets a[aria-current="page"] {{ color: var(--texte); border-bottom-color: var(--accent); }}
+.onglets span {{ font-weight: 400; opacity: .7; }}
+.visuel {{ position: relative; }}
+.etoile {{ position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border-radius: 999px; border: 0;
+  background: rgba(0,0,0,.45); color: #fff; font-size: 1.35rem; line-height: 1; cursor: pointer; }}
+.etoile[aria-pressed="true"] {{ background: #f5b301; color: #2b2622; }}
+.date.liberee {{ background: #fff0c2; color: #6b4a00; font-weight: 600; }}
+.carte.complet img {{ filter: grayscale(.7); opacity: .75; }}
+.vide {{ color: var(--doux); }}
 </style>
 </head>
 <body>
 <header>
   <h1>Spectacles enfants à Lausanne</h1>
   <p class="sous-titre">Pour les {cfg['age_enfant_min']}–{cfg['age_enfant_max']} ans · mis à jour le {maj:%d.%m.%Y à %H:%M}</p>
+  {onglets}
   {filtres}
   {pannes}
 </header>
@@ -169,32 +216,73 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
 <script>
 const puces = [...document.querySelectorAll('.puce')];
 const lieu = document.getElementById('lieu');
+const CLE_FAVORIS = 'spectacles-favoris';
 
+// Favoris : gardés dans ce navigateur (pas de compte sur ce site)
+function lireFavoris() {{
+  try {{ return new Set(JSON.parse(localStorage.getItem(CLE_FAVORIS) || '[]')); }} catch (e) {{ return new Set(); }}
+}}
+let favoris = lireFavoris();
+function ecrireFavoris() {{
+  try {{ localStorage.setItem(CLE_FAVORIS, JSON.stringify([...favoris])); }} catch (e) {{}}
+}}
+
+function vue() {{
+  const h = location.hash.replace('#', '');
+  return h === 'favoris' || h === 'liberees' ? h : 'tous';
+}}
 function actifs(groupe) {{
   return puces.filter(p => p.dataset.filtre === groupe && p.getAttribute('aria-pressed') === 'true')
               .map(p => p.dataset.valeur);
 }}
 function filtrer() {{
-  const statuts = actifs('statut');
+  const v = vue(), statuts = actifs('statut');
+  document.querySelectorAll('.onglets a').forEach(a =>
+    a.dataset.onglet === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.getElementById('filtres-dispo').classList.toggle('cache', v !== 'tous');
+  const n_fav = document.getElementById('nb-favoris');
+  n_fav.textContent = favoris.size ? favoris.size : '';
   let n = 0;
   document.querySelectorAll('section').forEach(s => {{
-    const okStatut = statuts.length === 0 || statuts.includes(s.dataset.statut);
+    const dansVue = s.dataset.vue.split(' ').includes(v);
+    const okStatut = v !== 'tous' || statuts.length === 0 || statuts.includes(s.dataset.statut);
     s.querySelectorAll('.carte').forEach(c => {{
       const okLieu = lieu.value === '' || c.dataset.lieu === lieu.value;
-      const visible = okStatut && okLieu;
+      const okFav = v !== 'favoris' || favoris.has(c.dataset.cle);
+      const visible = dansVue && okStatut && okLieu && okFav;
       c.classList.toggle('cache', !visible);
       if (visible) n++;
     }});
-    s.classList.toggle('cache', !s.querySelector('.carte:not(.cache)'));
+    const compte = s.querySelector('.compte');
+    if (compte) compte.textContent = s.querySelectorAll('.carte:not(.cache)').length;
+    const vide = s.querySelector('.vide');
+    s.classList.toggle('cache', !dansVue || (!vide && !s.querySelector('.carte:not(.cache)')));
   }});
-  document.getElementById('resultat').textContent =
-    n === 0 ? 'Aucun spectacle avec ces filtres.' : `${{n}} spectacle${{n > 1 ? 's' : ''}}`;
+  document.querySelectorAll('.etoile').forEach(b => {{
+    const on = favoris.has(b.closest('.carte').dataset.cle);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.textContent = on ? '★' : '☆';
+    b.setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
+  }});
+  const msg = document.getElementById('resultat');
+  if (v === 'favoris' && favoris.size === 0) msg.textContent = 'Pas encore de favori : touche ☆ sur un spectacle.';
+  else if (v === 'liberees') msg.textContent = '';
+  else msg.textContent = n === 0 ? 'Aucun spectacle avec ces filtres.' : `${{n}} spectacle${{n > 1 ? 's' : ''}}`;
 }}
+document.addEventListener('click', e => {{
+  const b = e.target.closest('.etoile');
+  if (!b) return;
+  const cle = b.closest('.carte').dataset.cle;
+  favoris.has(cle) ? favoris.delete(cle) : favoris.add(cle);
+  ecrireFavoris();
+  filtrer();
+}});
 puces.forEach(p => p.addEventListener('click', () => {{
   p.setAttribute('aria-pressed', p.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
   filtrer();
 }}));
 lieu.addEventListener('change', filtrer);
+window.addEventListener('hashchange', filtrer);
 filtrer();
 </script>
 </body>

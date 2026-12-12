@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER
+from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER, DISPO, COMPLET
 from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur, billetteries
 from commun import Representation
 import page
@@ -90,41 +90,57 @@ def alerte_places(motif, s):
     return (f"{motif} : {s.titre}", f"{s.age_texte} · {s.lieu}\n{dates}", s.billetterie or s.url)
 
 
-def alerte_agenda(motif, s):
-    return (f"{motif} : {s.titre.split(' | ')[0]}", f"{s.age_texte} · {s.lieu}\n{s.periode}", s.url)
+def liberations(ancien, spectacles, maintenant):
+    """Dates qui étaient complètes au passage précédent et ont de nouveau des places.
 
-
-def alertes_pour(ancien, spectacles):
-    """Compare l'état précédent et l'actuel, renvoie une liste de (titre, message, lien).
-
-    Une notification par spectacle, toujours avec un lien : un récapitulatif groupé
-    ne peut pas porter de bouton « Réserver » par spectacle.
+    Renvoie (toutes les libérations encore valables, celles détectées aujourd'hui).
+    Une libération disparaît quand la date redevient complète ou est passée.
     """
-    ouverts = [s for s in spectacles if s.statut() == OUVERT]
-    agenda = [s for s in spectacles if s.statut() == A_VERIFIER]
-    connus = set() if ancien is None else set(ancien["spectacles"])
+    if ancien is None:
+        return [], []
+    avant = {}
+    for cle, v in ancien["spectacles"].items():
+        for r in v["donnees"].get("representations", []):
+            avant[(cle, r["debut"])] = r["statut"]
+    deja = {(l["cle"], l["debut"]): l for l in ancien.get("liberations", [])}
+    toutes, nouvelles = [], []
+    for s in spectacles:
+        for r in s.futures(maintenant):
+            if r.statut != DISPO:
+                continue
+            k = (s.cle, r.debut)
+            if k in deja:
+                toutes.append(deja[k])
+            elif avant.get(k) == COMPLET:
+                l = {"cle": s.cle, "debut": r.debut, "detecte": maintenant.date().isoformat()}
+                toutes.append(l)
+                nouvelles.append(l)
+    return toutes, nouvelles
+
+
+def alertes_pour(ancien, spectacles, nouvelles_liberations=()):
+    """Alertes ntfy, volontairement limitées à deux cas (le reste se consulte sur le site) :
+    - une billetterie qui ouvre (spectacle annoncé qui passe en vente, ou nouveau spectacle déjà en vente) ;
+    - une date complète qui a de nouveau des places.
+    Renvoie une liste de (titre, message, lien), une notification par spectacle.
+    """
+    if ancien is None:
+        return []   # premier passage : tout est déjà sur le site
     alertes = []
-
-    for s in ouverts:
-        avant = None if ancien is None else ancien["spectacles"].get(s.cle, {}).get("statut")
-        if ancien is None:
-            alertes.append(alerte_places("Places dispo", s))
-        elif avant == OUVERT:
+    for s in spectacles:
+        if s.statut() != OUVERT:
             continue
-        elif avant is None:
-            alertes.append(alerte_places("Nouveau spectacle", s))
-        elif avant == BIENTOT:
+        avant = ancien["spectacles"].get(s.cle, {}).get("statut")
+        if avant in (BIENTOT, None):
             alertes.append(alerte_places("Billetterie ouverte", s))
-        elif avant == A_VERIFIER:
-            alertes.append(alerte_places("Places dispo", s))
-        else:
-            alertes.append(alerte_places("Places libérées", s))
 
-    # l'agenda : tout signaler la première fois qu'on le lit, puis seulement les nouveautés
-    premiere_lecture_agenda = not any(k.startswith("leprogramme:") for k in connus)
-    for s in agenda:
-        if s.cle not in connus:
-            alertes.append(alerte_agenda("À vérifier" if premiere_lecture_agenda else "Nouveau spectacle annoncé", s))
+    par_spectacle = {}
+    for l in nouvelles_liberations:
+        par_spectacle.setdefault(l["cle"], []).append(l["debut"])
+    for s in spectacles:
+        if s.cle in par_spectacle:
+            dates = ", ".join(datetime.fromisoformat(d).strftime("%d.%m %Hh%M") for d in sorted(par_spectacle[s.cle]))
+            alertes.append((f"Place libérée : {s.titre}", f"{s.age_texte} · {s.lieu}\n{dates}", s.billetterie or s.url))
     return alertes
 
 
@@ -187,7 +203,8 @@ def main():
     cache_navigateur = avec_navigateur(spectacles, ancien, cfg, maintenant)
     spectacles = [s for s in spectacles if s.statut() != PASSE]
 
-    alertes = alertes_pour(ancien, spectacles)
+    liberees, nouvelles_liberations = liberations(ancien, spectacles, maintenant)
+    alertes = alertes_pour(ancien, spectacles, nouvelles_liberations)
     if "--sans-alerte" not in sys.argv:
         notifier(alertes, cfg)
 
@@ -196,6 +213,7 @@ def main():
         "maj": maintenant.isoformat(timespec="minutes"),
         "erreurs": erreurs,
         "navigateur": cache_navigateur,
+        "liberations": liberees,
         "spectacles": {s.cle: {"statut": s.statut(), "premier_vu": premiers.get(s.cle) or maintenant.date().isoformat(),
                                "donnees": s.vers_dict()} for s in spectacles},
     }

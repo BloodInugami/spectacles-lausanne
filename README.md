@@ -14,11 +14,12 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
 - `donnees/alertes.log` : historique des alertes.
 
-## Alertes
+## Alertes (ntfy)
 
-- Premier passage : récapitulatif de tout ce qui a des places.
-- Ensuite : nouveau spectacle avec des places, ouverture de billetterie, places libérées sur un spectacle complet,
-  nouveau spectacle annoncé dans l'agenda. L'âge recommandé figure dans chaque alerte.
+Volontairement limitées à deux cas, le reste se consulte sur le site :
+- **Billetterie ouverte** : un spectacle annoncé passe en vente, ou un nouveau spectacle apparaît déjà en vente.
+- **Place libérée** : une date qui était complète au passage précédent a de nouveau des places
+  (aussi listée dans l'onglet « Places libérées » du site).
 
 ## Sources (`sources/`)
 
