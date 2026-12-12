@@ -1,8 +1,6 @@
 {
- "maj": "2026-12-12T21:11",
- "erreurs": {
-  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 163, in main\n    spectacles += module(cfg)\n                  ^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg: leprogramme.recuperer(cfg[\"villes\"]),\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
- },
+ "maj": "2026-12-12T21:14",
+ "erreurs": {},
  "navigateur": {
   "maj": "2026-12-12T21:06",
   "resultats": {
