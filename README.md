@@ -1,0 +1,31 @@
+# Spectacles enfants à Lausanne
+
+Recense les spectacles jeune public (4–9 ans, à Lausanne et dans les communes voisines) et alerte quand des places sont disponibles.
+Alertes sur le téléphone via ntfy (canal dans `config.json`).
+
+- `./lancer.py` : passe sur les sources, met à jour `donnees/etat.json`, génère `site/index.html`, envoie les alertes.
+  `--sans-alerte` pour tester sans notifier.
+- `config.json` : tranche d'âge, villes retenues pour l'agenda, mots exclus (bébé…), canal ntfy, notifications bureau.
+- Timer systemd utilisateur `spectacles-lausanne.timer` : tous les jours vers 8h (rattrapé au démarrage si le PC était éteint).
+  `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
+- `donnees/alertes.log` : historique des alertes.
+
+## Alertes
+
+- Premier passage : récapitulatif de tout ce qui a des places.
+- Ensuite : nouveau spectacle avec des places, ouverture de billetterie, places libérées sur un spectacle complet,
+  nouveau spectacle annoncé dans l'agenda. L'âge recommandé figure dans chaque alerte.
+
+## Sources (`sources/`)
+
+| Fichier | Site | Places |
+|---|---|---|
+| `petit_theatre.py` | lepetittheatre.ch | nombre exact (`data-stock` des boutons) |
+| `marionnettes.py` | marionnettes-lausanne.ch + billetterie Mapado | nombre exact (`bookableStock`) |
+| `vidy.py` | vidy.ch (spectacles étiquetés « Jeune public ») | niveau high/low/none/soon |
+| `leprogramme.py` | vd.leprogramme.ch/spectacle-enfants, toutes les autres salles | inconnues (« à vérifier ») |
+
+L'agenda sert de filet : ses entrées déjà couvertes par un lecteur dédié (même salle ou même titre) sont ignorées.
+
+Chaque source expose `recuperer()` qui renvoie une liste de `Spectacle` (voir `commun.py`).
+Si une source plante, ses données de la veille sont conservées et la page affiche un bandeau.

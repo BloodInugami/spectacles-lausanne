@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Passe sur toutes les sources, compare avec l'état précédent, alerte, génère la page.
+
+Usage : ./lancer.py [--sans-alerte]
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import traceback
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER
+from sources import petit_theatre, marionnettes, vidy, leprogramme
+import page
+
+ICI = Path(__file__).resolve().parent
+# Lecteurs dédiés d'abord (ils connaissent les places), l'agenda en dernier comme filet
+SOURCES = {
+    "petit-theatre": lambda cfg: petit_theatre.recuperer(),
+    "marionnettes": lambda cfg: marionnettes.recuperer(),
+    "vidy": lambda cfg: vidy.recuperer(),
+    "leprogramme": lambda cfg: leprogramme.recuperer(cfg["villes"]),
+}
+# Salles déjà suivies par un lecteur dédié : on ignore leurs entrées dans l'agenda
+SALLES_SUIVIES = ("petit theatre", "marionnettes de lausanne", "vidy")
+ETAT = ICI / "donnees" / "etat.json"
+JOURNAL = ICI / "donnees" / "alertes.log"
+SORTIE = ICI / "site" / "index.html"
+
+
+def pour_nous(sp, cfg):
+    """Garde les spectacles adaptés à un enfant entre age_enfant_min et age_enfant_max."""
+    if any(m in sp.titre.lower() for m in cfg.get("mots_exclus", [])):
+        return False
+    if sp.age_min is None:
+        return True   # âge inconnu : on garde, mieux vaut trop que pas assez
+    if sp.age_min > cfg["age_enfant_max"] or sp.age_min < cfg["age_spectacle_min"]:
+        return False
+    return sp.age_max is None or sp.age_max >= cfg["age_enfant_min"]
+
+
+def sans_doublons(spectacles):
+    """Retire de l'agenda ce que les lecteurs dédiés couvrent déjà (même salle ou même titre)."""
+    titres = {normaliser(s.titre) for s in spectacles if s.source != "leprogramme"}
+    garder = []
+    for s in spectacles:
+        if s.source == "leprogramme":
+            salle = s.lieu.lower().replace("é", "e")
+            morceaux = {normaliser(m) for m in s.titre.split("|")} | {normaliser(s.titre.split("(")[0])}
+            if any(x in salle for x in SALLES_SUIVIES) or morceaux & titres:
+                continue
+        garder.append(s)
+    return garder
+
+
+def charger_etat():
+    if ETAT.exists():
+        return json.loads(ETAT.read_text())
+    return None
+
+
+def alerte_places(motif, s):
+    dates = ", ".join(datetime.fromisoformat(r.debut).strftime("%d.%m %Hh%M")
+                      for r in s.futures() if r.statut == "dispo")[:120]
+    return (f"{motif} : {s.titre}", f"{s.age_texte} · {s.lieu}\n{dates}", s.billetterie or s.url)
+
+
+def alerte_agenda(motif, s):
+    return (f"{motif} : {s.titre.split(' | ')[0]}", f"{s.age_texte} · {s.lieu}\n{s.periode}", s.url)
+
+
+def alertes_pour(ancien, spectacles):
+    """Compare l'état précédent et l'actuel, renvoie une liste de (titre, message, lien).
+
+    Une notification par spectacle, toujours avec un lien : un récapitulatif groupé
+    ne peut pas porter de bouton « Réserver » par spectacle.
+    """
+    ouverts = [s for s in spectacles if s.statut() == OUVERT]
+    agenda = [s for s in spectacles if s.statut() == A_VERIFIER]
+    connus = set() if ancien is None else set(ancien["spectacles"])
+    alertes = []
+
+    for s in ouverts:
+        avant = None if ancien is None else ancien["spectacles"].get(s.cle, {}).get("statut")
+        if ancien is None:
+            alertes.append(alerte_places("Places dispo", s))
+        elif avant == OUVERT:
+            continue
+        elif avant is None:
+            alertes.append(alerte_places("Nouveau spectacle", s))
+        elif avant == BIENTOT:
+            alertes.append(alerte_places("Billetterie ouverte", s))
+        else:
+            alertes.append(alerte_places("Places libérées", s))
+
+    # l'agenda : tout signaler la première fois qu'on le lit, puis seulement les nouveautés
+    premiere_lecture_agenda = not any(k.startswith("leprogramme:") for k in connus)
+    for s in agenda:
+        if s.cle not in connus:
+            alertes.append(alerte_agenda("À vérifier" if premiere_lecture_agenda else "Nouveau spectacle annoncé", s))
+    return alertes
+
+
+def notifier(alertes, cfg):
+    JOURNAL.parent.mkdir(exist_ok=True)
+    with JOURNAL.open("a") as j:
+        for titre, msg, lien in alertes:
+            j.write(f"{datetime.now():%Y-%m-%d %H:%M} | {titre} | {msg.replace(chr(10), ' ')} | {lien or ''}\n")
+            if cfg.get("notification_bureau") and shutil.which("notify-send"):
+                subprocess.run(["notify-send", "-a", "Spectacles Lausanne", "-i", "applications-games",
+                                titre, msg], check=False)
+            if cfg.get("ntfy_topic"):
+                # publication JSON : les accents passent sans souci (pas dans les en-têtes HTTP)
+                corps = {"topic": cfg["ntfy_topic"], "title": titre, "message": msg, "tags": ["performing_arts"]}
+                if lien:
+                    corps["click"] = lien
+                    corps["actions"] = [{"action": "view", "label": "Réserver", "url": lien}]
+                req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(corps).encode("utf-8"),
+                                             headers={"Content-Type": "application/json"})
+                try:
+                    urllib.request.urlopen(req, timeout=20)
+                except Exception as e:
+                    j.write(f"  ! ntfy en échec : {e}\n")
+
+
+def main():
+    cfg = json.loads((ICI / "config.json").read_text())
+    # le canal ntfy vaut un mot de passe : sur GitHub il vient d'un secret, pas du dépôt public
+    cfg["ntfy_topic"] = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic")
+    ancien = charger_etat()
+    maintenant = datetime.now()
+
+    spectacles, erreurs = [], {}
+    for nom, module in SOURCES.items():
+        try:
+            spectacles += module(cfg)
+        except Exception:
+            erreurs[nom] = traceback.format_exc(limit=3)
+            # source en panne : on reprend ses spectacles de la veille pour ne pas
+            # les perdre (et ne pas les re-signaler comme nouveaux demain)
+            if ancien:
+                spectacles += [Spectacle.depuis_dict(d["donnees"]) for d in ancien["spectacles"].values()
+                               if d["donnees"]["source"] == nom]
+
+    spectacles = [s for s in sans_doublons(spectacles) if pour_nous(s, cfg) and s.statut() != PASSE]
+
+    alertes = alertes_pour(ancien, spectacles)
+    if "--sans-alerte" not in sys.argv:
+        notifier(alertes, cfg)
+
+    premiers = {} if ancien is None else {k: v.get("premier_vu") for k, v in ancien["spectacles"].items()}
+    etat = {
+        "maj": maintenant.isoformat(timespec="minutes"),
+        "erreurs": erreurs,
+        "spectacles": {s.cle: {"statut": s.statut(), "premier_vu": premiers.get(s.cle) or maintenant.date().isoformat(),
+                               "donnees": s.vers_dict()} for s in spectacles},
+    }
+    ETAT.parent.mkdir(exist_ok=True)
+    ETAT.write_text(json_dump(etat))
+    SORTIE.parent.mkdir(exist_ok=True)
+    SORTIE.write_text(page.generer(etat, cfg))
+
+    print(f"{len(spectacles)} spectacles, {sum(s.statut() == OUVERT for s in spectacles)} avec des places, "
+          f"{len(alertes)} alerte(s), sources en panne : {', '.join(erreurs) or 'aucune'}")
+    for nom, tb in erreurs.items():
+        print(f"--- {nom}\n{tb}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

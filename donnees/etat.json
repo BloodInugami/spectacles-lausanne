@@ -1,0 +1,1434 @@
+{
+ "maj": "2026-12-12T20:48",
+ "erreurs": {},
+ "spectacles": {
+  "petit-theatre:le-dernier-yeti": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "le-dernier-yeti",
+    "titre": "Le Dernier Yéti",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "Du 2 décembre au 31 décembre 2026",
+    "duree": "65 minutes environ",
+    "ouverture": "",
+    "billetterie": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/11/LPT-26-27-LE-DERNIER-YETI-photo-2-©-Philippe-Pache-web-scaled-e1796048027574.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-02T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-05T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-05T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-06T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-06T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-09T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-12T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-12T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-13T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-13T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-16T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-19T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-19T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-20T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-23T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-26T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-26T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-27T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-27T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-29T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-30T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-31T17:00:00",
+      "statut": "dispo",
+      "places": 13,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     },
+     {
+      "debut": "2026-12-31T21:00:00",
+      "statut": "dispo",
+      "places": 8,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
+     }
+    ],
+    "cle": "petit-theatre:le-dernier-yeti"
+   }
+  },
+  "petit-theatre:degueu": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "degueu",
+    "titre": "Dégueu",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/degueu/",
+    "age_min": 9.0,
+    "age_max": null,
+    "periode": "Du 27 janvier au 7 février 2027",
+    "duree": "70 minutes",
+    "ouverture": "",
+    "billetterie": "https://lepetittheatre.ch/spectacle/degueu/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-DEGUEU-photo-11-©-Ariane-Catton-Balabeau-web-scaled.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-27T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-01-30T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-01-30T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-01-31T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-01-31T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-02-03T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-02-06T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-02-06T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-02-07T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     },
+     {
+      "debut": "2027-02-07T17:00:00",
+      "statut": "dispo",
+      "places": 13,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/degueu/"
+     }
+    ],
+    "cle": "petit-theatre:degueu"
+   }
+  },
+  "petit-theatre:nos-jours-de-fetes": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "nos-jours-de-fetes",
+    "titre": "Nos jours de fêtes",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 17 février au 28 février 2027",
+    "duree": "40 minutes",
+    "ouverture": "",
+    "billetterie": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-NOS-JOURS-DE-FETES-photo-1-©-Bernard-Thibault-web-scaled.jpg",
+    "representations": [
+     {
+      "debut": "2027-02-17T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-20T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-20T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-20T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-21T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-21T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-21T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-24T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-27T11:00:00",
+      "statut": "dispo",
+      "places": 38,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-27T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-27T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-28T11:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-28T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     },
+     {
+      "debut": "2027-02-28T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
+     }
+    ],
+    "cle": "petit-theatre:nos-jours-de-fetes"
+   }
+  },
+  "petit-theatre:fusees-au-tkm": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "fusees-au-tkm",
+    "titre": "Fusées (au TKM)",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Du 2 mars au 7 mars 2027",
+    "duree": "55 minutes",
+    "ouverture": "",
+    "billetterie": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-FUSEES-AU-TKM-photo-1-©-Jean-Louis-Fernandez-web-scaled.jpg",
+    "representations": [
+     {
+      "debut": "2027-03-02T19:00:00",
+      "statut": "dispo",
+      "places": 27,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-03T17:00:00",
+      "statut": "dispo",
+      "places": 27,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-04T19:00:00",
+      "statut": "dispo",
+      "places": 23,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-06T14:00:00",
+      "statut": "dispo",
+      "places": 15,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-06T17:30:00",
+      "statut": "dispo",
+      "places": 22,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-07T11:00:00",
+      "statut": "dispo",
+      "places": 5,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     },
+     {
+      "debut": "2027-03-07T17:30:00",
+      "statut": "dispo",
+      "places": 27,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
+     }
+    ],
+    "cle": "petit-theatre:fusees-au-tkm"
+   }
+  },
+  "petit-theatre:cendrillon": {
+   "statut": "complet",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "cendrillon",
+    "titre": "Cendrillon",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/cendrillon/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Du 14 avril au 2 mai 2027",
+    "duree": "60 minutes environ",
+    "ouverture": "",
+    "billetterie": "https://lepetittheatre.ch/spectacle/cendrillon/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-CENDRILLON-Cie-Champs-daction-montage-©-LPT-web-scaled.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-14T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-17T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-17T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-18T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-18T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-21T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-24T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-24T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-25T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-25T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-04-28T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-05-01T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-05-01T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-05-02T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     },
+     {
+      "debut": "2027-05-02T17:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/cendrillon/"
+     }
+    ],
+    "cle": "petit-theatre:cendrillon"
+   }
+  },
+  "petit-theatre:zuza": {
+   "statut": "bientot",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "petit-theatre",
+    "ident": "zuza",
+    "titre": "Zuza",
+    "lieu": "Petit Théâtre",
+    "url": "https://lepetittheatre.ch/spectacle/zuza/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 22 mai au 23 mai 2027",
+    "duree": "60 minutes",
+    "ouverture": "Ouverture billetterie : janvier 2027",
+    "billetterie": "https://lepetittheatre.ch/spectacle/zuza/",
+    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/06/LPT-26-27-ZUZA-photo-6-©-Simon-Chamay-scaled.jpg",
+    "representations": [
+     {
+      "debut": "2027-05-22T14:00:00",
+      "statut": "pas_ouvert",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/zuza/"
+     },
+     {
+      "debut": "2027-05-23T11:00:00",
+      "statut": "pas_ouvert",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/zuza/"
+     },
+     {
+      "debut": "2027-05-23T17:00:00",
+      "statut": "pas_ouvert",
+      "places": null,
+      "niveau": null,
+      "lien": "https://lepetittheatre.ch/spectacle/zuza/"
+     }
+    ],
+    "cle": "petit-theatre:zuza"
+   }
+  },
+  "marionnettes:a-la-recherche-du-doudou": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "marionnettes",
+    "ident": "a-la-recherche-du-doudou",
+    "titre": "À la recherche du doudou",
+    "lieu": "Marionnettes",
+    "url": "https://www.marionnettes-lausanne.ch/spectacle/a-la-recherche-du-doudou/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 9 décembre 2026 au 13 décembre 2026",
+    "duree": "Env. 40 min",
+    "ouverture": "",
+    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou",
+    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-13T11:00:00",
+      "statut": "complet",
+      "places": 0,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
+     },
+     {
+      "debut": "2026-12-13T15:00:00",
+      "statut": "dispo",
+      "places": 92,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
+     }
+    ],
+    "cle": "marionnettes:a-la-recherche-du-doudou"
+   }
+  },
+  "marionnettes:nosferatu": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "marionnettes",
+    "ident": "nosferatu",
+    "titre": "Nosferatu",
+    "lieu": "Marionnettes",
+    "url": "https://www.marionnettes-lausanne.ch/spectacle/nosferatu/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "Du 16 janvier 2027 au 17 janvier 2027",
+    "duree": "Env. 55 min",
+    "ouverture": "",
+    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu",
+    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Nosferatu_1000x1000_fdblanc-300x300.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-16T17:00:00",
+      "statut": "dispo",
+      "places": 74,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
+     },
+     {
+      "debut": "2027-01-17T11:00:00",
+      "statut": "dispo",
+      "places": 84,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
+     },
+     {
+      "debut": "2027-01-17T15:00:00",
+      "statut": "dispo",
+      "places": 75,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
+     }
+    ],
+    "cle": "marionnettes:nosferatu"
+   }
+  },
+  "marionnettes:un-ocean-damour": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "marionnettes",
+    "ident": "un-ocean-damour",
+    "titre": "Un océan d’amour",
+    "lieu": "Marionnettes",
+    "url": "https://www.marionnettes-lausanne.ch/spectacle/un-ocean-damour/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Du 23 janvier 2027 au 24 janvier 2027",
+    "duree": "Env. 50 min",
+    "ouverture": "",
+    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour",
+    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Ocean_1000x1000_fdblanc-300x300.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-23T17:00:00",
+      "statut": "dispo",
+      "places": 101,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
+     },
+     {
+      "debut": "2027-01-24T11:00:00",
+      "statut": "dispo",
+      "places": 78,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
+     },
+     {
+      "debut": "2027-01-24T15:00:00",
+      "statut": "dispo",
+      "places": 84,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
+     }
+    ],
+    "cle": "marionnettes:un-ocean-damour"
+   }
+  },
+  "marionnettes:la-chance": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "marionnettes",
+    "ident": "la-chance",
+    "titre": "La chance!",
+    "lieu": "Marionnettes",
+    "url": "https://www.marionnettes-lausanne.ch/spectacle/la-chance/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 3 mars 2027 au 7 mars 2027",
+    "duree": "Env. 50 min",
+    "ouverture": "",
+    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance",
+    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Chance_1000x1000_fdblanc-300x300.jpg",
+    "representations": [
+     {
+      "debut": "2027-03-03T15:00:00",
+      "statut": "dispo",
+      "places": 171,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
+     },
+     {
+      "debut": "2027-03-06T17:00:00",
+      "statut": "dispo",
+      "places": 183,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
+     },
+     {
+      "debut": "2027-03-07T11:00:00",
+      "statut": "dispo",
+      "places": 166,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
+     },
+     {
+      "debut": "2027-03-07T15:00:00",
+      "statut": "dispo",
+      "places": 176,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
+     }
+    ],
+    "cle": "marionnettes:la-chance"
+   }
+  },
+  "vidy:buchettino": {
+   "statut": "complet",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "vidy",
+    "ident": "buchettino",
+    "titre": "Buchettino",
+    "lieu": "Vidy",
+    "url": "https://vidy.ch/fr/evenement/buchettino/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Du 9 au 17 décembre 2026",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vidy.ch/fr/evenement/buchettino/",
+    "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-12T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419541"
+     },
+     {
+      "debut": "2026-12-12T17:30:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419542"
+     },
+     {
+      "debut": "2026-12-13T11:30:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419543"
+     },
+     {
+      "debut": "2026-12-13T14:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419544"
+     },
+     {
+      "debut": "2026-12-15T10:15:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979321"
+     },
+     {
+      "debut": "2026-12-15T14:15:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979324"
+     },
+     {
+      "debut": "2026-12-16T10:15:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979322"
+     },
+     {
+      "debut": "2026-12-16T15:00:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979326"
+     },
+     {
+      "debut": "2026-12-17T10:15:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979323"
+     },
+     {
+      "debut": "2026-12-17T14:15:00",
+      "statut": "complet",
+      "places": null,
+      "niveau": "none",
+      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979325"
+     }
+    ],
+    "cle": "vidy:buchettino"
+   }
+  },
+  "leprogramme:mamimouruotisthaismartin@theatre221": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "mamimouruotisthaismartin@theatre221",
+    "titre": "Mamimouru | Otis Thaïs Martin",
+    "lieu": "Théâtre 2·21",
+    "url": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "Du 17 au 20 Décembre 2026",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-17T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/"
+     },
+     {
+      "debut": "2026-12-20T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:mamimouruotisthaismartin@theatre221"
+   }
+  },
+  "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole",
+    "titre": "La Petite Charlotte fait son cirque | Henri Dès - Sébastien Soldevila",
+    "lieu": "Salle Métropole",
+    "url": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 18 au 27 Décembre 2026",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/",
+    "image": "",
+    "representations": [
+     {
+      "debut": "2026-12-18T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/"
+     },
+     {
+      "debut": "2026-12-27T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole"
+   }
+  },
+  "leprogramme:castingkidslausanneimpro@theatre221": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "castingkidslausanneimpro@theatre221",
+    "titre": "Casting Kids | Lausanne Impro",
+    "lieu": "Théâtre 2·21",
+    "url": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-1/lausanne/theatre-221//spectacle-enfants/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Le 19 Décembre 2026 à 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-1/lausanne/theatre-221//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-19T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-1/lausanne/theatre-221//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-03-06T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-2/lausanne/theatre-221//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-04-10T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-3/lausanne/theatre-221//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:castingkidslausanneimpro@theatre221"
+   }
+  },
+  "leprogramme:unairdefamillehemu@bcvconcerthall": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "unairdefamillehemu@bcvconcerthall",
+    "titre": "Un air de famille | HEMU",
+    "lieu": "BCV Concert Hall",
+    "url": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/",
+    "age_min": 8.0,
+    "age_max": 10.0,
+    "periode": "Le 23 Décembre 2026 à 17:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-13-095339/1794556419.jpg",
+    "representations": [
+     {
+      "debut": "2026-12-23T17:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:unairdefamillehemu@bcvconcerthall"
+   }
+  },
+  "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon",
+    "titre": "Le Carnaval des animaux - Saint-Saëns | Les Variations Musicales",
+    "lieu": "Casino de Montbenon",
+    "url": "https://vd.leprogramme.ch/theatre/le-carnaval-des-animaux-saint-saens-les-variations-musicales/lausanne/casino-de-montbenon//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Le 10 Janvier 2027 à 16:30",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/le-carnaval-des-animaux-saint-saens-les-variations-musicales/lausanne/casino-de-montbenon//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-27-181642/1795796202.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-10T16:30:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/le-carnaval-des-animaux-saint-saens-les-variations-musicales/lausanne/casino-de-montbenon//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon"
+   }
+  },
+  "leprogramme:lafamiliomedielacomediemusicaleimprovisee@cpo": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "lafamiliomedielacomediemusicaleimprovisee@cpo",
+    "titre": "La Familiomédie | La Comédie Musicale Improvisée",
+    "lieu": "CPO",
+    "url": "https://vd.leprogramme.ch/concerts/la-familiomedie-la-comedie-musicale-improvisee-6/lausanne/cpo//spectacle-enfants/",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "Le 16 Janvier 2027 à 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/la-familiomedie-la-comedie-musicale-improvisee-6/lausanne/cpo//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-120116/1784109676.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-16T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/la-familiomedie-la-comedie-musicale-improvisee-6/lausanne/cpo//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-03-20T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/la-familiomedie-la-comedie-musicale-improvisee-7/lausanne/cpo//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:lafamiliomedielacomediemusicaleimprovisee@cpo"
+   }
+  },
+  "leprogramme:juliogarciavicooliviergabuspierreetlelouporchestredechambredelausanneocllesdecouvertes@sallemetropole": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "juliogarciavicooliviergabuspierreetlelouporchestredechambredelausanneocllesdecouvertes@sallemetropole",
+    "titre": "Julio García Vico - Olivier Gabus - Pierre et le loup | Orchestre de Chambre de Lausanne (OCL) - Les Découvertes",
+    "lieu": "Salle Métropole",
+    "url": "https://vd.leprogramme.ch/concerts/julio-garcia-vico-olivier-gabus-pierre-et-le-loup-orchestre-de-chambre-de-lausanne-ocl-les-decouvertes/lausanne/salle-metropole//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Le 20 Janvier 2027 à 17:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/julio-garcia-vico-olivier-gabus-pierre-et-le-loup-orchestre-de-chambre-de-lausanne-ocl-les-decouvertes/lausanne/salle-metropole//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-05-03-065026/1777783826.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-20T17:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/julio-garcia-vico-olivier-gabus-pierre-et-le-loup-orchestre-de-chambre-de-lausanne-ocl-les-decouvertes/lausanne/salle-metropole//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:juliogarciavicooliviergabuspierreetlelouporchestredechambredelausanneocllesdecouvertes@sallemetropole"
+   }
+  },
+  "leprogramme:primalacassejunkfood@arsenic": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "primalacassejunkfood@arsenic",
+    "titre": "Primala Casse | Junk food",
+    "lieu": "Arsenic",
+    "url": "https://vd.leprogramme.ch/theatre/primala-casse-junk-food/lausanne/arsenic//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Du 23 au 24 Janvier 2027",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/primala-casse-junk-food/lausanne/arsenic//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-12-08-125405/1796727245.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-23T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/primala-casse-junk-food/lausanne/arsenic//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-01-24T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/primala-casse-junk-food/lausanne/arsenic//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:primalacassejunkfood@arsenic"
+   }
+  },
+  "leprogramme:lecochonenchantejonathandovejoanmompart@operadelausanne": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "lecochonenchantejonathandovejoanmompart@operadelausanne",
+    "titre": "Le cochon enchanté | Jonathan Dove - Joan Mompart",
+    "lieu": "Opéra de Lausanne",
+    "url": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Du 27 Janvier au 3 Février 2027",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-04-22-135639/1776858999.jpg",
+    "representations": [
+     {
+      "debut": "2027-01-27T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-02-03T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:lecochonenchantejonathandovejoanmompart@operadelausanne"
+   }
+  },
+  "leprogramme:sousterreciematilounzigzag@salledespectaclesderenens": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "sousterreciematilounzigzag@salledespectaclesderenens",
+    "titre": "Sous Terre - Cie Matiloun | ZIGZAG",
+    "lieu": "Salle de spectacles de Renens",
+    "url": "https://vd.leprogramme.ch/theatre/sous-terre-cie-matiloun-zigzag/renens/salle-de-spectacles-de-renens//spectacle-enfants/",
+    "age_min": 8.0,
+    "age_max": 13.0,
+    "periode": "Le 21 Février 2027 à 11:00 et 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/sous-terre-cie-matiloun-zigzag/renens/salle-de-spectacles-de-renens//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-103643/1787042204.jpg",
+    "representations": [
+     {
+      "debut": "2027-02-21T11:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/sous-terre-cie-matiloun-zigzag/renens/salle-de-spectacles-de-renens//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:sousterreciematilounzigzag@salledespectaclesderenens"
+   }
+  },
+  "leprogramme:dancegameatelierrohlingzigzag@salledespectaclesdechisaz": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "dancegameatelierrohlingzigzag@salledespectaclesdechisaz",
+    "titre": "Dance Game - Atelier Rohling | ZIGZAG",
+    "lieu": "Salle de spectacles de Chisaz",
+    "url": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/dance-game-atelier-rohling-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "age_min": 4.0,
+    "age_max": 9.0,
+    "periode": "Le 21 Mars 2027",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/dance-game-atelier-rohling-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-104628/1787042788.jpg",
+    "representations": [
+     {
+      "debut": "2027-03-21T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/dance-game-atelier-rohling-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:dancegameatelierrohlingzigzag@salledespectaclesdechisaz"
+   }
+  },
+  "leprogramme:soleildesiriuslauragaillard@theatre221": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "soleildesiriuslauragaillard@theatre221",
+    "titre": "Soleil de Sirius | Laura Gaillard",
+    "lieu": "Théâtre 2·21",
+    "url": "https://vd.leprogramme.ch/theatre/soleil-de-sirius-laura-gaillard/lausanne/theatre-221//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Du 2 au 11 Avril 2027",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/soleil-de-sirius-laura-gaillard/lausanne/theatre-221//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-09-104246/1788943366.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-02T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/soleil-de-sirius-laura-gaillard/lausanne/theatre-221//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-04-11T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/soleil-de-sirius-laura-gaillard/lausanne/theatre-221//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:soleildesiriuslauragaillard@theatre221"
+   }
+  },
+  "leprogramme:voyageauboutdumondelalimonadelitterairezigzag@salledespectaclesdechisaz": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "voyageauboutdumondelalimonadelitterairezigzag@salledespectaclesdechisaz",
+    "titre": "Voyage au bout du monde - La Limonade littéraire | ZIGZAG",
+    "lieu": "Salle de spectacles de Chisaz",
+    "url": "https://vd.leprogramme.ch/theatre/voyage-au-bout-du-monde-la-limonade-litteraire-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "age_min": 6.0,
+    "age_max": 10.0,
+    "periode": "Le 14 Avril 2027 à 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/voyage-au-bout-du-monde-la-limonade-litteraire-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-105409/1787043249.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-14T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/voyage-au-bout-du-monde-la-limonade-litteraire-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:voyageauboutdumondelalimonadelitterairezigzag@salledespectaclesdechisaz"
+   }
+  },
+  "leprogramme:mummenschanzadieu@theatredebeaulieu": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "mummenschanzadieu@theatredebeaulieu",
+    "titre": "Mummenschanz | Adieu!",
+    "lieu": "Théâtre de Beaulieu",
+    "url": "https://vd.leprogramme.ch/autres-spectacles/mummenschanz-adieu/lausanne/theatre-de-beaulieu//spectacle-enfants/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "Du 16 au 18 Avril 2027",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/autres-spectacles/mummenschanz-adieu/lausanne/theatre-de-beaulieu//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-13-135600/1783943760.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-16T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/autres-spectacles/mummenschanz-adieu/lausanne/theatre-de-beaulieu//spectacle-enfants/"
+     },
+     {
+      "debut": "2027-04-18T23:59:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/autres-spectacles/mummenschanz-adieu/lausanne/theatre-de-beaulieu//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:mummenschanzadieu@theatredebeaulieu"
+   }
+  },
+  "leprogramme:heyheyheytaxilagrenouillezigzag@collegedelunionprilly": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "heyheyheytaxilagrenouillezigzag@collegedelunionprilly",
+    "titre": "Hey, hey, hey, Taxi! - La Grenouille | ZIGZAG",
+    "lieu": "Collège de l'Union, Prilly",
+    "url": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/hey-hey-hey-taxi-la-grenouille-zigzag/prilly/college-de-l-union-prilly//spectacle-enfants/",
+    "age_min": 6.0,
+    "age_max": 10.0,
+    "periode": "Le 25 Avril 2027 à 11:00 et 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/hey-hey-hey-taxi-la-grenouille-zigzag/prilly/college-de-l-union-prilly//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-110325/1787043805.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-25T11:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/hey-hey-hey-taxi-la-grenouille-zigzag/prilly/college-de-l-union-prilly//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:heyheyheytaxilagrenouillezigzag@collegedelunionprilly"
+   }
+  },
+  "leprogramme:groomciefrakt@cpo": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "groomciefrakt@cpo",
+    "titre": "Groom | Cie Frakt'",
+    "lieu": "CPO",
+    "url": "https://vd.leprogramme.ch/theatre/groom-cie-frakt/lausanne/cpo//spectacle-enfants/",
+    "age_min": 5.0,
+    "age_max": null,
+    "periode": "Le 28 Avril 2027 à 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/theatre/groom-cie-frakt/lausanne/cpo//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-190115/1784134876.jpg",
+    "representations": [
+     {
+      "debut": "2027-04-28T16:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/theatre/groom-cie-frakt/lausanne/cpo//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:groomciefrakt@cpo"
+   }
+  },
+  "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo",
+    "titre": "On connaît (pas encore) la chanson - version jeune public | Paul Berrocal - Renaud Delay - Boris Degex",
+    "lieu": "CPO",
+    "url": "https://vd.leprogramme.ch/concerts/on-connait-pas-encore-la-chanson-version-jeune-public-paul-berrocal-renaud-delay-boris-degex/lausanne/cpo//spectacle-enfants/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "Le 30 Mai 2027 à 17:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://vd.leprogramme.ch/concerts/on-connait-pas-encore-la-chanson-version-jeune-public-paul-berrocal-renaud-delay-boris-degex/lausanne/cpo//spectacle-enfants/",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-194106/1784137266.jpg",
+    "representations": [
+     {
+      "debut": "2027-05-30T17:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://vd.leprogramme.ch/concerts/on-connait-pas-encore-la-chanson-version-jeune-public-paul-berrocal-renaud-delay-boris-degex/lausanne/cpo//spectacle-enfants/"
+     }
+    ],
+    "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
+   }
+  }
+ }
+}

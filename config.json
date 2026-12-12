@@ -1,0 +1,31 @@
+{
+ "age_enfant_min": 4,
+ "age_enfant_max": 9,
+ "age_spectacle_min": 4,
+ "ntfy_topic": null,
+ "notification_bureau": true,
+ "villes": [
+  "Lausanne",
+  "Renens",
+  "Pully",
+  "Prilly",
+  "Epalinges",
+  "Écublens",
+  "Ecublens",
+  "Lutry",
+  "Le Mont-sur-Lausanne",
+  "Crissier",
+  "Chavannes-près-Renens",
+  "Bussigny",
+  "Belmont-sur-Lausanne",
+  "Paudex",
+  "Jouxtens-Mézery",
+  "Romanel-sur-Lausanne",
+  "Cheseaux-sur-Lausanne"
+ ],
+ "mots_exclus": [
+  "bébé",
+  "tout-petits",
+  "toute petite enfance"
+ ]
+}
