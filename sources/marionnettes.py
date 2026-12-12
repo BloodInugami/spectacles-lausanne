@@ -58,8 +58,20 @@ def recuperer():
         if lien:
             sp.billetterie = lien
             sp.representations = dates_mapado(lien)
+        if sp.url != SITE:
+            sp.prix_adulte, sp.prix_enfant = prix_fiche(sp.url)
         resultats.append(sp)
     return resultats
+
+
+def prix_fiche(url):
+    """« Prix d’entrée (enfant ou adulte): CHF 13.– » sur la fiche du spectacle."""
+    t = texte(telecharger(url))
+    m = re.search(r"Prix d.entrée\s*\(enfant ou adulte\)\s*:\s*CHF\s*(\d+)", t)
+    if m:
+        return float(m.group(1)), float(m.group(1))
+    m = re.search(r"Prix d.entrée[^:]*:\s*CHF\s*(\d+)", t)
+    return (float(m.group(1)), None) if m else (None, None)
 
 
 def dates_mapado(url):

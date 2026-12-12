@@ -21,7 +21,20 @@ def recuperer():
     # On s'arrête aux « Saisons passées » pour ne garder que la saison en cours
     prog = prog.split("Saisons passées")[0]
     slugs = list(dict.fromkeys(re.findall(r'href="https://lepetittheatre\.ch/spectacle/([^/"?]+)/', prog)))
-    return [lire_fiche(s) for s in slugs]
+    # Le programme marque les exceptions de prix (« Spectacle à 12.- ») ; sinon tarif unique de 15 CHF,
+    # « au Petit Théâtre, les enfants et les adultes payent le même prix »
+    prix = {}
+    for bloc in prog.split('class="spectacle__container"')[1:]:
+        m = re.search(r'spectacle/([^/"?]+)/', bloc)
+        special = re.search(r"(?:Spectacle|Atelier) à (\d+)\.-", texte(bloc[:2000]))
+        if m:
+            prix.setdefault(m.group(1), float(special.group(1)) if special else 15.0)
+    spectacles = []
+    for slug in slugs:
+        sp = lire_fiche(slug)
+        sp.prix_adulte = sp.prix_enfant = prix.get(slug, 15.0)
+        spectacles.append(sp)
+    return spectacles
 
 
 def lire_fiche(slug):

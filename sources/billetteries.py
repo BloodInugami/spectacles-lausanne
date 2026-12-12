@@ -12,7 +12,7 @@ import json
 import re
 from datetime import datetime
 
-from commun import Representation, telecharger, texte, DISPO, COMPLET, PAS_OUVERT
+from commun import Representation, telecharger, texte, choisir_prix, DISPO, COMPLET, PAS_OUVERT
 
 # Liens de la fiche agenda qui ne sont pas des billetteries
 IGNORES = r"leprogramme|cdnjs|facebook|instagram|twitter|google|linkedin|whatsapp|youtube|apple\.com|pinterest|tiktok|x\.com"
@@ -25,18 +25,22 @@ MOIS = {m: i for i, m in enumerate(
     "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(), 1)}
 
 
-def lien_billets(fiche_agenda):
-    page = telecharger(fiche_agenda)
-    liens = [l for l in re.findall(r'href="(https?://[^"]+)"', page) if not re.search(IGNORES, l)]
-    return liens[0].replace("&amp;", "&") if liens else None
+def montant(x):
+    return f"{float(x):g}"
 
 
 def enrichir(sp):
-    """Complète un spectacle de l'agenda avec son lien de billetterie et, si possible, ses places."""
-    lien = lien_billets(sp.url)
-    if not lien:
+    """Complète un spectacle de l'agenda : lien de billetterie, fourchette de prix et, si possible, places."""
+    page = telecharger(sp.url)
+    # « Tarif(s) : de chf 10 à 30.- » : une fourchette, sans dire qui paie quoi
+    tarif = re.search(r"Tarif\(s\)\s*:\s*(?:de\s*)?chf\s*([\d.]+?)(?:\.-)?(?:\s*à\s*([\d.]+?))?\.?-", texte(page), re.I)
+    if tarif:
+        bas, haut = tarif.groups()
+        sp.prix_texte = f"de {montant(bas)} à {montant(haut)} CHF" if haut else f"{montant(bas)} CHF"
+    liens = [l for l in re.findall(r'href="(https?://[^"]+)"', page) if not re.search(IGNORES, l)]
+    if not liens:
         return
-    sp.billetterie = lien
+    sp.billetterie = liens[0].replace("&amp;", "&")
     rafraichir(sp)
 
 
@@ -49,6 +53,23 @@ def rafraichir(sp):
     reps = depuis_schema_org(page, lien) or (depuis_opera(page, lien) if "opera-lausanne.ch" in lien else [])
     if reps:
         sp.representations = reps
+    prix_du_lieu(sp, page, lien)
+
+
+def prix_du_lieu(sp, page, lien):
+    """Prix adulte / enfant quand la page du lieu les détaille."""
+    t = texte(re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", "", page))
+    if "cpo-ouchy.ch" in lien:
+        # « 15CHF Tarif unique 9CHF Cultissime 8CHF Grand 8 5CHF Passculture »
+        tarifs = [(l.strip(), float(p)) for p, l in re.findall(r"(\d+)\s*CHF\s+([A-Za-zÀ-ÿ' ]+?)(?=\s*\d+\s*CHF|\s+Jeune|$)", t)]
+        sp.prix_adulte, sp.prix_enfant = choisir_prix(tarifs)
+    elif "opera-lausanne.ch" in lien:
+        m = re.search(r"CHF\s*:\s*([\d.]+)\s*-\s*([\d.]+)", t)
+        if m:
+            sp.prix_texte = f"de {montant(m.group(1))} à {montant(m.group(2))} CHF selon la catégorie de place"
+        age = re.search(r"\bAge\s+(\d+)\b", t)
+        if age and sp.age_min is None:
+            sp.age_min = float(age.group(1))
 
 
 def depuis_schema_org(page, lien):

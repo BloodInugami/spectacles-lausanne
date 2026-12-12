@@ -49,6 +49,37 @@ def normaliser(t):
     return re.sub(r"[^a-z0-9]+", "", t)
 
 
+def choisir_prix(tarifs, age=6):
+    """[(libellé, prix)…] -> (prix adulte, prix enfant pour cet âge).
+
+    Adulte : « plein », « normal », « adulte », sinon le plus cher hors tarif de soutien.
+    Enfant : un tarif « enfant » dont la tranche d'âge contient `age`, sinon le premier « enfant ».
+    """
+    if not tarifs:
+        return None, None
+    bas = [(l.lower(), p) for l, p in tarifs]
+    adulte = next((p for l, p in bas if re.search(r"plein|normal|adulte|unique", l)), None)
+    if adulte is None:
+        adulte = max((p for l, p in bas if "soutien" not in l), default=None)
+    enfant = None
+    for l, p in bas:
+        if "enfant" not in l and "jeune" not in l or "adulte" in l:
+            continue   # « Tarif adulte pour événement enfants » est un tarif adulte
+        m = re.search(r"(\d+)\s*(?:à|-|–)\s*(\d+)\s*ans", l)
+        if m and int(m.group(1)) <= age <= int(m.group(2)):
+            enfant = p
+            break
+        m = re.search(r"(?:moins de|jusqu.à)\s*(\d+)", l)
+        if m and age < int(m.group(1)) + (1 if "jusqu" in l else 0):
+            enfant = p
+            break
+        if enfant is None and not re.search(r"\d+\s*ans", l):
+            enfant = p
+    if any("unique" in l for l, _ in bas) and enfant is None:
+        enfant = adulte
+    return adulte, enfant
+
+
 def age_depuis(txt):
     """'Dès 6 ans' -> (6, None) ; '0 à 3 ans' -> (0, 3) ; 'Dès 2,5 ans' -> (2.5, None)."""
     if not txt:
@@ -85,6 +116,9 @@ class Spectacle:
     duree: str = ""
     ouverture: str = ""     # « Ouverture billetterie : janvier 2027 »
     billetterie: str = ""   # lien général de réservation
+    prix_adulte: float | None = None   # CHF, tarif plein
+    prix_enfant: float | None = None   # CHF, tarif pour un enfant de 6 ans
+    prix_texte: str = ""    # quand on n'a qu'une fourchette : « de 10 à 30 CHF »
     image: str = ""
     representations: list[Representation] = field(default_factory=list)
 

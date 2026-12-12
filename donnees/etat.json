@@ -1,173 +1,278 @@
 {
- "maj": "2026-12-12T21:27",
- "erreurs": {
-  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 184, in main\n    spectacles += module(cfg)\n                  ^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg: leprogramme.recuperer(cfg[\"villes\"]),\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
- },
+ "maj": "2026-12-12T21:43",
+ "erreurs": {},
  "navigateur": {
-  "maj": "2026-12-12T21:06",
+  "maj": "2026-12-12T21:43",
   "resultats": {
-   "https://arsenic.ch/spectacle/primala-casse-junk-food": [
-    {
-     "debut": "2027-01-23T16:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://arsenic.ch/spectacle/primala-casse-junk-food"
-    },
-    {
-     "debut": "2027-01-24T15:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://arsenic.ch/spectacle/primala-casse-junk-food"
-    }
-   ],
-   "https://theatre221.ch/events/casting-kids": [
-    {
-     "debut": "2026-12-19T16:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/casting-kids"
-    },
-    {
-     "debut": "2027-03-06T16:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/casting-kids"
-    },
-    {
-     "debut": "2027-04-10T16:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/casting-kids"
-    }
-   ],
-   "https://theatre221.ch/events/mamimouru": [
-    {
-     "debut": "2026-12-17T19:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/mamimouru"
-    },
-    {
-     "debut": "2026-12-18T19:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/mamimouru"
-    },
-    {
-     "debut": "2026-12-19T19:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/mamimouru"
-    },
-    {
-     "debut": "2026-12-20T17:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/mamimouru"
-    }
-   ],
-   "https://theatre221.ch/events/soleil-de-sirius/": [
-    {
-     "debut": "2027-04-02T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-03T11:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-03T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-04T11:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-04T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-06T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-07T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-08T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-09T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-10T11:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-10T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-11T11:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    },
-    {
-     "debut": "2027-04-11T14:00:00",
-     "statut": "dispo",
-     "places": null,
-     "niveau": null,
-     "lien": "https://theatre221.ch/events/soleil-de-sirius/"
-    }
-   ]
+   "https://arsenic.ch/spectacle/primala-casse-junk-food": {
+    "reps": [
+     {
+      "debut": "2027-01-23T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://arsenic.ch/spectacle/primala-casse-junk-food"
+     },
+     {
+      "debut": "2027-01-24T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://arsenic.ch/spectacle/primala-casse-junk-food"
+     }
+    ],
+    "tarifs": []
+   },
+   "https://theatre221.ch/events/casting-kids": {
+    "reps": [
+     {
+      "debut": "2026-12-19T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/casting-kids"
+     },
+     {
+      "debut": "2027-03-06T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/casting-kids"
+     },
+     {
+      "debut": "2027-04-10T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/casting-kids"
+     }
+    ],
+    "tarifs": [
+     [
+      "Tarif de soutien",
+      30.0
+     ],
+     [
+      "Tarif adulte pour événement enfants",
+      15.0
+     ],
+     [
+      "Cultissime",
+      8.0
+     ],
+     [
+      "Abonnement culturel de la Ville de Lausanne",
+      8.0
+     ],
+     [
+      "Grand 8",
+      8.0
+     ],
+     [
+      "Passculture",
+      5.0
+     ],
+     [
+      "Enfant (4 à 13 ans)",
+      5.0
+     ]
+    ]
+   },
+   "https://theatre221.ch/events/mamimouru": {
+    "reps": [
+     {
+      "debut": "2026-12-17T19:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/mamimouru"
+     },
+     {
+      "debut": "2026-12-18T19:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/mamimouru"
+     },
+     {
+      "debut": "2026-12-19T19:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/mamimouru"
+     },
+     {
+      "debut": "2026-12-20T17:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/mamimouru"
+     }
+    ],
+    "tarifs": [
+     [
+      "Tarif de soutien",
+      30.0
+     ],
+     [
+      "Tarif plein",
+      25.0
+     ],
+     [
+      "Tarif réduit",
+      15.0
+     ],
+     [
+      "Cultissime",
+      8.0
+     ],
+     [
+      "Abonnement culturel de la Ville de Lausanne",
+      8.0
+     ],
+     [
+      "Grand 8",
+      8.0
+     ],
+     [
+      "Passculture",
+      5.0
+     ],
+     [
+      "Enfant (4 à 13 ans)",
+      10.0
+     ]
+    ]
+   },
+   "https://theatre221.ch/events/soleil-de-sirius/": {
+    "reps": [
+     {
+      "debut": "2027-04-02T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-03T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-03T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-04T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-04T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-06T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-07T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-08T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-09T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-10T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-10T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-11T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     },
+     {
+      "debut": "2027-04-11T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://theatre221.ch/events/soleil-de-sirius/"
+     }
+    ],
+    "tarifs": [
+     [
+      "Tarif de soutien",
+      30.0
+     ],
+     [
+      "Tarif plein",
+      25.0
+     ],
+     [
+      "Tarif réduit",
+      15.0
+     ],
+     [
+      "Cultissime",
+      8.0
+     ],
+     [
+      "Abonnement culturel de la Ville de Lausanne",
+      8.0
+     ],
+     [
+      "Grand 8",
+      8.0
+     ],
+     [
+      "Passculture",
+      5.0
+     ],
+     [
+      "Enfant (4 à 13 ans)",
+      10.0
+     ]
+    ]
+   }
   }
  },
  "liberations": [],
@@ -187,6 +292,9 @@
     "duree": "65 minutes environ",
     "ouverture": "",
     "billetterie": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/11/LPT-26-27-LE-DERNIER-YETI-photo-2-©-Philippe-Pache-web-scaled-e1796048027574.jpg",
     "representations": [
      {
@@ -369,6 +477,9 @@
     "duree": "70 minutes",
     "ouverture": "",
     "billetterie": "https://lepetittheatre.ch/spectacle/degueu/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-DEGUEU-photo-11-©-Ariane-Catton-Balabeau-web-scaled.jpg",
     "representations": [
      {
@@ -460,6 +571,9 @@
     "duree": "40 minutes",
     "ouverture": "",
     "billetterie": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-NOS-JOURS-DE-FETES-photo-1-©-Bernard-Thibault-web-scaled.jpg",
     "representations": [
      {
@@ -579,6 +693,9 @@
     "duree": "55 minutes",
     "ouverture": "",
     "billetterie": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-FUSEES-AU-TKM-photo-1-©-Jean-Louis-Fernandez-web-scaled.jpg",
     "representations": [
      {
@@ -649,6 +766,9 @@
     "duree": "60 minutes environ",
     "ouverture": "",
     "billetterie": "https://lepetittheatre.ch/spectacle/cendrillon/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-CENDRILLON-Cie-Champs-daction-montage-©-LPT-web-scaled.jpg",
     "representations": [
      {
@@ -775,6 +895,9 @@
     "duree": "60 minutes",
     "ouverture": "Ouverture billetterie : janvier 2027",
     "billetterie": "https://lepetittheatre.ch/spectacle/zuza/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/06/LPT-26-27-ZUZA-photo-6-©-Simon-Chamay-scaled.jpg",
     "representations": [
      {
@@ -817,6 +940,9 @@
     "duree": "Env. 40 min",
     "ouverture": "",
     "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou",
+    "prix_adulte": 13.0,
+    "prix_enfant": 13.0,
+    "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
     "representations": [
      {
@@ -829,7 +955,7 @@
      {
       "debut": "2026-12-13T15:00:00",
       "statut": "dispo",
-      "places": 89,
+      "places": 86,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
      }
@@ -852,6 +978,9 @@
     "duree": "Env. 55 min",
     "ouverture": "",
     "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu",
+    "prix_adulte": 13.0,
+    "prix_enfant": 13.0,
+    "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Nosferatu_1000x1000_fdblanc-300x300.jpg",
     "representations": [
      {
@@ -894,6 +1023,9 @@
     "duree": "Env. 50 min",
     "ouverture": "",
     "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour",
+    "prix_adulte": 13.0,
+    "prix_enfant": 13.0,
+    "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Ocean_1000x1000_fdblanc-300x300.jpg",
     "representations": [
      {
@@ -936,6 +1068,9 @@
     "duree": "Env. 50 min",
     "ouverture": "",
     "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance",
+    "prix_adulte": 13.0,
+    "prix_enfant": 13.0,
+    "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Chance_1000x1000_fdblanc-300x300.jpg",
     "representations": [
      {
@@ -985,6 +1120,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://vidy.ch/fr/evenement/buchettino/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "",
     "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
     "representations": [
      {
@@ -1076,6 +1214,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://theatre221.ch/events/mamimouru",
+    "prix_adulte": 25.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
     "representations": [
      {
@@ -1125,6 +1266,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.ticketcorner.ch/artist/la-petite-charlotte-fait-son-cirque/?affiliate=LMB#calendar-start=2026-12",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 47 à 78 CHF",
     "image": "",
     "representations": [
      {
@@ -1160,6 +1304,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://theatre221.ch/events/casting-kids",
+    "prix_adulte": 15.0,
+    "prix_enfant": 5.0,
+    "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
     "representations": [
      {
@@ -1202,6 +1349,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://infomaniak.events/fr-ch/concerts/un-air-de-famille/363923d1-14a9-4be9-9c76-01fec2578b00/events/399433",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 5 à 15 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-13-095339/1794556419.jpg",
     "representations": [
      {
@@ -1230,6 +1380,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://infomaniak.events/fr-ch/culture-et-spectacles/le-carnaval-des-animaux-concerts-pour-petits-et-grands/ee8c058a-fb00-4e58-86d4-042da2db2b58",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 10 à 28 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-27-181642/1795796202.jpg",
     "representations": [
      {
@@ -1258,6 +1411,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.cpo-ouchy.ch/spectacles/la-familiomedie-26-27/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "de 18 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-120116/1784109676.jpg",
     "representations": [
      {
@@ -1293,6 +1449,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.ocl.ch/billetterie/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 5 à 15 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-05-03-065026/1777783826.jpg",
     "representations": [
      {
@@ -1321,6 +1480,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://arsenic.ch/spectacle/primala-casse-junk-food",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 12 à 20 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-12-08-125405/1796727245.jpg",
     "representations": [
      {
@@ -1350,12 +1512,15 @@
     "titre": "Le cochon enchanté | Jonathan Dove - Joan Mompart",
     "lieu": "Opéra de Lausanne",
     "url": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/",
-    "age_min": null,
+    "age_min": 7.0,
     "age_max": null,
     "periode": "Du 27 Janvier au 3 Février 2027",
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.opera-lausanne.ch/show/le-cochon-enchante/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 25 à 30 CHF selon la catégorie de place",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-04-22-135639/1776858999.jpg",
     "representations": [
      {
@@ -1419,6 +1584,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629567/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-103643/1787042204.jpg",
     "representations": [
      {
@@ -1454,6 +1622,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629570/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-104628/1787042788.jpg",
     "representations": [
      {
@@ -1496,6 +1667,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://theatre221.ch/events/soleil-de-sirius/",
+    "prix_adulte": 25.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-09-104246/1788943366.jpg",
     "representations": [
      {
@@ -1608,6 +1782,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://vd.leprogramme.ch/theatre/voyage-au-bout-du-monde-la-limonade-litteraire-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-105409/1787043249.jpg",
     "representations": [
      {
@@ -1636,6 +1813,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.ticketcorner.ch/artist/mummenschanz/?affiliate=TCS&cityname=lausanne",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 50 à 100 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-13-135600/1783943760.jpg",
     "representations": [
      {
@@ -1671,6 +1851,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629574/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-110325/1787043805.jpg",
     "representations": [
      {
@@ -1706,6 +1889,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.cpo-ouchy.ch/spectacles/groom/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-190115/1784134876.jpg",
     "representations": [
      {
@@ -1734,6 +1920,9 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://www.cpo-ouchy.ch/spectacles/on-connait-pas-encore-la-chanson-version-jeune-public/",
+    "prix_adulte": 15.0,
+    "prix_enfant": 15.0,
+    "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-194106/1784137266.jpg",
     "representations": [
      {

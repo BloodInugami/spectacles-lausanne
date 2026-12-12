@@ -29,7 +29,8 @@ def disponible():
 
 
 def lire(urls):
-    """Renvoie {url: [Representation…]} ; une page illisible est simplement absente du résultat."""
+    """Renvoie {url: (représentations, tarifs)} ; tarifs = [(libellé, prix)…], vide si non affichés.
+    Une page illisible est simplement absente du résultat."""
     from playwright.sync_api import sync_playwright
     resultats = {}
     with sync_playwright() as p:
@@ -39,9 +40,9 @@ def lire(urls):
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 if "theatre221.ch" in url:
-                    resultats[url] = deux_vingt_et_un(page, url)
+                    resultats[url] = (deux_vingt_et_un(page, url), tarifs_ticketack(page))
                 else:
-                    resultats[url] = arsenic(page, url)
+                    resultats[url] = (arsenic(page, url), [])
             except Exception:
                 continue
         navigateur.close()
@@ -61,6 +62,16 @@ def deux_vingt_et_un(page, url):
         statut = COMPLET if EPUISE.search(b["texte"] + " " + b["classes"]) else DISPO
         reps.append(Representation(debut=debut, statut=statut, lien=url))
     return reps
+
+
+def tarifs_ticketack(page):
+    """Formulaire de réservation : « 0 x Tarif plein : 25.00 CHF », « 0 x Enfant (4 à 13 ans) : 10.00 CHF »."""
+    try:
+        t = " ".join(page.eval_on_selector(".pricings-form", "e => e.textContent").split())
+    except Exception:
+        return []
+    # certains tarifs ont une description (avec ses propres « : » et « CHF ») avant le prix et le bouton « + »
+    return [(l.strip(), float(p)) for l, p in re.findall(r"\d+\s*x\s*([^:]{2,80}?)\s*:[^+]*?([\d.]+)\s*CHF\s*\+", t)]
 
 
 def arsenic(page, url):

@@ -23,6 +23,22 @@ def date_courte(iso):
     return f"{JOURS[d.weekday()]} {d:%d.%m} · {d:%H}h{d:%M}".replace("h00", "h")
 
 
+def chf(x):
+    return f"{x:g} CHF" if x else "gratuit"
+
+
+def prix_txt(s):
+    """Prix adulte et prix pour un enfant de 6 ans, sinon la fourchette connue."""
+    a, e = s.prix_adulte, s.prix_enfant
+    if a is not None and e is not None:
+        return f"{chf(a)} par personne, enfant comme adulte" if a == e else f"Adulte {chf(a)} · Enfant (6 ans) {chf(e)}"
+    if a is not None:
+        return f"Adulte {chf(a)} · prix enfant : voir la billetterie"
+    if s.prix_texte:
+        return f"{s.prix_texte[:1].upper()}{s.prix_texte[1:]} (détail adulte / enfant sur la billetterie)"
+    return ""
+
+
 def carte(s, statut, liberees=None):
     """liberees : {debut: date de détection} des dates de ce spectacle qui se sont libérées."""
     liberees = liberees or {}
@@ -66,6 +82,7 @@ def carte(s, statut, liberees=None):
         <h3><a href="{escape(s.url)}" target="_blank" rel="noopener">{escape(s.titre)}</a></h3>
         <p class="meta">{meta}</p>
         <p class="periode">{escape(s.periode)}</p>
+        {f'<p class="prix">💰 {escape(prix_txt(s))}</p>' if prix_txt(s) else ''}
         {detail}
         {bouton}
       </div>
@@ -178,6 +195,7 @@ h3 {{ margin: 0; font-size: 1.08rem; }}
 h3 a {{ color: inherit; text-decoration: none; }}
 .meta {{ margin: 0; color: var(--doux); font-size: .9rem; }}
 .periode {{ margin: 0; font-size: .9rem; }}
+.prix {{ margin: 2px 0 0; font-size: .9rem; }}
 .note {{ margin: 6px 0 0; color: var(--doux); font-size: .88rem; }}
 .dates {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }}
 .date {{ background: var(--vert-fond); color: var(--vert); text-decoration: none; border-radius: 8px;

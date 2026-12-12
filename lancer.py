@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER, DISPO, COMPLET
 from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur, billetteries
-from commun import Representation
+from commun import Representation, choisir_prix
 import page
 
 ICI = Path(__file__).resolve().parent
@@ -70,11 +70,17 @@ def avec_navigateur(spectacles, ancien, cfg, maintenant):
             and navigateur.disponible() and "--sans-navigateur" not in sys.argv:
         lus = navigateur.lire(urls)
         cache = {"maj": maintenant.isoformat(timespec="minutes"),
-                 "resultats": {**cache["resultats"], **{u: [vars(r) for r in reps] for u, reps in lus.items()}}}
+                 "resultats": {**cache["resultats"],
+                               **{u: {"reps": [vars(r) for r in reps], "tarifs": tarifs}
+                                  for u, (reps, tarifs) in lus.items()}}}
     for s in spectacles:
-        reps = cache["resultats"].get(s.billetterie)
-        if reps:
-            s.representations = [Representation(**r) for r in reps]
+        lu = cache["resultats"].get(s.billetterie)
+        if isinstance(lu, list):   # ancien format du cache (sans tarifs)
+            lu = {"reps": lu, "tarifs": []}
+        if lu and lu["reps"]:
+            s.representations = [Representation(**r) for r in lu["reps"]]
+        if lu and lu.get("tarifs"):
+            s.prix_adulte, s.prix_enfant = choisir_prix(lu["tarifs"])
     return cache
 
 
