@@ -1,6 +1,8 @@
 {
- "maj": "2026-12-12T21:14",
- "erreurs": {},
+ "maj": "2026-12-12T21:27",
+ "erreurs": {
+  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 184, in main\n    spectacles += module(cfg)\n                  ^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg: leprogramme.recuperer(cfg[\"villes\"]),\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
+ },
  "navigateur": {
   "maj": "2026-12-12T21:06",
   "resultats": {
@@ -168,6 +170,7 @@
    ]
   }
  },
+ "liberations": [],
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
    "statut": "ouvert",
@@ -826,7 +829,7 @@
      {
       "debut": "2026-12-13T15:00:00",
       "statut": "dispo",
-      "places": 92,
+      "places": 89,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
      }
