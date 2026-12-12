@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T21:43",
+ "maj": "2026-12-12T22:30",
  "erreurs": {},
  "navigateur": {
   "maj": "2026-12-12T21:43",
@@ -296,6 +296,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/11/LPT-26-27-LE-DERNIER-YETI-photo-2-©-Philippe-Pache-web-scaled-e1796048027574.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-02T15:00:00",
@@ -481,6 +482,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-DEGUEU-photo-11-©-Ariane-Catton-Balabeau-web-scaled.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-27T17:00:00",
@@ -575,6 +577,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-NOS-JOURS-DE-FETES-photo-1-©-Bernard-Thibault-web-scaled.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-02-17T15:00:00",
@@ -697,6 +700,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-FUSEES-AU-TKM-photo-1-©-Jean-Louis-Fernandez-web-scaled.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-03-02T19:00:00",
@@ -770,6 +774,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/05/LPT-26-27-CENDRILLON-Cie-Champs-daction-montage-©-LPT-web-scaled.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-14T17:00:00",
@@ -899,6 +904,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://lepetittheatre.ch/wp-content/uploads/2026/06/LPT-26-27-ZUZA-photo-6-©-Simon-Chamay-scaled.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-05-22T14:00:00",
@@ -944,6 +950,7 @@
     "prix_enfant": 13.0,
     "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-13T11:00:00",
@@ -955,7 +962,7 @@
      {
       "debut": "2026-12-13T15:00:00",
       "statut": "dispo",
-      "places": 86,
+      "places": 89,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
      }
@@ -982,6 +989,7 @@
     "prix_enfant": 13.0,
     "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Nosferatu_1000x1000_fdblanc-300x300.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-16T17:00:00",
@@ -1027,6 +1035,7 @@
     "prix_enfant": 13.0,
     "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Ocean_1000x1000_fdblanc-300x300.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-23T17:00:00",
@@ -1072,6 +1081,7 @@
     "prix_enfant": 13.0,
     "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Chance_1000x1000_fdblanc-300x300.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-03-03T15:00:00",
@@ -1124,6 +1134,7 @@
     "prix_enfant": null,
     "prix_texte": "",
     "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-12T15:00:00",
@@ -1218,6 +1229,7 @@
     "prix_enfant": 10.0,
     "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-17T19:00:00",
@@ -1270,6 +1282,7 @@
     "prix_enfant": null,
     "prix_texte": "de 47 à 78 CHF",
     "image": "",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-18T23:59:00",
@@ -1308,6 +1321,7 @@
     "prix_enfant": 5.0,
     "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-19T16:00:00",
@@ -1353,6 +1367,7 @@
     "prix_enfant": null,
     "prix_texte": "de 5 à 15 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-13-095339/1794556419.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2026-12-23T17:00:00",
@@ -1384,6 +1399,7 @@
     "prix_enfant": null,
     "prix_texte": "de 10 à 28 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-27-181642/1795796202.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-10T16:30:00",
@@ -1394,6 +1410,38 @@
      }
     ],
     "cle": "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon"
+   }
+  },
+  "leprogramme:apreslhivertheatrelarticulezigzag@grandesalledebussigny": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "leprogramme",
+    "ident": "apreslhivertheatrelarticulezigzag@grandesalledebussigny",
+    "titre": "Après l’hiver - Théâtre l’Articule | ZIGZAG",
+    "lieu": "Grande Salle de Bussigny",
+    "url": "https://vd.leprogramme.ch/theatre/apres-l-hiver-theatre-l-articule-zigzag/bussigny/grande-salle-de-bussigny//spectacle-enfants/",
+    "age_min": 3.0,
+    "age_max": 7.0,
+    "periode": "Le 13 Janvier 2027 à 16:00",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/event/1629565/",
+    "prix_adulte": null,
+    "prix_enfant": null,
+    "prix_texte": "de 8 à 13 CHF",
+    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-102942/1787041782.jpg",
+    "genre": "spectacle",
+    "representations": [
+     {
+      "debut": "2027-01-13T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/event/1629565/"
+     }
+    ],
+    "cle": "leprogramme:apreslhivertheatrelarticulezigzag@grandesalledebussigny"
    }
   },
   "leprogramme:lafamiliomedielacomediemusicaleimprovisee@cpo": {
@@ -1415,6 +1463,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "de 18 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-120116/1784109676.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-16T16:00:00",
@@ -1453,6 +1502,7 @@
     "prix_enfant": null,
     "prix_texte": "de 5 à 15 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-05-03-065026/1777783826.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-20T17:00:00",
@@ -1484,6 +1534,7 @@
     "prix_enfant": null,
     "prix_texte": "de 12 à 20 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-12-08-125405/1796727245.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-23T16:00:00",
@@ -1522,6 +1573,7 @@
     "prix_enfant": null,
     "prix_texte": "de 25 à 30 CHF selon la catégorie de place",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-04-22-135639/1776858999.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-01-27T15:00:00",
@@ -1588,6 +1640,7 @@
     "prix_enfant": null,
     "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-103643/1787042204.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-02-21T11:00:00",
@@ -1626,6 +1679,7 @@
     "prix_enfant": null,
     "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-104628/1787042788.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-03-21T11:00:00",
@@ -1671,6 +1725,7 @@
     "prix_enfant": 10.0,
     "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-09-104246/1788943366.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-02T14:00:00",
@@ -1786,6 +1841,7 @@
     "prix_enfant": null,
     "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-105409/1787043249.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-14T16:00:00",
@@ -1817,6 +1873,7 @@
     "prix_enfant": null,
     "prix_texte": "de 50 à 100 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-13-135600/1783943760.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-16T23:59:00",
@@ -1855,6 +1912,7 @@
     "prix_enfant": null,
     "prix_texte": "de 8 à 13 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-110325/1787043805.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-25T11:00:00",
@@ -1893,6 +1951,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-190115/1784134876.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-04-28T16:00:00",
@@ -1924,6 +1983,7 @@
     "prix_enfant": 15.0,
     "prix_texte": "",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-194106/1784137266.jpg",
+    "genre": "spectacle",
     "representations": [
      {
       "debut": "2027-05-30T17:00:00",
@@ -1934,6 +1994,1330 @@
      }
     ],
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
+   }
+  },
+  "cityclub:le-noel-dernest-et-celestine": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-noel-dernest-et-celestine",
+    "titre": "Le Noël d’Ernest et Célestine",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h11",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-13T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=9594aa8c-d16f-47b1-9eaf-f77c9b30b15b"
+     },
+     {
+      "debut": "2026-12-16T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=9d6e6a7a-9976-4b58-b4a2-eb01e8938159"
+     },
+     {
+      "debut": "2026-12-20T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=68c02bde-6c9a-43a1-bcb4-d7ccf62f0af2"
+     },
+     {
+      "debut": "2026-12-22T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=f2c67282-19bd-41b1-b92e-0beccc0d388d"
+     },
+     {
+      "debut": "2026-12-24T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=7ac20c71-132f-491c-afa1-57ec6290a12c"
+     },
+     {
+      "debut": "2026-12-26T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=8b928dee-0fd1-4e17-8286-0e8a2d9e7ddf"
+     },
+     {
+      "debut": "2026-12-27T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=57975439-33c2-49f1-bc91-dbcb5b1815a2"
+     }
+    ],
+    "cle": "cityclub:le-noel-dernest-et-celestine"
+   }
+  },
+  "cityclub:hercule": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "hercule",
+    "titre": "Hercule",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/hercule/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h32",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/hercule/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F2c7af6e6-e925-48a8-9dad-bdd8d2e40e73.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-13T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/hercule/?seance=318ec518-6599-40a7-9824-36c72150ccc7"
+     }
+    ],
+    "cle": "cityclub:hercule"
+   }
+  },
+  "cityclub:pat-et-mat-mission-noel": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "pat-et-mat-mission-noel",
+    "titre": "Pat et Mat : mission Noël",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "48 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F609ed98d-a035-4451-940c-94f91bee6bc0.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-12T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=506a745d-9e6b-483f-a742-431aaa917253"
+     },
+     {
+      "debut": "2026-12-19T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=d6be9ad9-9874-4116-a006-3885fe7c6e76"
+     },
+     {
+      "debut": "2026-12-20T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=6ed4c7e3-d6f0-4574-9d68-e6dce804bb36"
+     },
+     {
+      "debut": "2026-12-21T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=cb19a2cb-435a-495a-a5e0-74018ba2cc1f"
+     },
+     {
+      "debut": "2026-12-23T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=6068c825-7cb5-4704-b38f-164b02eaaf8a"
+     },
+     {
+      "debut": "2026-12-27T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=bffd123a-1ed9-4706-b2e6-ea4da25995f2"
+     }
+    ],
+    "cle": "cityclub:pat-et-mat-mission-noel"
+   }
+  },
+  "cityclub:le-poisson-arc-en-ciel": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-poisson-arc-en-ciel",
+    "titre": "Le Poisson Arc-en-ciel",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h09",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6e776e07-dd6a-4255-9d00-29482fd279e8.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-28T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=e60af15c-025f-4029-82d0-68998d4883b4"
+     },
+     {
+      "debut": "2026-12-31T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=899067ee-502f-4742-9f6e-b47a0e8151e2"
+     },
+     {
+      "debut": "2027-01-01T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=00047ff0-4602-4038-8091-b629fdfeff5c"
+     },
+     {
+      "debut": "2027-01-03T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=5abf60db-1d84-462b-aee9-20c1eba7cac3"
+     },
+     {
+      "debut": "2027-01-05T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=83185dcd-e98a-46b8-a01c-54e75dd1675c"
+     },
+     {
+      "debut": "2027-01-08T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=a7f22579-11bc-4f7f-83b7-baf0f18b40fb"
+     },
+     {
+      "debut": "2027-01-10T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=046fe474-28ae-470c-81e0-a2189bc21009"
+     },
+     {
+      "debut": "2027-01-17T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=c32a0f73-d8bc-4ac5-bffa-2db57cd6b27e"
+     },
+     {
+      "debut": "2027-01-20T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=fb86163a-c220-4222-bf35-6d283645583e"
+     },
+     {
+      "debut": "2027-01-24T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=21cdd57d-fa48-415d-8243-a404482d99b0"
+     }
+    ],
+    "cle": "cityclub:le-poisson-arc-en-ciel"
+   }
+  },
+  "cityclub:joyeuse-jungle": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "joyeuse-jungle",
+    "titre": "Joyeuse Jungle !",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/joyeuse-jungle/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h10",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/joyeuse-jungle/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fdee721cb-4977-41b9-a46a-9c726bf66b2f.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-30T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=a2e15b03-c333-44b9-a3ba-377dc11dc090"
+     },
+     {
+      "debut": "2027-01-02T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=b2cea5cc-513b-4daa-a2dc-9d71984be38e"
+     },
+     {
+      "debut": "2027-01-03T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=459e4fab-9ca3-42b9-97a3-8edd717ce8b2"
+     },
+     {
+      "debut": "2027-01-06T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=5d51f1bf-d36c-4d9c-9927-c2b8565a1a3d"
+     },
+     {
+      "debut": "2027-01-09T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=6e48e48b-2ffd-4fbf-8dd5-4ec271768bd6"
+     },
+     {
+      "debut": "2027-01-10T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=58285f5c-04ef-4f34-9916-088290317ea6"
+     },
+     {
+      "debut": "2027-01-24T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=d86d597f-2c31-4643-9503-81c52519b4f3"
+     },
+     {
+      "debut": "2027-01-27T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=99346908-c9cd-4c63-98f8-869fe53a69cb"
+     }
+    ],
+    "cle": "cityclub:joyeuse-jungle"
+   }
+  },
+  "cityclub:houdini": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "houdini",
+    "titre": "Houdini",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/houdini/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/houdini/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fb4acd9d5-4e17-4cd4-840a-c6c0ceb0c745.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-01-17T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/houdini/?seance=ccea0a42-c589-4c5d-a341-54dfb19eeb76"
+     }
+    ],
+    "cle": "cityclub:houdini"
+   }
+  },
+  "cityclub:shaun-le-mouton-la-ferme-en-folie": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "shaun-le-mouton-la-ferme-en-folie",
+    "titre": "Shaun le mouton : la ferme en folie",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "47 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Ffdca3fcb-1ceb-4d7c-b608-6b0eb547e9c7.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-03T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=4424bd8e-02a4-4377-a8b6-b45e8c58d940"
+     },
+     {
+      "debut": "2027-02-07T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=d0e88db8-b530-44c4-a71c-6c5fb5e5fa91"
+     },
+     {
+      "debut": "2027-02-09T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=bfedb8f4-4e9b-4c61-8007-3800a056f164"
+     },
+     {
+      "debut": "2027-02-10T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=2b8b8acf-5e48-4f95-bd19-321d7bd12766"
+     },
+     {
+      "debut": "2027-02-11T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=5ac9edcc-7acf-40bc-9539-e4d5bdfa7357"
+     },
+     {
+      "debut": "2027-02-14T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=9aa4c8d6-e5b5-4d66-a4db-717868bea6e2"
+     },
+     {
+      "debut": "2027-02-21T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=d954f8f7-e83c-499f-a943-a644f95b5436"
+     },
+     {
+      "debut": "2027-02-24T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=17d55149-0634-4b3e-adb8-a28fd9a4d902"
+     },
+     {
+      "debut": "2027-02-28T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/shaun-le-mouton-la-ferme-en-folie/?seance=4f0a385f-9675-482a-a8c3-cb4b55bffa27"
+     }
+    ],
+    "cle": "cityclub:shaun-le-mouton-la-ferme-en-folie"
+   }
+  },
+  "cityclub:lechappee-belle": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "lechappee-belle",
+    "titre": "L'échappée belle",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/lechappee-belle/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h16",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/lechappee-belle/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fa18688f9-d87a-4bd0-a823-ceaad5e26842.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-07T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=3ed36f7b-ce4e-4d8d-bdb5-891131cddc09"
+     },
+     {
+      "debut": "2027-02-08T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=f1cc2edf-ad60-46d7-9c7f-eb85215909e1"
+     },
+     {
+      "debut": "2027-02-12T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=ecdccd5f-3316-4691-8311-81abee55b2cb"
+     },
+     {
+      "debut": "2027-02-14T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=026bfa5f-c680-4c8f-a0b0-bc1fbea4aa6d"
+     },
+     {
+      "debut": "2027-02-17T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=1b3c08b2-60a8-4a37-bf9b-468bc2587867"
+     },
+     {
+      "debut": "2027-02-21T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/lechappee-belle/?seance=8ce5edce-b887-43bd-9fd6-a919f591ddec"
+     }
+    ],
+    "cle": "cityclub:lechappee-belle"
+   }
+  },
+  "cityclub:turbo": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "turbo",
+    "titre": "Turbo",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/turbo/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h36",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/turbo/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fca664f25-a0f6-44bf-a23e-08bd35652944.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-28T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/turbo/?seance=d5194812-2723-49b4-a1dd-2cb5249e5cbf"
+     }
+    ],
+    "cle": "cityclub:turbo"
+   }
+  },
+  "cityclub:les-barbapapa-amis-des-animaux": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "les-barbapapa-amis-des-animaux",
+    "titre": "Les Barbapapa: amis des animaux",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "55 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F927e4ff5-998b-4b74-b5e7-3c1df090f222.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-03-03T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=2f04c4af-6c1b-48a2-933c-c57965270b52"
+     },
+     {
+      "debut": "2027-03-07T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=7b010e6a-9a82-43c7-8e62-2d09574759c7"
+     },
+     {
+      "debut": "2027-03-14T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=4a8e4bef-108d-4800-8278-18b1f81d5f7e"
+     },
+     {
+      "debut": "2027-03-17T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=000b6c6f-054e-4a65-ada2-9b6aa8d28fc4"
+     },
+     {
+      "debut": "2027-03-21T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=8201bd49-0272-42bd-b551-2dacacd49b69"
+     },
+     {
+      "debut": "2027-03-26T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=a595e62d-3c26-4b7e-bf17-0664a8d78644"
+     },
+     {
+      "debut": "2027-03-28T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=94442dcc-4a73-4139-a1db-d7c82141868b"
+     },
+     {
+      "debut": "2027-03-29T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=e262ae93-4b21-4060-b319-28caaae015c5"
+     },
+     {
+      "debut": "2027-03-31T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=bdaa406b-042e-46e1-9ec0-107c2db78575"
+     },
+     {
+      "debut": "2027-04-02T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/les-barbapapa-amis-des-animaux/?seance=e70fc004-5dcc-4fa5-ab42-7fdb20188c83"
+     }
+    ],
+    "cle": "cityclub:les-barbapapa-amis-des-animaux"
+   }
+  },
+  "cityclub:la-riviere-a-lenvers": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "la-riviere-a-lenvers",
+    "titre": "La Rivière à l'envers",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/la-riviere-a-lenvers/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h25",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/la-riviere-a-lenvers/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fa610a7ab-2c39-4fc5-9013-e4d25726eb69.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-03-07T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=c0685a73-11e9-4f83-9e60-815a8a829d0d"
+     },
+     {
+      "debut": "2027-03-10T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=2badf09f-8d02-4ffe-bd02-037dd004c0b6"
+     },
+     {
+      "debut": "2027-03-14T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=07cd85da-d531-4f96-9012-9a107654ce24"
+     },
+     {
+      "debut": "2027-03-21T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=23073662-88c9-4e77-b0a1-8de30cee393d"
+     },
+     {
+      "debut": "2027-03-26T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=f4673728-d812-4f2a-bb39-232b4a53291f"
+     },
+     {
+      "debut": "2027-03-28T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=f9fffdb3-e82b-4424-918d-6b7028e16d09"
+     },
+     {
+      "debut": "2027-03-30T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=7e23086e-9bbe-4716-beb7-8b030319df22"
+     },
+     {
+      "debut": "2027-04-01T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=2abe9c98-d06a-4162-9369-c87c2410b333"
+     },
+     {
+      "debut": "2027-04-04T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/la-riviere-a-lenvers/?seance=2acc9424-c23b-4bb2-9061-55009cb66be5"
+     }
+    ],
+    "cle": "cityclub:la-riviere-a-lenvers"
+   }
+  },
+  "cityclub:le-monde-a-lenvers": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-monde-a-lenvers",
+    "titre": "Le Monde à l'envers",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-monde-a-lenvers/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "45 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-monde-a-lenvers/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F1668a2ec-5cb8-442d-87d6-00b052eb5453.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-04-04T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=1dc64b99-feae-4f34-bfa7-bc4269fce67c"
+     },
+     {
+      "debut": "2027-04-06T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=e44f3f4c-6be8-4c0f-a521-6e665f097986"
+     },
+     {
+      "debut": "2027-04-08T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=2290b5c2-80a9-413b-a8c3-e295c50d3b23"
+     },
+     {
+      "debut": "2027-04-11T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=56524ec5-142f-454f-8927-3f331cccbe4d"
+     },
+     {
+      "debut": "2027-04-14T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=e34e93b4-a999-4e15-8ac1-d3a3735f00fa"
+     },
+     {
+      "debut": "2027-04-18T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=6ee8063f-c6d4-4804-9107-bff42c353766"
+     },
+     {
+      "debut": "2027-04-25T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-monde-a-lenvers/?seance=f68539de-aa14-4eba-a883-c1df09c9ab5b"
+     }
+    ],
+    "cle": "cityclub:le-monde-a-lenvers"
+   }
+  },
+  "cityclub:le-secret-des-mesanges": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-secret-des-mesanges",
+    "titre": "Le Secret des mésanges",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-secret-des-mesanges/",
+    "age_min": null,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h17",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-secret-des-mesanges/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F24ecc917-14ae-49f7-9107-4b8b5680d483.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-04-05T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=5f404a93-5044-431a-913b-867196b1dec7"
+     },
+     {
+      "debut": "2027-04-07T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=46fc698e-f0bf-4729-a7aa-92036001af82"
+     },
+     {
+      "debut": "2027-04-09T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=af772fa0-ae57-4861-b682-2f394d0ea27a"
+     },
+     {
+      "debut": "2027-04-11T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=3f5f7f2c-7a25-40db-9da8-ef22727f874a"
+     },
+     {
+      "debut": "2027-04-18T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=3269f356-3cf0-4734-a041-af803ed73f16"
+     },
+     {
+      "debut": "2027-04-21T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=b6b385e6-bfa8-4fc0-aa90-f7b3909f068d"
+     },
+     {
+      "debut": "2027-04-25T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=d3622e1e-4a58-4914-88b7-f13b773cbaff"
+     },
+     {
+      "debut": "2027-05-02T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-secret-des-mesanges/?seance=2142cc03-b3c1-4bf1-aa2e-a0d3b1e4c335"
+     }
+    ],
+    "cle": "cityclub:le-secret-des-mesanges"
+   }
+  },
+  "cityclub:patouille-et-momo-les-contes-de-la-foret": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "patouille-et-momo-les-contes-de-la-foret",
+    "titre": "Patouille et Momo : les contes de la forêt",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "35 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F1c43bfc9-1482-4915-bc5b-8452e743a0a6.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-05-05T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=ab24b1f4-94fa-491b-a376-aebed6271a4d"
+     },
+     {
+      "debut": "2027-05-06T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=a93322a0-472b-4d83-ae12-51bf3b91fdd3"
+     },
+     {
+      "debut": "2027-05-09T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=5ff5df69-2dc6-418f-954c-82999596801a"
+     },
+     {
+      "debut": "2027-05-12T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=7b66f935-c5e5-40b4-b57a-0476b2c31b1a"
+     },
+     {
+      "debut": "2027-05-16T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=3d83c44a-a546-4d4d-b749-9856dcfa0b05"
+     },
+     {
+      "debut": "2027-05-17T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=1816686b-673d-4b12-bbc6-2e1144e92398"
+     },
+     {
+      "debut": "2027-05-19T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=eac51a08-b6b5-4c32-9673-c8ba26d568ed"
+     },
+     {
+      "debut": "2027-05-23T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=7ee11464-4fde-4067-b729-651bd8635748"
+     },
+     {
+      "debut": "2027-05-26T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/patouille-et-momo-les-contes-de-la-foret/?seance=fc0865a7-efcc-4462-8741-5bd01b4aaf3c"
+     }
+    ],
+    "cle": "cityclub:patouille-et-momo-les-contes-de-la-foret"
+   }
+  },
+  "cinematheque:shrek": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinematheque",
+    "ident": "shrek",
+    "titre": "Shrek",
+    "lieu": "Cinémathèque (Capitole)",
+    "url": "https://live.cinematheque.ch/films/shrek",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "90 min",
+    "ouverture": "",
+    "billetterie": "https://live.cinematheque.ch/films/shrek",
+    "prix_adulte": 15.0,
+    "prix_enfant": 7.0,
+    "prix_texte": "",
+    "image": "https://live.cinematheque.ch/pictures/af51264dbc6e94ca79440943757867a2.jpg",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-13T15:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/shrek"
+     },
+     {
+      "debut": "2026-12-27T15:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/shrek"
+     }
+    ],
+    "cle": "cinematheque:shrek"
+   }
+  },
+  "cinematheque:le-roi-lion-version-francaise": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinematheque",
+    "ident": "le-roi-lion-version-francaise",
+    "titre": "Le Roi lion (version française)",
+    "lieu": "Cinémathèque (Capitole)",
+    "url": "https://live.cinematheque.ch/films/le-roi-lion-version-francaise",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "88 min",
+    "ouverture": "",
+    "billetterie": "https://live.cinematheque.ch/films/le-roi-lion-version-francaise",
+    "prix_adulte": 15.0,
+    "prix_enfant": 7.0,
+    "prix_texte": "",
+    "image": "https://live.cinematheque.ch/pictures/0187ddf5e0430026150f110e7cdce58e.jpg",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-01-31T15:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/le-roi-lion-version-francaise"
+     },
+     {
+      "debut": "2027-02-20T15:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/le-roi-lion-version-francaise"
+     }
+    ],
+    "cle": "cinematheque:le-roi-lion-version-francaise"
+   }
+  },
+  "cinematheque:okami-kodomo-no-ame-to-yuki": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinematheque",
+    "ident": "okami-kodomo-no-ame-to-yuki",
+    "titre": "Les Enfants loups, Ame et Yuki (version originale sous-titrée)",
+    "lieu": "Cinémathèque (Capitole)",
+    "url": "https://live.cinematheque.ch/films/okami-kodomo-no-ame-to-yuki",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "97 min",
+    "ouverture": "",
+    "billetterie": "https://live.cinematheque.ch/films/okami-kodomo-no-ame-to-yuki",
+    "prix_adulte": 15.0,
+    "prix_enfant": 7.0,
+    "prix_texte": "",
+    "image": "https://live.cinematheque.ch/pictures/6c3768060356a609bbd280b9ae826594.jpg",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-13T20:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/okami-kodomo-no-ame-to-yuki"
+     }
+    ],
+    "cle": "cinematheque:okami-kodomo-no-ame-to-yuki"
+   }
+  },
+  "cinematheque:le-roi-lion": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinematheque",
+    "ident": "le-roi-lion",
+    "titre": "The Lion King (version originale sous-titrée)",
+    "lieu": "Cinémathèque (Capitole)",
+    "url": "https://live.cinematheque.ch/films/le-roi-lion",
+    "age_min": 7.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "88 min",
+    "ouverture": "",
+    "billetterie": "https://live.cinematheque.ch/films/le-roi-lion",
+    "prix_adulte": 15.0,
+    "prix_enfant": 7.0,
+    "prix_texte": "",
+    "image": "https://live.cinematheque.ch/pictures/9525d2a11d5d0a4b97c0c738250d8280.jpg",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-06T20:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/le-roi-lion"
+     }
+    ],
+    "cle": "cinematheque:le-roi-lion"
+   }
+  },
+  "cinerive:lesbarbapapaamisdesanimaux": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinerive",
+    "ident": "lesbarbapapaamisdesanimaux",
+    "titre": "Les barbapapa: amis des animaux",
+    "lieu": "Cinérive (Vevey, Montreux)",
+    "url": "https://cinerive.com/fr/PtitesPlanetes/BarbapapaAmisDesAnimaux-060327",
+    "age_min": 3.0,
+    "age_max": 6.0,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/BarbapapaAmisDesAnimaux-060327",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "",
+    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-11/HEADER%20-%20LES%20BARBAPAPA%20-%20AMIS%20DES%20ANIMAUX.jpg?h=15406786&itok=dhum_TQV",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-03-06T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172780"
+     },
+     {
+      "debut": "2027-03-20T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172785"
+     }
+    ],
+    "cle": "cinerive:lesbarbapapaamisdesanimaux"
+   }
+  },
+  "cinerive:joyeusejungle": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinerive",
+    "ident": "joyeusejungle",
+    "titre": "Joyeuse jungle !",
+    "lieu": "Cinérive (Vevey, Montreux)",
+    "url": "https://cinerive.com/fr/PtitesPlanetes/JoyeuseJungle-090127",
+    "age_min": 3.0,
+    "age_max": 6.0,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/JoyeuseJungle-090127",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "",
+    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-11/HEADER%20-%20JOYEUSE%20JUNGLE%20%21.jpg?h=15406786&itok=-va_uTRo",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-01-09T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172766"
+     },
+     {
+      "debut": "2027-01-23T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172771"
+     }
+    ],
+    "cle": "cinerive:joyeusejungle"
+   }
+  },
+  "cinerive:lenoeldernestetcelestine": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinerive",
+    "ident": "lenoeldernestetcelestine",
+    "titre": "Le noël d'ernest et célestine",
+    "lieu": "Cinérive (Vevey, Montreux)",
+    "url": "https://cinerive.com/fr/PtitesPlanetes/LeNoelDErnestEtCelestine-191226",
+    "age_min": 3.0,
+    "age_max": 6.0,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/LeNoelDErnestEtCelestine-191226",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "",
+    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-07/HEADER%20-%20LE%20NO%C3%8BL%20D%27ERNEST%20ET%20CELESTINE_0.jpg?h=15406786&itok=A0nUz4U-",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-19T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1154510"
+     }
+    ],
+    "cle": "cinerive:lenoeldernestetcelestine"
+   }
+  },
+  "cinerive:lesecretdesmesanges": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinerive",
+    "ident": "lesecretdesmesanges",
+    "titre": "Le secret des mesanges",
+    "lieu": "Cinérive (Vevey, Montreux)",
+    "url": "https://cinerive.com/fr/PtitesPlanetes/LeSecretDesMesanges-030427",
+    "age_min": 3.0,
+    "age_max": 6.0,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/LeSecretDesMesanges-030427",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "",
+    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-11/HEADER%20-%20LE%20SECRET%20DES%20MESANGES.jpg?h=15406786&itok=m8SqlOCS",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-04-03T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172787"
+     },
+     {
+      "debut": "2027-04-17T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172792"
+     }
+    ],
+    "cle": "cinerive:lesecretdesmesanges"
+   }
+  },
+  "cinerive:shaunlemoutonlafermeenfolie": {
+   "statut": "a_verifier",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cinerive",
+    "ident": "shaunlemoutonlafermeenfolie",
+    "titre": "Shaun le mouton: la ferme en folie",
+    "lieu": "Cinérive (Vevey, Montreux)",
+    "url": "https://cinerive.com/fr/PtitesPlanetes/ShaunLaFermeEnFolie-060227",
+    "age_min": 3.0,
+    "age_max": 6.0,
+    "periode": "",
+    "duree": "",
+    "ouverture": "",
+    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/ShaunLaFermeEnFolie-060227",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "",
+    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-11/HEADER%20-%20SHAUN%20LE%20MOUTON%20%20LA%20FERME%20EN%20FOLIE.jpg?h=15406786&itok=6I5_MZxD",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-02-06T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172773"
+     },
+     {
+      "debut": "2027-02-20T10:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1172778"
+     }
+    ],
+    "cle": "cinerive:shaunlemoutonlafermeenfolie"
    }
   }
  }

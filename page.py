@@ -6,7 +6,7 @@ from commun import Spectacle, OUVERT, BIENTOT, A_VERIFIER, TOUT_COMPLET, DISPO
 
 JOURS = "lun mar mer jeu ven sam dim".split()
 NOMS_SOURCES = {"petit-theatre": "Petit Théâtre", "marionnettes": "Marionnettes", "vidy": "Vidy",
-                "leprogramme": "Autres salles"}
+                "leprogramme": "Autres salles", "cinemas": "Cinémas"}
 SECTIONS = [
     (OUVERT, "Places disponibles", "On peut réserver maintenant."),
     (A_VERIFIER, "Places à vérifier",
@@ -30,6 +30,8 @@ def chf(x):
 def prix_txt(s):
     """Prix adulte et prix pour un enfant de 6 ans, sinon la fourchette connue."""
     a, e = s.prix_adulte, s.prix_enfant
+    if a is not None and e is not None and a == e and s.genre == "cinema" and s.prix_texte:
+        return s.prix_texte   # ex. « 10 CHF par entrée, 5 CHF dès le deuxième enfant »
     if a is not None and e is not None:
         return f"{chf(a)} par personne, enfant comme adulte" if a == e else f"Adulte {chf(a)} · Enfant (6 ans) {chf(e)}"
     if a is not None:
@@ -57,6 +59,12 @@ def carte(s, statut, liberees=None):
             detail += f'<p class="note">🔓 Date(s) libérée(s), repérée(s) le {quand}</p>'
         if len(dispo) < len(fut):
             detail += f'<p class="note">{len(fut) - len(dispo)} autre(s) date(s) complète(s)</p>'
+    elif s.genre == "cinema":
+        # séances de cinéma : places rarement publiées, on liste les prochaines séances avec leur lien
+        pastilles = "".join(
+            f'<a class="date" href="{escape(r.lien or s.billetterie or s.url)}" target="_blank" rel="noopener">'
+            f'{date_courte(r.debut)}</a>' for r in fut if r.statut != "complet")
+        detail = f'<div class="dates">{pastilles}</div>'
     elif statut == A_VERIFIER:
         detail = ""
     elif statut == TOUT_COMPLET:
@@ -90,7 +98,9 @@ def carte(s, statut, liberees=None):
 
 
 def generer(etat, cfg):
-    spectacles = [(Spectacle.depuis_dict(v["donnees"]), v["statut"]) for v in etat["spectacles"].values()]
+    tout = [(Spectacle.depuis_dict(v["donnees"]), v["statut"]) for v in etat["spectacles"].values()]
+    spectacles = [(s, st) for s, st in tout if s.genre != "cinema"]
+    films = [(s, st) for s, st in tout if s.genre == "cinema" and st != TOUT_COMPLET]
     maj = datetime.fromisoformat(etat["maj"])
     par_cle = {}
     for l in etat.get("liberations", []):
@@ -121,6 +131,15 @@ def generer(etat, cfg):
     <div class="grille">{''.join(cartes)}</div>
   </section>""")
 
+    blocs.append(f"""
+  <section data-statut="cinema" data-vue="cinema favoris">
+    <h2>Cinéma pour enfants <span class="compte">{len(films)}</span></h2>
+    <p class="aide">Séances pensées pour les enfants : P’tit CityClub (Pully), Ciné-familles de la Cinémathèque
+      (Capitole), P’tites Planète(s) de Cinérive (Vevey, Montreux). Touchez une date pour réserver.</p>
+    <div class="grille">{''.join(trier(carte(s, st) for s, st in films))
+      or '<p class="vide">Aucune séance enfants annoncée pour le moment.</p>'}</div>
+  </section>""")
+
     pannes = ""
     if etat.get("erreurs"):
         noms = ", ".join(NOMS_SOURCES.get(n, n) for n in etat["erreurs"])
@@ -133,18 +152,19 @@ def generer(etat, cfg):
         f'aria-pressed="{"true" if st == OUVERT else "false"}">{COURTS[st]} <span>{comptes[st]}</span></button>'
         for st, _, _ in SECTIONS if st in COURTS and comptes[st])
     # Filtre par théâtre : liste déroulante (une rangée de boutons prendrait tout l'écran du téléphone)
-    lieux = sorted({s.lieu for s, _ in spectacles}, key=str.lower)
+    lieux = sorted({s.lieu for s, _ in tout}, key=str.lower)
     options = "".join(f'<option value="{escape(l)}">{escape(l)}</option>' for l in lieux)
     onglets = f"""
   <nav class="onglets">
     <a href="#" data-onglet="tous">Tous</a>
     <a href="#favoris" data-onglet="favoris">★ Favoris <span id="nb-favoris"></span></a>
     <a href="#liberees" data-onglet="liberees">🔓 Libérées <span>{len(lib)}</span></a>
+    <a href="#cinema" data-onglet="cinema">🎬 Ciné <span>{len(films)}</span></a>
   </nav>"""
     filtres = f"""
   <div class="filtres" id="filtres-dispo" role="group" aria-label="Disponibilité">{puces_dispo}</div>
-  <label class="theatre">Théâtre
-    <select id="lieu"><option value="">Tous les théâtres</option>{options}</select>
+  <label class="theatre">Lieu
+    <select id="lieu"><option value="">Tous les lieux</option>{options}</select>
   </label>
   <p class="resultat" id="resultat"></p>"""
 
@@ -208,7 +228,7 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
 .cache {{ display: none !important; }}
 .onglets {{ display: flex; gap: 2px; margin: 0 0 14px; border-bottom: 1px solid var(--ligne); overflow-x: auto;
   scrollbar-width: none; }}
-.onglets a {{ padding: 8px 10px; color: var(--doux); text-decoration: none; white-space: nowrap; font-weight: 600;
+.onglets a {{ padding: 8px 7px; font-size: .95rem; color: var(--doux); text-decoration: none; white-space: nowrap; font-weight: 600;
   border-bottom: 3px solid transparent; margin-bottom: -1px; }}
 .onglets a[aria-current="page"] {{ color: var(--texte); border-bottom-color: var(--accent); }}
 .onglets span {{ font-weight: 400; opacity: .7; }}
@@ -230,7 +250,7 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
   {pannes}
 </header>
 <main>{''.join(blocs) or '<p>Aucun spectacle trouvé pour le moment.</p>'}</main>
-<footer>Sources : lepetittheatre.ch, marionnettes-lausanne.ch (billetterie Mapado), vidy.ch, vd.leprogramme.ch (agenda enfants). Vérification une fois par jour.</footer>
+<footer>Sources : lepetittheatre.ch, marionnettes-lausanne.ch (billetterie Mapado), vidy.ch, vd.leprogramme.ch (agenda enfants), cityclubpully.ch, cinematheque.ch, cinerive.com. Vérification une fois par jour.</footer>
 <script>
 const puces = [...document.querySelectorAll('.puce')];
 const lieu = document.getElementById('lieu');
@@ -247,7 +267,7 @@ function ecrireFavoris() {{
 
 function vue() {{
   const h = location.hash.replace('#', '');
-  return h === 'favoris' || h === 'liberees' ? h : 'tous';
+  return ['favoris', 'liberees', 'cinema'].includes(h) ? h : 'tous';
 }}
 function actifs(groupe) {{
   return puces.filter(p => p.dataset.filtre === groupe && p.getAttribute('aria-pressed') === 'true')
@@ -284,7 +304,7 @@ function filtrer() {{
   }});
   const msg = document.getElementById('resultat');
   if (v === 'favoris' && favoris.size === 0) msg.textContent = 'Pas encore de favori : touche ☆ sur un spectacle.';
-  else if (v === 'liberees') msg.textContent = '';
+  else if (v === 'liberees' || v === 'cinema') msg.textContent = '';
   else msg.textContent = n === 0 ? 'Aucun spectacle avec ces filtres.' : `${{n}} spectacle${{n > 1 ? 's' : ''}}`;
 }}
 document.addEventListener('click', e => {{

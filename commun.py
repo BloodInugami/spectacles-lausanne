@@ -120,6 +120,7 @@ class Spectacle:
     prix_enfant: float | None = None   # CHF, tarif pour un enfant de 6 ans
     prix_texte: str = ""    # quand on n'a qu'une fourchette : « de 10 à 30 CHF »
     image: str = ""
+    genre: str = "spectacle"   # ou « cinema » (onglet à part, pas d'alerte)
     representations: list[Representation] = field(default_factory=list)
 
     @property

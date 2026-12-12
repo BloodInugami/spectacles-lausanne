@@ -38,5 +38,10 @@ Le 2.21 et l'Arsenic n'affichent leurs dates que dans un navigateur : `navigateu
 En local, Playwright est dans `.venv` (créé avec `uv venv` ; le timer utilise ce Python).
 Restent « à vérifier » : CPO (réservation par formulaire), Ticketcorner (bloque les robots, on ne contourne pas), OCL.
 
+| `cinemas.py` | P'tit CityClub (Pully), Ciné-familles de la Cinémathèque (Capitole), P'tites Planète(s) de Cinérive (Vevey, Montreux) | séances (CityClub : réservable / complet) |
+
+Le cinéma a son onglet sur le site et ne déclenche pas d'alerte ntfy.
+Âge : « dès X ans » est gardé si 4 ≤ X ≤ 9 ; une tranche (« 3–7 ans », ou âge suggéré des cinémas) si elle croise 4–9.
+
 Chaque source expose `recuperer()` qui renvoie une liste de `Spectacle` (voir `commun.py`).
 Si une source plante, ses données de la veille sont conservées et la page affiche un bandeau.

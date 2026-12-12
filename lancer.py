@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER, DISPO, COMPLET
-from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur, billetteries
+from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur, billetteries, cinemas
 from commun import Representation, choisir_prix
 import page
 
@@ -27,6 +27,7 @@ SOURCES = {
     "marionnettes": lambda cfg: marionnettes.recuperer(),
     "vidy": lambda cfg: vidy.recuperer(),
     "leprogramme": lambda cfg: leprogramme.recuperer(cfg["villes"]),
+    "cinemas": lambda cfg: cinemas.recuperer(),
 }
 # Salles déjà suivies par un lecteur dédié : on ignore leurs entrées dans l'agenda
 SALLES_SUIVIES = ("petit theatre", "marionnettes de lausanne", "vidy")
@@ -41,9 +42,11 @@ def pour_nous(sp, cfg):
         return False
     if sp.age_min is None:
         return True   # âge inconnu : on garde, mieux vaut trop que pas assez
-    if sp.age_min > cfg["age_enfant_max"] or sp.age_min < cfg["age_spectacle_min"]:
-        return False
-    return sp.age_max is None or sp.age_max >= cfg["age_enfant_min"]
+    if sp.age_max is not None:
+        # tranche annoncée (« 3–7 ans ») : on garde si elle contient au moins un âge de la fourchette
+        return sp.age_min <= cfg["age_enfant_max"] and sp.age_max >= cfg["age_enfant_min"]
+    # « dès X ans » : X entre age_spectacle_min et age_enfant_max
+    return cfg["age_spectacle_min"] <= sp.age_min <= cfg["age_enfant_max"]
 
 
 def sans_doublons(spectacles):
@@ -111,6 +114,8 @@ def liberations(ancien, spectacles, maintenant):
     deja = {(l["cle"], l["debut"]): l for l in ancien.get("liberations", [])}
     toutes, nouvelles = [], []
     for s in spectacles:
+        if s.genre == "cinema":
+            continue
         for r in s.futures(maintenant):
             if r.statut != DISPO:
                 continue
@@ -134,7 +139,7 @@ def alertes_pour(ancien, spectacles, nouvelles_liberations=()):
         return []   # premier passage : tout est déjà sur le site
     alertes = []
     for s in spectacles:
-        if s.statut() != OUVERT:
+        if s.statut() != OUVERT or s.genre == "cinema":   # pas d'alerte pour le cinéma
             continue
         avant = ancien["spectacles"].get(s.cle, {}).get("statut")
         if avant in (BIENTOT, None):
