@@ -5,7 +5,7 @@ on:
     - cron: "0 6 * * *"   # 7h en hiver, 8h en été (heure suisse)
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
   push:                    # le PC a poussé un nouvel état : on republie seulement la page
-    paths: ["donnees/etat.json"]
+    paths: ["donnees/etat.json", "page.py"]
 
 permissions:
   contents: write
