@@ -16,7 +16,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commun import Spectacle, json_dump, normaliser, OUVERT, BIENTOT, PASSE, A_VERIFIER
-from sources import petit_theatre, marionnettes, vidy, leprogramme
+from sources import petit_theatre, marionnettes, vidy, leprogramme, navigateur
+from commun import Representation
 import page
 
 ICI = Path(__file__).resolve().parent
@@ -57,6 +58,24 @@ def sans_doublons(spectacles):
                 continue
         garder.append(s)
     return garder
+
+
+def avec_navigateur(spectacles, ancien, cfg, maintenant):
+    """Places du 2.21 et de l'Arsenic : lues au navigateur tous les N jours, sinon reprises du cache."""
+    cache = (ancien or {}).get("navigateur", {"maj": None, "resultats": {}})
+    urls = sorted({s.billetterie for s in spectacles if navigateur.concerne(s.billetterie)})
+    nouvelles = [u for u in urls if u not in cache["resultats"]]
+    age = (maintenant - datetime.fromisoformat(cache["maj"])).days if cache["maj"] else None
+    if urls and (age is None or age >= cfg.get("navigateur_tous_les_n_jours", 3) or nouvelles) \
+            and navigateur.disponible() and "--sans-navigateur" not in sys.argv:
+        lus = navigateur.lire(urls)
+        cache = {"maj": maintenant.isoformat(timespec="minutes"),
+                 "resultats": {**cache["resultats"], **{u: [vars(r) for r in reps] for u, reps in lus.items()}}}
+    for s in spectacles:
+        reps = cache["resultats"].get(s.billetterie)
+        if reps:
+            s.representations = [Representation(**r) for r in reps]
+    return cache
 
 
 def charger_etat():
@@ -150,7 +169,9 @@ def main():
                 spectacles += [Spectacle.depuis_dict(d["donnees"]) for d in ancien["spectacles"].values()
                                if d["donnees"]["source"] == nom]
 
-    spectacles = [s for s in sans_doublons(spectacles) if pour_nous(s, cfg) and s.statut() != PASSE]
+    spectacles = [s for s in sans_doublons(spectacles) if pour_nous(s, cfg)]
+    cache_navigateur = avec_navigateur(spectacles, ancien, cfg, maintenant)
+    spectacles = [s for s in spectacles if s.statut() != PASSE]
 
     alertes = alertes_pour(ancien, spectacles)
     if "--sans-alerte" not in sys.argv:
@@ -160,6 +181,7 @@ def main():
     etat = {
         "maj": maintenant.isoformat(timespec="minutes"),
         "erreurs": erreurs,
+        "navigateur": cache_navigateur,
         "spectacles": {s.cle: {"statut": s.statut(), "premier_vu": premiers.get(s.cle) or maintenant.date().isoformat(),
                                "donnees": s.vers_dict()} for s in spectacles},
     }

@@ -27,6 +27,28 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Le 2.21 et l'Arsenic se lisent avec un navigateur : on ne l'installe que les jours
+      # où il sert (tous les 3 jours, ou si un nouveau spectacle de ces salles apparaît)
+      - name: Faut-il le navigateur aujourd'hui ?
+        id: nav
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime as d
+          cfg = json.load(open("config.json"))
+          try:
+              maj = json.load(open("donnees/etat.json")).get("navigateur", {}).get("maj")
+          except FileNotFoundError:
+              maj = None
+          age = (d.datetime.now() - d.datetime.fromisoformat(maj)).days if maj else 999
+          print("du=" + str(age >= cfg.get("navigateur_tous_les_n_jours", 3)).lower())
+          PY
+
+      - name: Installer le navigateur
+        if: steps.nav.outputs.du == 'true'
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+
       - name: Lire les sites, alerter, générer la page
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

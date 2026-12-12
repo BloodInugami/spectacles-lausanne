@@ -28,7 +28,10 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
 L'agenda sert de filet : ses entrées déjà couvertes par un lecteur dédié (même salle ou même titre) sont ignorées.
 Pour chaque spectacle de l'agenda, `billetteries.py` suit le lien de billetterie et lit les places quand la page
 les publie : données schema.org (Infomaniak : Montbenon, BCV Concert Hall, ZigZag…) et fiches de l'Opéra.
-Restent « à vérifier » : 2.21 (Ticketack, API à clé), CPO (réservation par formulaire), Arsenic, Ticketcorner (bloque les robots), OCL.
+Le 2.21 et l'Arsenic n'affichent leurs dates que dans un navigateur : `navigateur.py` les lit avec Playwright
+(Chromium sans écran) tous les 3 jours (`navigateur_tous_les_n_jours`), le résultat est gardé en cache dans etat.json.
+En local, Playwright est dans `.venv` (créé avec `uv venv` ; le timer utilise ce Python).
+Restent « à vérifier » : CPO (réservation par formulaire), Ticketcorner (bloque les robots, on ne contourne pas), OCL.
 
 Chaque source expose `recuperer()` qui renvoie une liste de `Spectacle` (voir `commun.py`).
 Si une source plante, ses données de la veille sont conservées et la page affiche un bandeau.
