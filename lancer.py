@@ -96,6 +96,8 @@ def alertes_pour(ancien, spectacles):
             alertes.append(alerte_places("Nouveau spectacle", s))
         elif avant == BIENTOT:
             alertes.append(alerte_places("Billetterie ouverte", s))
+        elif avant == A_VERIFIER:
+            alertes.append(alerte_places("Places dispo", s))
         else:
             alertes.append(alerte_places("Places libérées", s))
 

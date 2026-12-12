@@ -8,6 +8,7 @@ apparaît « à vérifier ». On ne garde que les villes listées dans config.js
 import re
 from datetime import datetime
 
+from sources import billetteries
 from commun import Spectacle, Representation, telecharger, texte, age_depuis, normaliser, INCONNU
 
 BASE = "https://vd.leprogramme.ch/spectacle-enfants"
@@ -50,6 +51,11 @@ def recuperer(villes):
                 resultats[sp.cle].representations += sp.representations
             else:
                 resultats[sp.cle] = sp
+    for sp in resultats.values():
+        try:
+            billetteries.enrichir(sp)
+        except Exception:
+            pass   # billetterie illisible : le spectacle reste « à vérifier »
     return list(resultats.values())
 
 

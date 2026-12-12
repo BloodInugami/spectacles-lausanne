@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T20:53",
+ "maj": "2026-12-12T20:58",
  "erreurs": {},
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
@@ -905,7 +905,7 @@
     "periode": "Du 17 au 20 Décembre 2026",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/",
+    "billetterie": "https://theatre221.ch/events/mamimouru",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
     "representations": [
      {
@@ -940,7 +940,7 @@
     "periode": "Du 18 au 27 Décembre 2026",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/",
+    "billetterie": "https://www.ticketcorner.ch/artist/la-petite-charlotte-fait-son-cirque/?affiliate=LMB#calendar-start=2026-12",
     "image": "",
     "representations": [
      {
@@ -975,7 +975,7 @@
     "periode": "Le 19 Décembre 2026 à 16:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/casting-kids-lausanne-impro-1/lausanne/theatre-221//spectacle-enfants/",
+    "billetterie": "https://theatre221.ch/events/casting-kids",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
     "representations": [
      {
@@ -1004,7 +1004,7 @@
    }
   },
   "leprogramme:unairdefamillehemu@bcvconcerthall": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1017,22 +1017,22 @@
     "periode": "Le 23 Décembre 2026 à 17:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/",
+    "billetterie": "https://infomaniak.events/fr-ch/concerts/un-air-de-famille/363923d1-14a9-4be9-9c76-01fec2578b00/events/399433",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-13-095339/1794556419.jpg",
     "representations": [
      {
       "debut": "2026-12-23T17:00:00",
-      "statut": "inconnu",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/"
+      "lien": "https://infomaniak.events/fr-ch/concerts/un-air-de-famille/363923d1-14a9-4be9-9c76-01fec2578b00/events/399433"
      }
     ],
     "cle": "leprogramme:unairdefamillehemu@bcvconcerthall"
    }
   },
   "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1045,15 +1045,15 @@
     "periode": "Le 10 Janvier 2027 à 16:30",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/le-carnaval-des-animaux-saint-saens-les-variations-musicales/lausanne/casino-de-montbenon//spectacle-enfants/",
+    "billetterie": "https://infomaniak.events/fr-ch/culture-et-spectacles/le-carnaval-des-animaux-concerts-pour-petits-et-grands/ee8c058a-fb00-4e58-86d4-042da2db2b58",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-27-181642/1795796202.jpg",
     "representations": [
      {
       "debut": "2027-01-10T16:30:00",
-      "statut": "inconnu",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/theatre/le-carnaval-des-animaux-saint-saens-les-variations-musicales/lausanne/casino-de-montbenon//spectacle-enfants/"
+      "lien": "https://infomaniak.events/fr-ch/culture-et-spectacles/le-carnaval-des-animaux-concerts-pour-petits-et-grands/ee8c058a-fb00-4e58-86d4-042da2db2b58"
      }
     ],
     "cle": "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon"
@@ -1073,7 +1073,7 @@
     "periode": "Le 16 Janvier 2027 à 16:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/la-familiomedie-la-comedie-musicale-improvisee-6/lausanne/cpo//spectacle-enfants/",
+    "billetterie": "https://www.cpo-ouchy.ch/spectacles/la-familiomedie-26-27/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-120116/1784109676.jpg",
     "representations": [
      {
@@ -1108,7 +1108,7 @@
     "periode": "Le 20 Janvier 2027 à 17:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/julio-garcia-vico-olivier-gabus-pierre-et-le-loup-orchestre-de-chambre-de-lausanne-ocl-les-decouvertes/lausanne/salle-metropole//spectacle-enfants/",
+    "billetterie": "https://www.ocl.ch/billetterie/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-05-03-065026/1777783826.jpg",
     "representations": [
      {
@@ -1136,7 +1136,7 @@
     "periode": "Du 23 au 24 Janvier 2027",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/primala-casse-junk-food/lausanne/arsenic//spectacle-enfants/",
+    "billetterie": "https://arsenic.ch/spectacle/primala-casse-junk-food",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-12-08-125405/1796727245.jpg",
     "representations": [
      {
@@ -1158,7 +1158,7 @@
    }
   },
   "leprogramme:lecochonenchantejonathandovejoanmompart@operadelausanne": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1171,29 +1171,57 @@
     "periode": "Du 27 Janvier au 3 Février 2027",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/",
+    "billetterie": "https://www.opera-lausanne.ch/show/le-cochon-enchante/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-04-22-135639/1776858999.jpg",
     "representations": [
      {
-      "debut": "2027-01-27T23:59:00",
-      "statut": "inconnu",
+      "debut": "2027-01-27T15:00:00",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/"
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
      },
      {
-      "debut": "2027-02-03T23:59:00",
-      "statut": "inconnu",
+      "debut": "2027-01-29T19:00:00",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/concerts/le-cochon-enchante-jonathan-dove-joan-mompart/lausanne/opera-de-lausanne//spectacle-enfants/"
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
+     },
+     {
+      "debut": "2027-01-30T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
+     },
+     {
+      "debut": "2027-01-31T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
+     },
+     {
+      "debut": "2027-01-31T17:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
+     },
+     {
+      "debut": "2027-02-03T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://opl.shop.secutix.com/selection/event/date?productId=10229284098121"
      }
     ],
     "cle": "leprogramme:lecochonenchantejonathandovejoanmompart@operadelausanne"
    }
   },
   "leprogramme:sousterreciematilounzigzag@salledespectaclesderenens": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1206,22 +1234,29 @@
     "periode": "Le 21 Février 2027 à 11:00 et 16:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/sous-terre-cie-matiloun-zigzag/renens/salle-de-spectacles-de-renens//spectacle-enfants/",
+    "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629567/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-103643/1787042204.jpg",
     "representations": [
      {
       "debut": "2027-02-21T11:00:00",
-      "statut": "inconnu",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/theatre/sous-terre-cie-matiloun-zigzag/renens/salle-de-spectacles-de-renens//spectacle-enfants/"
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629567/"
+     },
+     {
+      "debut": "2027-02-21T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629567/"
      }
     ],
     "cle": "leprogramme:sousterreciematilounzigzag@salledespectaclesderenens"
    }
   },
   "leprogramme:dancegameatelierrohlingzigzag@salledespectaclesdechisaz": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1234,15 +1269,29 @@
     "periode": "Le 21 Mars 2027",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/dance-game-atelier-rohling-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/",
+    "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629570/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-104628/1787042788.jpg",
     "representations": [
      {
-      "debut": "2027-03-21T23:59:00",
-      "statut": "inconnu",
+      "debut": "2027-03-21T11:00:00",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/dance-game-atelier-rohling-zigzag/crissier/salle-de-spectacles-de-chisaz//spectacle-enfants/"
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629570/"
+     },
+     {
+      "debut": "2027-03-21T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629570/"
+     },
+     {
+      "debut": "2027-03-21T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629570/"
      }
     ],
     "cle": "leprogramme:dancegameatelierrohlingzigzag@salledespectaclesdechisaz"
@@ -1262,7 +1311,7 @@
     "periode": "Du 2 au 11 Avril 2027",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/soleil-de-sirius-laura-gaillard/lausanne/theatre-221//spectacle-enfants/",
+    "billetterie": "https://theatre221.ch/events/soleil-de-sirius/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-09-104246/1788943366.jpg",
     "representations": [
      {
@@ -1325,7 +1374,7 @@
     "periode": "Du 16 au 18 Avril 2027",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/autres-spectacles/mummenschanz-adieu/lausanne/theatre-de-beaulieu//spectacle-enfants/",
+    "billetterie": "https://www.ticketcorner.ch/artist/mummenschanz/?affiliate=TCS&cityname=lausanne",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-13-135600/1783943760.jpg",
     "representations": [
      {
@@ -1347,7 +1396,7 @@
    }
   },
   "leprogramme:heyheyheytaxilagrenouillezigzag@collegedelunionprilly": {
-   "statut": "a_verifier",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "leprogramme",
@@ -1360,15 +1409,22 @@
     "periode": "Le 25 Avril 2027 à 11:00 et 16:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/hey-hey-hey-taxi-la-grenouille-zigzag/prilly/college-de-l-union-prilly//spectacle-enfants/",
+    "billetterie": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629574/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-08-18-110325/1787043805.jpg",
     "representations": [
      {
       "debut": "2027-04-25T11:00:00",
-      "statut": "inconnu",
+      "statut": "dispo",
       "places": null,
       "niveau": null,
-      "lien": "https://vd.leprogramme.ch/spectacle-pour-enfant-famille/hey-hey-hey-taxi-la-grenouille-zigzag/prilly/college-de-l-union-prilly//spectacle-enfants/"
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629574/"
+     },
+     {
+      "debut": "2027-04-25T16:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://infomaniak.events/fr-ch/shop/F4ZE4NWWG8/events/1629574/"
      }
     ],
     "cle": "leprogramme:heyheyheytaxilagrenouillezigzag@collegedelunionprilly"
@@ -1388,7 +1444,7 @@
     "periode": "Le 28 Avril 2027 à 16:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/theatre/groom-cie-frakt/lausanne/cpo//spectacle-enfants/",
+    "billetterie": "https://www.cpo-ouchy.ch/spectacles/groom/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-190115/1784134876.jpg",
     "representations": [
      {
@@ -1416,7 +1472,7 @@
     "periode": "Le 30 Mai 2027 à 17:00",
     "duree": "",
     "ouverture": "",
-    "billetterie": "https://vd.leprogramme.ch/concerts/on-connait-pas-encore-la-chanson-version-jeune-public-paul-berrocal-renaud-delay-boris-degex/lausanne/cpo//spectacle-enfants/",
+    "billetterie": "https://www.cpo-ouchy.ch/spectacles/on-connait-pas-encore-la-chanson-version-jeune-public/",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-07-15-194106/1784137266.jpg",
     "representations": [
      {

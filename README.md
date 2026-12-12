@@ -26,6 +26,9 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
 | `leprogramme.py` | vd.leprogramme.ch/spectacle-enfants, toutes les autres salles | inconnues (« à vérifier ») |
 
 L'agenda sert de filet : ses entrées déjà couvertes par un lecteur dédié (même salle ou même titre) sont ignorées.
+Pour chaque spectacle de l'agenda, `billetteries.py` suit le lien de billetterie et lit les places quand la page
+les publie : données schema.org (Infomaniak : Montbenon, BCV Concert Hall, ZigZag…) et fiches de l'Opéra.
+Restent « à vérifier » : 2.21 (Ticketack, API à clé), CPO (réservation par formulaire), Arsenic, Ticketcorner (bloque les robots), OCL.
 
 Chaque source expose `recuperer()` qui renvoie une liste de `Spectacle` (voir `commun.py`).
 Si une source plante, ses données de la veille sont conservées et la page affiche un bandeau.
