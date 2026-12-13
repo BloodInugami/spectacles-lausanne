@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T23:09",
+ "maj": "2026-12-13T11:14",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -531,8 +531,8 @@
      },
      {
       "debut": "2026-12-31T21:00:00",
-      "statut": "dispo",
-      "places": 8,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      }
@@ -1008,45 +1008,6 @@
     "cle": "petit-theatre:zuza"
    }
   },
-  "marionnettes:a-la-recherche-du-doudou": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "marionnettes",
-    "ident": "a-la-recherche-du-doudou",
-    "titre": "À la recherche du doudou",
-    "lieu": "Marionnettes",
-    "url": "https://www.marionnettes-lausanne.ch/spectacle/a-la-recherche-du-doudou/",
-    "age_min": 4.0,
-    "age_max": null,
-    "periode": "Du 9 décembre 2026 au 13 décembre 2026",
-    "duree": "Env. 40 min",
-    "ouverture": "",
-    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou",
-    "prix_adulte": 13.0,
-    "prix_enfant": 13.0,
-    "prix_texte": "",
-    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-13T11:00:00",
-      "statut": "complet",
-      "places": 0,
-      "niveau": null,
-      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
-     },
-     {
-      "debut": "2026-12-13T15:00:00",
-      "statut": "dispo",
-      "places": 86,
-      "niveau": null,
-      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
-     }
-    ],
-    "cle": "marionnettes:a-la-recherche-du-doudou"
-   }
-  },
   "marionnettes:nosferatu": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1091,6 +1052,38 @@
      }
     ],
     "cle": "marionnettes:nosferatu"
+   }
+  },
+  "marionnettes:a-la-recherche-du-doudou": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "marionnettes",
+    "ident": "a-la-recherche-du-doudou",
+    "titre": "À la recherche du doudou",
+    "lieu": "Marionnettes",
+    "url": "https://www.marionnettes-lausanne.ch/spectacle/a-la-recherche-du-doudou/",
+    "age_min": 4.0,
+    "age_max": null,
+    "periode": "Du 9 décembre 2026 au 13 décembre 2026",
+    "duree": "Env. 40 min",
+    "ouverture": "",
+    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou",
+    "prix_adulte": 13.0,
+    "prix_enfant": 13.0,
+    "prix_texte": "",
+    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
+    "genre": "spectacle",
+    "representations": [
+     {
+      "debut": "2026-12-13T15:00:00",
+      "statut": "dispo",
+      "places": 52,
+      "niveau": null,
+      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
+     }
+    ],
+    "cle": "marionnettes:a-la-recherche-du-doudou"
    }
   },
   "marionnettes:un-ocean-damour": {
@@ -1213,20 +1206,6 @@
     "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
     "genre": "spectacle",
     "representations": [
-     {
-      "debut": "2026-12-12T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419541"
-     },
-     {
-      "debut": "2026-12-12T17:30:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419542"
-     },
      {
       "debut": "2026-12-13T11:30:00",
       "statut": "complet",
@@ -2073,6 +2052,38 @@
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
    }
   },
+  "cityclub:hercule": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "hercule",
+    "titre": "Hercule",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/hercule/",
+    "age_min": 8.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h32",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/hercule/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F2c7af6e6-e925-48a8-9dad-bdd8d2e40e73.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-13T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/hercule/?seance=318ec518-6599-40a7-9824-36c72150ccc7"
+     }
+    ],
+    "cle": "cityclub:hercule"
+   }
+  },
   "cityclub:le-noel-dernest-et-celestine": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -2096,7 +2107,7 @@
     "representations": [
      {
       "debut": "2026-12-13T11:00:00",
-      "statut": "dispo",
+      "statut": "complet",
       "places": null,
       "niveau": null,
       "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=9594aa8c-d16f-47b1-9eaf-f77c9b30b15b"
@@ -2147,38 +2158,6 @@
     "cle": "cityclub:le-noel-dernest-et-celestine"
    }
   },
-  "cityclub:hercule": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "hercule",
-    "titre": "Hercule",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/hercule/",
-    "age_min": 8.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "1h32",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/hercule/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F2c7af6e6-e925-48a8-9dad-bdd8d2e40e73.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-13T14:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/hercule/?seance=318ec518-6599-40a7-9824-36c72150ccc7"
-     }
-    ],
-    "cle": "cityclub:hercule"
-   }
-  },
   "cityclub:pat-et-mat-mission-noel": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -2200,13 +2179,6 @@
     "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F609ed98d-a035-4451-940c-94f91bee6bc0.webp&w=480&fit=outside&we&q=80",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-12T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=506a745d-9e6b-483f-a742-431aaa917253"
-     },
      {
       "debut": "2026-12-19T11:00:00",
       "statut": "dispo",
@@ -3088,13 +3060,6 @@
     "image": "https://live.cinematheque.ch/pictures/af51264dbc6e94ca79440943757867a2.jpg",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-13T15:00:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://live.cinematheque.ch/films/shrek"
-     },
      {
       "debut": "2026-12-27T15:00:00",
       "statut": "inconnu",
