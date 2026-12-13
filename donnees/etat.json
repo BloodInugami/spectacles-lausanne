@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T11:14",
+ "maj": "2026-12-13T21:41",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,7 +77,9 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {},
+ "erreurs": {
+  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 91, in telecharger\n    return _brut(url)\n           ^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 42, in _brut\n    with urllib.request.urlopen(req, timeout=30) as r:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 233, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg, ctx: leprogramme.recuperer(cfg[\"villes\"]),\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\ncommun.SiteEnRetrait: https://vd.leprogramme.ch/spectacle-enfants : refus 403\n"
+ },
  "navigateur": {
   "maj": "2026-12-12T21:43",
   "resultats": {
@@ -525,7 +527,7 @@
      {
       "debut": "2026-12-31T17:00:00",
       "statut": "dispo",
-      "places": 13,
+      "places": 6,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      },
@@ -817,7 +819,7 @@
      {
       "debut": "2027-03-07T11:00:00",
       "statut": "dispo",
-      "places": 5,
+      "places": 3,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -1055,7 +1057,7 @@
    }
   },
   "marionnettes:a-la-recherche-du-doudou": {
-   "statut": "ouvert",
+   "statut": "bientot",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "marionnettes",
@@ -1068,21 +1070,13 @@
     "periode": "Du 9 décembre 2026 au 13 décembre 2026",
     "duree": "Env. 40 min",
     "ouverture": "",
-    "billetterie": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou",
+    "billetterie": "",
     "prix_adulte": 13.0,
     "prix_enfant": 13.0,
     "prix_texte": "",
     "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
     "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-13T15:00:00",
-      "statut": "dispo",
-      "places": 52,
-      "niveau": null,
-      "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831271-a-la-recherche-du-doudou"
-     }
-    ],
+    "representations": [],
     "cle": "marionnettes:a-la-recherche-du-doudou"
    }
   },
@@ -1156,7 +1150,7 @@
      {
       "debut": "2027-03-03T15:00:00",
       "statut": "dispo",
-      "places": 171,
+      "places": 165,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
      },
@@ -2050,38 +2044,6 @@
      }
     ],
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
-   }
-  },
-  "cityclub:hercule": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "hercule",
-    "titre": "Hercule",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/hercule/",
-    "age_min": 8.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "1h32",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/hercule/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F2c7af6e6-e925-48a8-9dad-bdd8d2e40e73.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-13T14:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/hercule/?seance=318ec518-6599-40a7-9824-36c72150ccc7"
-     }
-    ],
-    "cle": "cityclub:hercule"
    }
   },
   "cityclub:le-noel-dernest-et-celestine": {
@@ -3060,6 +3022,13 @@
     "image": "https://live.cinematheque.ch/pictures/af51264dbc6e94ca79440943757867a2.jpg",
     "genre": "cinema",
     "representations": [
+     {
+      "debut": "2026-12-13T15:00:00",
+      "statut": "inconnu",
+      "places": null,
+      "niveau": null,
+      "lien": "https://live.cinematheque.ch/films/shrek"
+     },
      {
       "debut": "2026-12-27T15:00:00",
       "statut": "inconnu",
