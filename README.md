@@ -19,7 +19,7 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
   `synchroniser.sh --rapide`), car GitHub peut retarder ou sauter ses passages programmés. Il est sauté si un autre
   passage est en cours, si le PC a vérifié il y a moins de 45 min ou si GitHub l'a fait dans l'heure (`github_recent.py`).
 - Les passages du PC attendent le retour d'Internet (5 min au plus, utile à la sortie de veille) ; sans Internet, le complet
-  est relancé 10 min plus tard (`RestartForceExitStatus=75` dans le service), le rapide attend l'heure suivante.
+  est relancé 10 min plus tard (`Restart=on-failure` dans le service), le rapide attend l'heure suivante.
 - `donnees/verifications.json` : heure de la dernière lecture **réussie** de chaque source, commitée à chaque passage.
   C'est l'heure affichée sur le site (début du passage) ; une source en panne garde son ancienne heure,
   et la page avertit au-delà de 26 h.
