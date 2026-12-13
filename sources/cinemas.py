@@ -16,13 +16,19 @@ MOIS = {m: i for i, m in enumerate(
     "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(), 1)}
 
 
+pannes = {}   # {cinéma: erreur} du dernier appel à recuperer()
+
+
 def recuperer():
     films = []
+    pannes.clear()
     for lire in (cityclub, cinematheque, cinerive):
         try:
             films += lire()
-        except Exception:
-            continue   # un cinéma illisible ne doit pas priver des deux autres
+        except Exception as e:
+            pannes[lire.__name__] = f"{lire.__name__} : {e!r}"   # un cinéma illisible ne prive pas des deux autres
+    if len(pannes) == 3:
+        raise RuntimeError("aucun cinéma lisible : " + " ; ".join(pannes.values()))
     return films
 
 

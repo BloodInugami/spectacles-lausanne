@@ -1,6 +1,7 @@
 """Génère la page HTML (un seul fichier autonome, lisible sur téléphone)."""
 from datetime import datetime
 from html import escape
+from zoneinfo import ZoneInfo
 
 from commun import Spectacle, OUVERT, BIENTOT, A_VERIFIER, TOUT_COMPLET, DISPO
 
@@ -97,11 +98,36 @@ def carte(s, statut, liberees=None):
     </article>"""
 
 
-def generer(etat, cfg, verifie=None):
+def bloc_verifications(verifications, etat):
+    """Heure de la dernière lecture réussie, par groupe de salles lues au même passage.
+
+    data-verif (en ms) sert au script de la page, qui signale une vérification trop ancienne :
+    la page est un fichier figé, elle ne peut pas savoir seule que les passages se sont arrêtés.
+    """
+    groupes = {}
+    for nom, libelle in NOMS_SOURCES.items():
+        groupes.setdefault(verifications.get(nom), []).append(libelle)
+    lignes = []
+    for quand, noms in sorted(groupes.items(), key=lambda g: g[0] or "", reverse=True):
+        if quand:
+            d = datetime.fromisoformat(quand)
+            ms = int(d.replace(tzinfo=ZoneInfo("Europe/Zurich")).timestamp() * 1000)
+            lignes.append(f'<li data-verif="{ms}"><b>{d:%d.%m.%Y à %H:%M}</b> : {escape(", ".join(noms))}</li>')
+        else:
+            lignes.append(f'<li><b>jamais</b> : {escape(", ".join(noms))}</li>')
+    nav = etat.get("navigateur") or {}
+    nav = nav.get("verifie") or nav.get("maj")
+    if nav:
+        lignes.append(f"<li><b>{datetime.fromisoformat(nav):%d.%m.%Y à %H:%M}</b> : places du 2.21 et de l’Arsenic "
+                      f"(lues tous les 3 jours)</li>")
+    return (f'<div class="verifs">Dernière vérification réussie :<ul>{"".join(lignes)}</ul></div>'
+            '<p class="panne cache" id="retard"></p>')
+
+
+def generer(etat, cfg, verifications):
     tout = [(Spectacle.depuis_dict(v["donnees"]), v["statut"]) for v in etat["spectacles"].values()]
     spectacles = [(s, st) for s, st in tout if s.genre != "cinema"]
     films = [(s, st) for s, st in tout if s.genre == "cinema" and st != TOUT_COMPLET]
-    maj = datetime.fromisoformat(etat["maj"])
     par_cle = {}
     for l in etat.get("liberations", []):
         par_cle.setdefault(l["cle"], {})[l["debut"]] = l["detecte"]
@@ -143,8 +169,8 @@ def generer(etat, cfg, verifie=None):
     pannes = ""
     if etat.get("erreurs"):
         noms = ", ".join(NOMS_SOURCES.get(n, n) for n in etat["erreurs"])
-        pannes = (f'<p class="panne">⚠️ Source(s) injoignable(s) lors de la dernière mise à jour : {noms}. '
-                  f'On affiche leurs données de la veille.</p>')
+        pannes = (f'<p class="panne">⚠️ Source(s) injoignable(s) lors du dernier passage : {noms}. '
+                  f'On affiche les données d’avant la panne.</p>')
     # Filtre disponibilité : « Places disponibles » actif par défaut, c'est la question principale
     comptes = {st: sum(1 for _, x in spectacles if x == st) for st, _, _ in SECTIONS}
     puces_dispo = "".join(
@@ -192,6 +218,8 @@ header, main {{ max-width: 1100px; margin: 0 auto; padding: 0 16px; }}
 header {{ padding-top: 28px; }}
 h1 {{ font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 0 0 4px; letter-spacing: -0.01em; }}
 .sous-titre {{ color: var(--doux); margin: 0 0 16px; }}
+.verifs {{ color: var(--doux); font-size: .88rem; margin: 0 0 14px; }}
+.verifs ul {{ margin: 2px 0 0; padding-left: 18px; }}
 .filtres {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }}
 .puce span {{ opacity: .7; margin-left: 2px; }}
 .theatre {{ display: flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; margin: 4px 0; }}
@@ -244,13 +272,14 @@ footer {{ max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; color: var
 <body>
 <header>
   <h1>Spectacles enfants à Lausanne</h1>
-  <p class="sous-titre">Pour les {cfg['age_enfant_min']}–{cfg['age_enfant_max']} ans · dernière vérification le {(verifie or maj):%d.%m.%Y à %H:%M}</p>
+  <p class="sous-titre">Pour les {cfg['age_enfant_min']}–{cfg['age_enfant_max']} ans</p>
+  {bloc_verifications(verifications, etat)}
   {onglets}
   {filtres}
   {pannes}
 </header>
 <main>{''.join(blocs) or '<p>Aucun spectacle trouvé pour le moment.</p>'}</main>
-<footer>Sources : lepetittheatre.ch, marionnettes-lausanne.ch (billetterie Mapado), vidy.ch, vd.leprogramme.ch (agenda enfants), cityclubpully.ch, cinematheque.ch, cinerive.com. Vérification une fois par jour.</footer>
+<footer>Sources : lepetittheatre.ch, marionnettes-lausanne.ch (billetterie Mapado), vidy.ch, vd.leprogramme.ch (agenda enfants), cityclubpully.ch, cinematheque.ch, cinerive.com. Passage complet une fois par jour ; Petit Théâtre et Marionnettes revérifiés en journée quand c’est possible.</footer>
 <script>
 const puces = [...document.querySelectorAll('.puce')];
 const lieu = document.getElementById('lieu');
@@ -322,6 +351,15 @@ puces.forEach(p => p.addEventListener('click', () => {{
 lieu.addEventListener('change', filtrer);
 window.addEventListener('hashchange', filtrer);
 filtrer();
+
+// Plus de 26 h sans lecture réussie d'une salle : on le dit clairement
+const enRetard = [...document.querySelectorAll('[data-verif]')].filter(l => Date.now() - l.dataset.verif > 26 * 3600e3);
+if (enRetard.length) {{
+  const r = document.getElementById('retard');
+  r.textContent = '⚠️ Pas de vérification réussie depuis plus de 26 h : '
+    + enRetard.map(l => l.textContent.split(' : ')[1]).join(', ') + '. Les places affichées ont pu changer.';
+  r.classList.remove('cache');
+}}
 </script>
 </body>
 </html>

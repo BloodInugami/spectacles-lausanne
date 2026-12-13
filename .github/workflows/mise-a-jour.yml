@@ -6,7 +6,7 @@ on:
     - cron: "23 6-21 * * *" # passage rapide chaque heure, ~7h-22h en hiver (8h-23h en été)
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
   push:                    # le PC a poussé un nouvel état : on republie seulement la page
-    paths: ["donnees/etat.json", "page.py"]
+    paths: ["donnees/etat.json", "donnees/verifications.json", "page.py"]
 
 permissions:
   contents: write
@@ -20,6 +20,8 @@ concurrency:
 jobs:
   maj:
     runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Zurich   # les heures de l'état sont en heure suisse
     environment:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
@@ -70,7 +72,6 @@ jobs:
         if: github.event_name != 'push'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          TZ: Europe/Zurich
         run: python lancer.py ${{ steps.mode.outputs.options }}
 
       - name: Garder l'état pour demain
@@ -78,7 +79,7 @@ jobs:
         run: |
           git config user.name "spectacles-bot"
           git config user.email "spectacles-bot@users.noreply.github.com"
-          git add donnees/etat.json
+          git add donnees/etat.json donnees/verifications.json
           git diff --cached --quiet || git commit -m "Mise à jour du $(date '+%F %H:%M')"
           # si le PC a poussé entre-temps, sa version l'emporte (lui seul lit l'agenda)
           git pull --rebase -X ours --quiet && git push

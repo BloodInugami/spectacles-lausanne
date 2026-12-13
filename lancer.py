@@ -41,6 +41,9 @@ def de_la_source(s, nom):
 # Salles déjà suivies par un lecteur dédié : on ignore leurs entrées dans l'agenda
 SALLES_SUIVIES = ("petit theatre", "marionnettes de lausanne", "vidy")
 ETAT = ICI / "donnees" / "etat.json"
+# Heure de la dernière lecture réussie de chaque source. Fichier à part, enregistré à chaque passage
+# même si aucun spectacle n'a changé : c'est lui qui donne l'heure affichée sur le site.
+VERIFICATIONS = ICI / "donnees" / "verifications.json"
 JOURNAL = ICI / "donnees" / "alertes.log"
 SORTIE = ICI / "site" / "index.html"
 
@@ -81,7 +84,10 @@ def avec_navigateur(spectacles, ancien, cfg, maintenant, lire=True):
     if lire and urls and (age is None or age >= cfg.get("navigateur_tous_les_n_jours", 3) or nouvelles) \
             and navigateur.disponible() and "--sans-navigateur" not in sys.argv:
         lus = navigateur.lire(urls)
-        cache = {"maj": maintenant.isoformat(timespec="minutes"),
+        instant = maintenant.isoformat(timespec="minutes")
+        # « maj » : dernière tentative ; « verifie » : dernière fois où toutes les pages ont été lues
+        cache = {"maj": instant,
+                 "verifie": instant if len(lus) == len(urls) else cache.get("verifie", cache["maj"]),
                  "resultats": {**cache["resultats"],
                                **{u: {"reps": [vars(r) for r in reps], "tarifs": tarifs}
                                   for u, (reps, tarifs) in lus.items()}}}
@@ -100,6 +106,13 @@ def charger_etat():
     if ETAT.exists():
         return json.loads(ETAT.read_text())
     return None
+
+
+def charger_verifications(etat):
+    """{source: heure ISO de la dernière lecture réussie}."""
+    if VERIFICATIONS.exists():
+        return json.loads(VERIFICATIONS.read_text())
+    return {n: etat["maj"] for n in SOURCES if n not in etat.get("erreurs", {})} if etat else {}
 
 
 def alerte_places(motif, s):
@@ -193,7 +206,8 @@ def main():
     if "--page-seulement" in sys.argv:
         # le PC a poussé un nouvel état : GitHub n'a qu'à refaire la page
         SORTIE.parent.mkdir(exist_ok=True)
-        SORTIE.write_text(page.generer(charger_etat(), cfg))
+        etat = charger_etat()
+        SORTIE.write_text(page.generer(etat, cfg, charger_verifications(etat)))
         return
     ancien = charger_etat()
     maintenant = datetime.now()
@@ -207,6 +221,7 @@ def main():
                         if s.prix_adulte is not None} if rapide else None,
     }
 
+    verifications = charger_verifications(ancien)
     spectacles, erreurs = [], {}
     for nom, module in SOURCES.items():
         if rapide and nom not in RAPIDES:
@@ -215,7 +230,17 @@ def main():
                 erreurs[nom] = ancien["erreurs"][nom]
             continue
         try:
-            spectacles += module(cfg, ctx)
+            lus = module(cfg, ctx)
+            if not lus and any(de_la_source(s, nom) and s.futures(maintenant) for s in anciens.values()):
+                # la page a répondu mais on n'y reconnaît plus rien : ce n'est pas une vérification réussie
+                raise RuntimeError("aucun spectacle lu alors qu'il y en avait au passage précédent")
+            spectacles += lus
+            if nom == "cinemas" and cinemas.pannes:
+                # les autres cinémas sont à jour, celui en panne garde ses séances précédentes
+                erreurs[nom] = "\n".join(cinemas.pannes.values())
+                spectacles += [s for s in anciens.values() if s.source in cinemas.pannes]
+            else:
+                verifications[nom] = maintenant.isoformat(timespec="minutes")
         except Exception:
             erreurs[nom] = traceback.format_exc(limit=3)
             # source en panne : on reprend ses spectacles de la veille pour ne pas
@@ -258,8 +283,9 @@ def main():
     else:
         ETAT.parent.mkdir(exist_ok=True)
         ETAT.write_text(json_dump(etat))
+    VERIFICATIONS.write_text(json_dump(verifications) + "\n")
     SORTIE.parent.mkdir(exist_ok=True)
-    SORTIE.write_text(page.generer(etat, cfg, verifie=maintenant))
+    SORTIE.write_text(page.generer(etat, cfg, verifications))
 
     print(f"{'Passage rapide : ' if rapide else ''}{len(spectacles)} spectacles, {sum(s.statut() == OUVERT for s in spectacles)} avec des places, "
           f"{len(alertes)} alerte(s), sources en panne : {', '.join(erreurs) or 'aucune'}")

@@ -14,7 +14,13 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
 - Passage rapide (`--rapide`) chaque heure ~7h-22h chez GitHub : seulement le Petit Théâtre et les Marionnettes,
   et seulement les spectacles retenus ou nouveaux ; le reste vient du dernier passage complet.
-  L'état n'est réécrit (et commité) que s'il a vraiment changé.
+  `etat.json` n'est réécrit que s'il a vraiment changé.
+- Le même passage rapide existe sur le PC (8h53 à 21h53, timer `spectacles-lausanne-rapide.timer` →
+  `synchroniser.sh --rapide`), car GitHub peut retarder ou sauter ses passages programmés. Il est sauté si un autre
+  passage est en cours, si le PC a vérifié il y a moins de 45 min ou si GitHub l'a fait dans l'heure (`github_recent.py`).
+- `donnees/verifications.json` : heure de la dernière lecture **réussie** de chaque source, commitée à chaque passage.
+  C'est l'heure affichée sur le site (début du passage) ; une source en panne garde son ancienne heure,
+  et la page avertit au-delà de 26 h.
 - `donnees/alertes.log` : historique des alertes.
 
 ## Politesse envers les sites
@@ -54,4 +60,4 @@ Le cinéma a son onglet sur le site et ne déclenche pas d'alerte ntfy.
 Âge : « dès X ans » est gardé si 4 ≤ X ≤ 9 ; une tranche (« 3–7 ans », ou âge suggéré des cinémas) si elle croise 4–9.
 
 Chaque source expose `recuperer()` qui renvoie une liste de `Spectacle` (voir `commun.py`).
-Si une source plante, ses données de la veille sont conservées et la page affiche un bandeau.
+Si une source plante (ou ne renvoie plus rien), ses données d'avant sont conservées et la page affiche un bandeau.
