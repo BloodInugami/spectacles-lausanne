@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T21:41",
+ "maj": "2026-12-14T08:05",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,9 +77,7 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {
-  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 91, in telecharger\n    return _brut(url)\n           ^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 42, in _brut\n    with urllib.request.urlopen(req, timeout=30) as r:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 233, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg, ctx: leprogramme.recuperer(cfg[\"villes\"]),\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\ncommun.SiteEnRetrait: https://vd.leprogramme.ch/spectacle-enfants : refus 403\n"
- },
+ "erreurs": {},
  "navigateur": {
   "maj": "2026-12-12T21:43",
   "resultats": {
@@ -1056,30 +1054,6 @@
     "cle": "marionnettes:nosferatu"
    }
   },
-  "marionnettes:a-la-recherche-du-doudou": {
-   "statut": "bientot",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "marionnettes",
-    "ident": "a-la-recherche-du-doudou",
-    "titre": "À la recherche du doudou",
-    "lieu": "Marionnettes",
-    "url": "https://www.marionnettes-lausanne.ch/spectacle/a-la-recherche-du-doudou/",
-    "age_min": 4.0,
-    "age_max": null,
-    "periode": "Du 9 décembre 2026 au 13 décembre 2026",
-    "duree": "Env. 40 min",
-    "ouverture": "",
-    "billetterie": "",
-    "prix_adulte": 13.0,
-    "prix_enfant": 13.0,
-    "prix_texte": "",
-    "image": "https://www.marionnettes-lausanne.ch/wp-content/uploads/2026/09/Mari26_Doudou_1000x1000_fdblanc-300x300.jpg",
-    "genre": "spectacle",
-    "representations": [],
-    "cle": "marionnettes:a-la-recherche-du-doudou"
-   }
-  },
   "marionnettes:un-ocean-damour": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1200,20 +1174,6 @@
     "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
     "genre": "spectacle",
     "representations": [
-     {
-      "debut": "2026-12-13T11:30:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419543"
-     },
-     {
-      "debut": "2026-12-13T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229289419544"
-     },
      {
       "debut": "2026-12-15T10:15:00",
       "statut": "complet",
@@ -2067,13 +2027,6 @@
     "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-13T11:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=9594aa8c-d16f-47b1-9eaf-f77c9b30b15b"
-     },
      {
       "debut": "2026-12-16T15:00:00",
       "statut": "dispo",
