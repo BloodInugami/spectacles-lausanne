@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T08:05",
+ "maj": "2026-12-14T20:40",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -525,7 +525,7 @@
      {
       "debut": "2026-12-31T17:00:00",
       "statut": "dispo",
-      "places": 6,
+      "places": 9,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      },
@@ -627,7 +627,7 @@
      {
       "debut": "2027-02-07T17:00:00",
       "statut": "dispo",
-      "places": 13,
+      "places": 11,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      }
@@ -789,7 +789,7 @@
      {
       "debut": "2027-03-03T17:00:00",
       "statut": "dispo",
-      "places": 27,
+      "places": 25,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -803,7 +803,7 @@
      {
       "debut": "2027-03-06T14:00:00",
       "statut": "dispo",
-      "places": 15,
+      "places": 13,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
