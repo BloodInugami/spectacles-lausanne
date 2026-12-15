@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T08:02",
+ "maj": "2026-12-15T21:55",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -531,7 +531,7 @@
      {
       "debut": "2026-12-31T17:00:00",
       "statut": "dispo",
-      "places": 9,
+      "places": 6,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      },
@@ -721,7 +721,7 @@
      {
       "debut": "2027-02-27T11:00:00",
       "statut": "dispo",
-      "places": 38,
+      "places": 34,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
      },
@@ -795,7 +795,7 @@
      {
       "debut": "2027-03-03T17:00:00",
       "statut": "dispo",
-      "places": 25,
+      "places": 22,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -1130,7 +1130,7 @@
      {
       "debut": "2027-03-03T15:00:00",
       "statut": "dispo",
-      "places": 165,
+      "places": 148,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
      },
