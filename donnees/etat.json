@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T01:00",
+ "maj": "2026-12-15T08:02",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,9 +77,7 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {
-  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 91, in telecharger\n    return _brut(url)\n           ^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 42, in _brut\n    with urllib.request.urlopen(req, timeout=30) as r:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 233, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg, ctx: leprogramme.recuperer(cfg[\"villes\"]),\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\ncommun.SiteEnRetrait: https://vd.leprogramme.ch/spectacle-enfants : refus 403\n"
- },
+ "erreurs": {},
  "navigateur": {
   "maj": "2026-12-12T21:43",
   "resultats": {
