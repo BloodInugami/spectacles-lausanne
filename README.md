@@ -7,15 +7,15 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
   `--sans-alerte` pour tester sans notifier.
 - `config.json` : tranche d'âge, villes retenues pour l'agenda, mots exclus (bébé…), canal ntfy, notifications bureau.
 - Deux mises à jour quotidiennes qui partagent `donnees/etat.json` (donc pas d'alerte en double) :
-  - GitHub Actions vers 7h (`.github/workflows/mise-a-jour.yml`), publie https://bloodinugami.github.io/spectacles-lausanne/ ;
+  - GitHub Actions à 7h, lancé par cron-job.org (`.github/workflows/mise-a-jour.yml`), publie https://bloodinugami.github.io/spectacles-lausanne/ ;
     leprogramme.ch bloque les serveurs de GitHub : l'agenda y est repris de l'état, places relues sur les billetteries.
-    GitHub saute ou retarde souvent ses horaires : les passages sont aussi lancés de l'extérieur par cron-job.org
+    GitHub sautait ou retardait ses horaires internes (retirés) : les passages sont lancés de l'extérieur par cron-job.org
     (appel `workflow_dispatch`, entrée `mode` = `complet` à 7h, `rapide` à 7h23-22h23), avec une clé GitHub limitée à
     « Actions » sur ce dépôt (à renouveler chaque année). La mise en ligne de la page est retentée deux fois si elle échoue.
   - Le PC vers 8h : timer systemd `spectacles-lausanne.timer` → `synchroniser.sh` (pull, mise à jour complète, push) ;
     le push déclenche la republication de la page. Rattrapé au démarrage si le PC était éteint.
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
-- Passage rapide (`--rapide`) chaque heure ~7h-22h chez GitHub : seulement le Petit Théâtre et les Marionnettes,
+- Passage rapide (`--rapide`) chaque heure 7h23-22h23 chez GitHub (via cron-job.org) : seulement le Petit Théâtre et les Marionnettes,
   et seulement les spectacles retenus ou nouveaux ; le reste vient du dernier passage complet.
   `etat.json` n'est réécrit que s'il a vraiment changé.
 - Le même passage rapide existe sur le PC (8h53 à 21h53, timer `spectacles-lausanne-rapide.timer` →

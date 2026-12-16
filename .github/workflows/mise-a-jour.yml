@@ -1,9 +1,8 @@
 name: Mise à jour
 
 on:
-  schedule:
-    - cron: "0 6 * * *"     # passage complet : 7h en hiver, 8h en été (heure suisse)
-    - cron: "23 6-21 * * *" # passage rapide chaque heure, ~7h-22h en hiver (8h-23h en été)
+  # Plus d'horaire interne : GitHub les sautait ou les lançait des heures en retard.
+  # cron-job.org appelle workflow_dispatch : complet à 7h, rapide à 7h23-22h23 (heure suisse).
   workflow_dispatch:       # bouton « Run workflow », ou déclencheur extérieur (cron-job.org), car GitHub saute souvent ses horaires
     inputs:
       mode:
@@ -47,7 +46,7 @@ jobs:
       - name: Passage rapide ou complet ?
         id: mode
         run: |
-          if [ "${{ github.event.schedule }}" = "23 6-21 * * *" ] || [ "${{ inputs.mode }}" = "rapide" ]; then
+          if [ "${{ inputs.mode }}" = "rapide" ]; then
             echo "options=--rapide" >> "$GITHUB_OUTPUT"
             # départ décalé au hasard (0 à 5 min) pour ne pas arriver pile à l'heure sur les sites
             sleep $((RANDOM % 300))
