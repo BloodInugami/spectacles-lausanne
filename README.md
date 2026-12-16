@@ -9,6 +9,9 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
 - Deux mises à jour quotidiennes qui partagent `donnees/etat.json` (donc pas d'alerte en double) :
   - GitHub Actions vers 7h (`.github/workflows/mise-a-jour.yml`), publie https://bloodinugami.github.io/spectacles-lausanne/ ;
     leprogramme.ch bloque les serveurs de GitHub : l'agenda y est repris de l'état, places relues sur les billetteries.
+    GitHub saute ou retarde souvent ses horaires : les passages sont aussi lancés de l'extérieur par cron-job.org
+    (appel `workflow_dispatch`, entrée `mode` = `complet` à 7h, `rapide` à 7h23-22h23), avec une clé GitHub limitée à
+    « Actions » sur ce dépôt (à renouveler chaque année). La mise en ligne de la page est retentée deux fois si elle échoue.
   - Le PC vers 8h : timer systemd `spectacles-lausanne.timer` → `synchroniser.sh` (pull, mise à jour complète, push) ;
     le push déclenche la republication de la page. Rattrapé au démarrage si le PC était éteint.
   `journalctl --user -u spectacles-lausanne -n 20` pour voir le dernier passage.
@@ -29,6 +32,7 @@ Alertes sur le téléphone via ntfy (canal dans `config.json`).
 
 - `robots.txt` respecté (chemins interdits, `Crawl-delay` × 1,5 ; 3 s minimum entre deux pages d'un même site).
 - Au premier refus (401/403/429), on ne retourne plus sur ce site jusqu'au passage suivant ; la page garde les données d'avant.
+- GitHub ne va jamais sur leprogramme.ch (refus permanent) : il garde l'agenda lu par le PC.
 - Identification honnête (User-Agent avec l'adresse du dépôt), départ des passages horaires décalé au hasard.
 - Pas de contournement : pas de faux navigateur, pas de changement d'IP. leprogramme.ch bloque GitHub, il est lu depuis le PC.
 

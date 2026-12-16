@@ -32,6 +32,7 @@ SOURCES = {
 # Passage rapide (toutes les heures en journée) : seulement les sources où les places bougent vite
 # et sont publiées précisément ; les autres sont reprises du dernier passage complet
 RAPIDES = ("petit-theatre", "marionnettes")
+SUR_GITHUB = bool(os.environ.get("GITHUB_ACTIONS"))
 # Une source peut produire des spectacles sous plusieurs noms (un par cinéma)
 PRODUITS = {"cinemas": ("cityclub", "cinematheque", "cinerive")}
 
@@ -224,8 +225,18 @@ def main():
     verifications = charger_verifications(ancien)
     spectacles, erreurs = [], {}
     for nom, module in SOURCES.items():
-        if rapide and nom not in RAPIDES:
-            spectacles += [s for s in anciens.values() if de_la_source(s, nom)]
+        # leprogramme.ch refuse toujours les serveurs de GitHub : on n'y retourne pas (politesse),
+        # on garde l'agenda lu par le PC et on relit seulement les places sur les billetteries
+        agenda_du_pc = nom == "leprogramme" and SUR_GITHUB and ancien is not None
+        if (rapide and nom not in RAPIDES) or agenda_du_pc:
+            repris = [s for s in anciens.values() if de_la_source(s, nom)]
+            if agenda_du_pc and not rapide:
+                for s in repris:
+                    try:
+                        billetteries.rafraichir(s)
+                    except Exception:
+                        pass
+            spectacles += repris
             if nom in ancien.get("erreurs", {}):
                 erreurs[nom] = ancien["erreurs"][nom]
             continue

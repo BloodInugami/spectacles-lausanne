@@ -4,7 +4,13 @@ on:
   schedule:
     - cron: "0 6 * * *"     # passage complet : 7h en hiver, 8h en été (heure suisse)
     - cron: "23 6-21 * * *" # passage rapide chaque heure, ~7h-22h en hiver (8h-23h en été)
-  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+  workflow_dispatch:       # bouton « Run workflow », ou déclencheur extérieur (cron-job.org), car GitHub saute souvent ses horaires
+    inputs:
+      mode:
+        description: "complet ou rapide"
+        type: choice
+        options: [complet, rapide]
+        default: complet
   push:                    # le PC a poussé un nouvel état : on republie seulement la page
     paths: ["donnees/etat.json", "donnees/verifications.json", "page.py"]
 
@@ -24,7 +30,7 @@ jobs:
       TZ: Europe/Zurich   # les heures de l'état sont en heure suisse
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.essai1.outputs.page_url || steps.essai2.outputs.page_url || steps.deploiement.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -41,7 +47,7 @@ jobs:
       - name: Passage rapide ou complet ?
         id: mode
         run: |
-          if [ "${{ github.event.schedule }}" = "23 6-21 * * *" ]; then
+          if [ "${{ github.event.schedule }}" = "23 6-21 * * *" ] || [ "${{ inputs.mode }}" = "rapide" ]; then
             echo "options=--rapide" >> "$GITHUB_OUTPUT"
             # départ décalé au hasard (0 à 5 min) pour ne pas arriver pile à l'heure sur les sites
             sleep $((RANDOM % 300))
@@ -88,5 +94,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # la mise en ligne échoue parfois chez GitHub (« No artifacts named github-pages ») : on retente
+      - id: essai1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Attendre avant de retenter
+        if: steps.essai1.outcome == 'failure'
+        run: sleep 60
+      - id: essai2
+        if: steps.essai1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Attendre avant le dernier essai
+        if: steps.essai1.outcome == 'failure' && steps.essai2.outcome == 'failure'
+        run: sleep 180
       - id: deploiement
+        if: steps.essai1.outcome == 'failure' && steps.essai2.outcome == 'failure'
         uses: actions/deploy-pages@v4
