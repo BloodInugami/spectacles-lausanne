@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T21:55",
+ "maj": "2026-12-16T02:47",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,9 +77,12 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {},
+ "erreurs": {
+  "leprogramme": "Traceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 91, in telecharger\n    return _brut(url)\n           ^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/commun.py\", line 42, in _brut\n    with urllib.request.urlopen(req, timeout=30) as r:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 233, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 29, in <lambda>\n    \"leprogramme\": lambda cfg, ctx: leprogramme.recuperer(cfg[\"villes\"]),\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/leprogramme.py\", line 21, in recuperer\n    premiere = telecharger(BASE)\n               ^^^^^^^^^^^^^^^^^\ncommun.SiteEnRetrait: https://vd.leprogramme.ch/spectacle-enfants : refus 403\n"
+ },
  "navigateur": {
-  "maj": "2026-12-12T21:43",
+  "maj": "2026-12-16T02:47",
+  "verifie": "2026-12-16T02:47",
   "resultats": {
    "https://arsenic.ch/spectacle/primala-casse-junk-food": {
     "reps": [
@@ -186,40 +189,7 @@
       "lien": "https://theatre221.ch/events/mamimouru"
      }
     ],
-    "tarifs": [
-     [
-      "Tarif de soutien",
-      30.0
-     ],
-     [
-      "Tarif plein",
-      25.0
-     ],
-     [
-      "Tarif réduit",
-      15.0
-     ],
-     [
-      "Cultissime",
-      8.0
-     ],
-     [
-      "Abonnement culturel de la Ville de Lausanne",
-      8.0
-     ],
-     [
-      "Grand 8",
-      8.0
-     ],
-     [
-      "Passculture",
-      5.0
-     ],
-     [
-      "Enfant (4 à 13 ans)",
-      10.0
-     ]
-    ]
+    "tarifs": []
    },
    "https://theatre221.ch/events/soleil-de-sirius/": {
     "reps": [
@@ -315,40 +285,7 @@
       "lien": "https://theatre221.ch/events/soleil-de-sirius/"
      }
     ],
-    "tarifs": [
-     [
-      "Tarif de soutien",
-      30.0
-     ],
-     [
-      "Tarif plein",
-      25.0
-     ],
-     [
-      "Tarif réduit",
-      15.0
-     ],
-     [
-      "Cultissime",
-      8.0
-     ],
-     [
-      "Abonnement culturel de la Ville de Lausanne",
-      8.0
-     ],
-     [
-      "Grand 8",
-      8.0
-     ],
-     [
-      "Passculture",
-      5.0
-     ],
-     [
-      "Enfant (4 à 13 ans)",
-      10.0
-     ]
-    ]
+    "tarifs": []
    }
   }
  },
@@ -1180,20 +1117,6 @@
     "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
     "genre": "spectacle",
     "representations": [
-     {
-      "debut": "2026-12-15T10:15:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979321"
-     },
-     {
-      "debut": "2026-12-15T14:15:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979324"
-     },
      {
       "debut": "2026-12-16T10:15:00",
       "statut": "complet",
