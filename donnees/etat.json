@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T14:23",
+ "maj": "2026-12-17T18:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -967,7 +967,7 @@
      {
       "debut": "2027-01-16T17:00:00",
       "statut": "dispo",
-      "places": 74,
+      "places": 70,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
      },
