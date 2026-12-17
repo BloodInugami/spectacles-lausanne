@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T12:27",
+ "maj": "2026-12-17T14:23",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1086,45 +1086,6 @@
      }
     ],
     "cle": "marionnettes:la-chance"
-   }
-  },
-  "vidy:buchettino": {
-   "statut": "complet",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "vidy",
-    "ident": "buchettino",
-    "titre": "Buchettino",
-    "lieu": "Vidy",
-    "url": "https://vidy.ch/fr/evenement/buchettino/",
-    "age_min": 7.0,
-    "age_max": null,
-    "periode": "Du 9 au 17 décembre 2026",
-    "duree": "",
-    "ouverture": "",
-    "billetterie": "https://vidy.ch/fr/evenement/buchettino/",
-    "prix_adulte": null,
-    "prix_enfant": null,
-    "prix_texte": "",
-    "image": "https://vidy.ch/wp-content/uploads/2026/05/85df4d53-e27c-46f7-b5c7-efa97d23148f.jpg",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-17T10:15:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": "high",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979323"
-     },
-     {
-      "debut": "2026-12-17T14:15:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": "none",
-      "lien": "https://billetterie.vidy.ch/selection/event/seat?productId=10229286972774&perfId=10229305979325"
-     }
-    ],
-    "cle": "vidy:buchettino"
    }
   },
   "leprogramme:mamimouruotisthaismartin@theatre221": {
