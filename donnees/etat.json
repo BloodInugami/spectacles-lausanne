@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T07:01",
+ "maj": "2026-12-17T10:26",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -287,13 +287,7 @@
    }
   }
  },
- "liberations": [
-  {
-   "cle": "vidy:buchettino",
-   "debut": "2026-12-17T10:15:00",
-   "detecte": "2026-12-15"
-  }
- ],
+ "liberations": [],
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
    "statut": "complet",
@@ -568,7 +562,7 @@
      {
       "debut": "2027-02-07T17:00:00",
       "statut": "dispo",
-      "places": 9,
+      "places": 3,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      }
@@ -1095,7 +1089,7 @@
    }
   },
   "vidy:buchettino": {
-   "statut": "ouvert",
+   "statut": "complet",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "vidy",
