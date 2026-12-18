@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T22:23",
+ "maj": "2026-12-18T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,9 +77,7 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {
-  "marionnettes": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1357, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\nOSError: [Errno 101] Network is unreachable\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 244, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 27, in <lambda>\n    \"marionnettes\": lambda cfg, ctx: marionnettes.recuperer(ctx[\"a_relire\"], ctx[\"prix_connus\"]),\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/marionnettes.py\", line 29, in recuperer\n    accueil = telecharger(SITE)\n              ^^^^^^^^^^^^^^^^^\nurllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>\n"
- },
+ "erreurs": {},
  "navigateur": {
   "maj": "2026-12-16T02:47",
   "verifie": "2026-12-16T02:47",
