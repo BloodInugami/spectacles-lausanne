@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T07:01",
+ "maj": "2026-12-18T11:24",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -476,7 +476,7 @@
    }
   },
   "petit-theatre:degueu": {
-   "statut": "ouvert",
+   "statut": "complet",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "petit-theatre",
@@ -561,8 +561,8 @@
      },
      {
       "debut": "2027-02-07T17:00:00",
-      "statut": "dispo",
-      "places": 3,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      }
@@ -731,7 +731,7 @@
      {
       "debut": "2027-03-04T19:00:00",
       "statut": "dispo",
-      "places": 23,
+      "places": 20,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
