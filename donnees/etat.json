@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T10:24",
+ "maj": "2026-12-19T14:28",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -687,7 +687,7 @@
      {
       "debut": "2027-03-03T17:00:00",
       "statut": "dispo",
-      "places": 19,
+      "places": 18,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
