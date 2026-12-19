@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T18:26",
+ "maj": "2026-12-19T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -79,8 +79,8 @@
  ],
  "erreurs": {},
  "navigateur": {
-  "maj": "2026-12-16T02:47",
-  "verifie": "2026-12-16T02:47",
+  "maj": "2026-12-19T07:01",
+  "verifie": "2026-12-19T07:01",
   "resultats": {
    "https://arsenic.ch/spectacle/primala-casse-junk-food": {
     "reps": [
@@ -125,53 +125,10 @@
       "lien": "https://theatre221.ch/events/casting-kids"
      }
     ],
-    "tarifs": [
-     [
-      "Tarif de soutien",
-      30.0
-     ],
-     [
-      "Tarif adulte pour événement enfants",
-      15.0
-     ],
-     [
-      "Cultissime",
-      8.0
-     ],
-     [
-      "Abonnement culturel de la Ville de Lausanne",
-      8.0
-     ],
-     [
-      "Grand 8",
-      8.0
-     ],
-     [
-      "Passculture",
-      5.0
-     ],
-     [
-      "Enfant (4 à 13 ans)",
-      5.0
-     ]
-    ]
+    "tarifs": []
    },
    "https://theatre221.ch/events/mamimouru": {
     "reps": [
-     {
-      "debut": "2026-12-17T19:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     },
-     {
-      "debut": "2026-12-18T19:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     },
      {
       "debut": "2026-12-19T19:00:00",
       "statut": "dispo",
@@ -1115,20 +1072,6 @@
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
     "genre": "spectacle",
     "representations": [
-     {
-      "debut": "2026-12-17T19:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     },
-     {
-      "debut": "2026-12-18T19:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     },
      {
       "debut": "2026-12-19T19:00:00",
       "statut": "dispo",
