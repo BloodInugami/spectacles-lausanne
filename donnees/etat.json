@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T08:26",
+ "maj": "2026-12-19T10:24",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -2982,38 +2982,6 @@
      }
     ],
     "cle": "cinerive:joyeusejungle"
-   }
-  },
-  "cinerive:lenoeldernestetcelestine": {
-   "statut": "a_verifier",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cinerive",
-    "ident": "lenoeldernestetcelestine",
-    "titre": "Le noël d'ernest et célestine",
-    "lieu": "Cinérive (Vevey, Montreux)",
-    "url": "https://cinerive.com/fr/PtitesPlanetes/LeNoelDErnestEtCelestine-191226",
-    "age_min": 3.0,
-    "age_max": 6.0,
-    "periode": "",
-    "duree": "",
-    "ouverture": "",
-    "billetterie": "https://cinerive.com/fr/PtitesPlanetes/LeNoelDErnestEtCelestine-191226",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "",
-    "image": "https://cinerive.com/sites/default/files/styles/header_small/public/2026-07/HEADER%20-%20LE%20NO%C3%8BL%20D%27ERNEST%20ET%20CELESTINE_0.jpg?h=15406786&itok=A0nUz4U-",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-19T10:00:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://ticketonline.cinerive.com/Cinerive/Show/1154510"
-     }
-    ],
-    "cle": "cinerive:lenoeldernestetcelestine"
    }
   },
   "cinerive:lesecretdesmesanges": {
