@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T07:01",
+ "maj": "2026-12-19T08:26",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1036,7 +1036,7 @@
      {
       "debut": "2027-03-07T11:00:00",
       "statut": "dispo",
-      "places": 164,
+      "places": 161,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
      },
