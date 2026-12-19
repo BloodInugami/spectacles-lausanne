@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T15:23",
+ "maj": "2026-12-19T21:28",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1144,8 +1144,8 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://theatre221.ch/events/casting-kids",
-    "prix_adulte": 15.0,
-    "prix_enfant": 5.0,
+    "prix_adulte": null,
+    "prix_enfant": null,
     "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
     "genre": "spectacle",
@@ -1906,7 +1906,7 @@
     "representations": [
      {
       "debut": "2026-12-20T14:00:00",
-      "statut": "dispo",
+      "statut": "complet",
       "places": null,
       "niveau": null,
       "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=68c02bde-6c9a-43a1-bcb4-d7ccf62f0af2"
