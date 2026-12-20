@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T21:28",
+ "maj": "2026-12-20T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -708,7 +708,7 @@
      {
       "debut": "2027-03-06T17:30:00",
       "statut": "dispo",
-      "places": 20,
+      "places": 18,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -1844,13 +1844,6 @@
     "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F609ed98d-a035-4451-940c-94f91bee6bc0.webp&w=480&fit=outside&we&q=80",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-19T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=d6be9ad9-9874-4116-a006-3885fe7c6e76"
-     },
      {
       "debut": "2026-12-20T11:00:00",
       "statut": "dispo",
