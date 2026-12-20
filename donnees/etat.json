@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T08:02",
+ "maj": "2026-12-20T17:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1049,45 +1049,6 @@
      }
     ],
     "cle": "marionnettes:la-chance"
-   }
-  },
-  "leprogramme:mamimouruotisthaismartin@theatre221": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "leprogramme",
-    "ident": "mamimouruotisthaismartin@theatre221",
-    "titre": "Mamimouru | Otis Thaïs Martin",
-    "lieu": "Théâtre 2·21",
-    "url": "https://vd.leprogramme.ch/autres-spectacles/mamimouru-otis-thais-martin/lausanne/theatre-221//spectacle-enfants/",
-    "age_min": 8.0,
-    "age_max": null,
-    "periode": "Du 17 au 20 Décembre 2026",
-    "duree": "",
-    "ouverture": "",
-    "billetterie": "https://theatre221.ch/events/mamimouru",
-    "prix_adulte": null,
-    "prix_enfant": null,
-    "prix_texte": "de 10 à 30 CHF",
-    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-08-140708/1788869228.jpg",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-19T19:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     },
-     {
-      "debut": "2026-12-20T17:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/mamimouru"
-     }
-    ],
-    "cle": "leprogramme:mamimouruotisthaismartin@theatre221"
    }
   },
   "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole": {
