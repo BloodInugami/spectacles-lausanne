@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T22:23",
+ "maj": "2026-12-21T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -77,9 +77,7 @@
   "petit-theatre:zuza",
   "vidy:buchettino"
  ],
- "erreurs": {
-  "marionnettes": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1357, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\nOSError: [Errno 101] Network is unreachable\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 244, in main\n    lus = module(cfg, ctx)\n          ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/lancer.py\", line 27, in <lambda>\n    \"marionnettes\": lambda cfg, ctx: marionnettes.recuperer(ctx[\"a_relire\"], ctx[\"prix_connus\"]),\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/spectacles-lausanne/spectacles-lausanne/sources/marionnettes.py\", line 29, in recuperer\n    accueil = telecharger(SITE)\n              ^^^^^^^^^^^^^^^^^\nurllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>\n"
- },
+ "erreurs": {},
  "navigateur": {
   "maj": "2026-12-19T07:01",
   "verifie": "2026-12-19T07:01",
@@ -1808,13 +1806,6 @@
     "genre": "cinema",
     "representations": [
      {
-      "debut": "2026-12-20T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=6ed4c7e3-d6f0-4574-9d68-e6dce804bb36"
-     },
-     {
       "debut": "2026-12-21T15:00:00",
       "statut": "dispo",
       "places": null,
@@ -1860,13 +1851,6 @@
     "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-20T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=68c02bde-6c9a-43a1-bcb4-d7ccf62f0af2"
-     },
      {
       "debut": "2026-12-22T15:00:00",
       "statut": "dispo",
