@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T22:25",
+ "maj": "2026-12-22T07:02",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -79,8 +79,8 @@
  ],
  "erreurs": {},
  "navigateur": {
-  "maj": "2026-12-19T07:01",
-  "verifie": "2026-12-19T07:01",
+  "maj": "2026-12-22T07:02",
+  "verifie": "2026-12-22T07:02",
   "resultats": {
    "https://arsenic.ch/spectacle/primala-casse-junk-food": {
     "reps": [
@@ -104,13 +104,6 @@
    "https://theatre221.ch/events/casting-kids": {
     "reps": [
      {
-      "debut": "2026-12-19T16:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/casting-kids"
-     },
-     {
       "debut": "2027-03-06T16:00:00",
       "statut": "dispo",
       "places": null,
@@ -125,7 +118,36 @@
       "lien": "https://theatre221.ch/events/casting-kids"
      }
     ],
-    "tarifs": []
+    "tarifs": [
+     [
+      "Tarif de soutien",
+      30.0
+     ],
+     [
+      "Tarif adulte pour événement enfants",
+      15.0
+     ],
+     [
+      "Cultissime",
+      8.0
+     ],
+     [
+      "Abonnement culturel de la Ville de Lausanne",
+      8.0
+     ],
+     [
+      "Grand 8",
+      8.0
+     ],
+     [
+      "Passculture",
+      5.0
+     ],
+     [
+      "Enfant (4 à 13 ans)",
+      5.0
+     ]
+    ]
    },
    "https://theatre221.ch/events/mamimouru": {
     "reps": [
@@ -244,16 +266,10 @@
    }
   }
  },
- "liberations": [
-  {
-   "cle": "petit-theatre:le-dernier-yeti",
-   "debut": "2026-12-31T21:00:00",
-   "detecte": "2026-12-18"
-  }
- ],
+ "liberations": [],
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
-   "statut": "ouvert",
+   "statut": "complet",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "petit-theatre",
@@ -429,8 +445,8 @@
      },
      {
       "debut": "2026-12-31T21:00:00",
-      "statut": "dispo",
-      "places": 1,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      }
@@ -1417,19 +1433,12 @@
     "duree": "",
     "ouverture": "",
     "billetterie": "https://theatre221.ch/events/casting-kids",
-    "prix_adulte": null,
-    "prix_enfant": null,
+    "prix_adulte": 15.0,
+    "prix_enfant": 5.0,
     "prix_texte": "de 10 à 30 CHF",
     "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-09-07-161923/1788790763.jpg",
     "genre": "spectacle",
     "representations": [
-     {
-      "debut": "2026-12-19T16:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://theatre221.ch/events/casting-kids"
-     },
      {
       "debut": "2027-03-06T16:00:00",
       "statut": "dispo",
@@ -1784,52 +1793,6 @@
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
    }
   },
-  "cityclub:pat-et-mat-mission-noel": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "pat-et-mat-mission-noel",
-    "titre": "Pat et Mat : mission Noël",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
-    "age_min": 6.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "48 min",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F609ed98d-a035-4451-940c-94f91bee6bc0.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-21T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=cb19a2cb-435a-495a-a5e0-74018ba2cc1f"
-     },
-     {
-      "debut": "2026-12-23T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=6068c825-7cb5-4704-b38f-164b02eaaf8a"
-     },
-     {
-      "debut": "2026-12-27T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=bffd123a-1ed9-4706-b2e6-ea4da25995f2"
-     }
-    ],
-    "cle": "cityclub:pat-et-mat-mission-noel"
-   }
-  },
   "cityclub:le-noel-dernest-et-celestine": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1881,6 +1844,45 @@
      }
     ],
     "cle": "cityclub:le-noel-dernest-et-celestine"
+   }
+  },
+  "cityclub:pat-et-mat-mission-noel": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "pat-et-mat-mission-noel",
+    "titre": "Pat et Mat : mission Noël",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "48 min",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F609ed98d-a035-4451-940c-94f91bee6bc0.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-23T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=6068c825-7cb5-4704-b38f-164b02eaaf8a"
+     },
+     {
+      "debut": "2026-12-27T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/pat-et-mat-mission-noel/?seance=bffd123a-1ed9-4706-b2e6-ea4da25995f2"
+     }
+    ],
+    "cle": "cityclub:pat-et-mat-mission-noel"
    }
   },
   "cityclub:le-poisson-arc-en-ciel": {
