@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T22:26",
+ "maj": "2026-12-23T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1799,59 +1799,6 @@
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
    }
   },
-  "cityclub:le-noel-dernest-et-celestine": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "le-noel-dernest-et-celestine",
-    "titre": "Le Noël d’Ernest et Célestine",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
-    "age_min": 6.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "1h11",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-22T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=f2c67282-19bd-41b1-b92e-0beccc0d388d"
-     },
-     {
-      "debut": "2026-12-24T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=7ac20c71-132f-491c-afa1-57ec6290a12c"
-     },
-     {
-      "debut": "2026-12-26T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=8b928dee-0fd1-4e17-8286-0e8a2d9e7ddf"
-     },
-     {
-      "debut": "2026-12-27T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=57975439-33c2-49f1-bc91-dbcb5b1815a2"
-     }
-    ],
-    "cle": "cityclub:le-noel-dernest-et-celestine"
-   }
-  },
   "cityclub:pat-et-mat-mission-noel": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1889,6 +1836,52 @@
      }
     ],
     "cle": "cityclub:pat-et-mat-mission-noel"
+   }
+  },
+  "cityclub:le-noel-dernest-et-celestine": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-noel-dernest-et-celestine",
+    "titre": "Le Noël d’Ernest et Célestine",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h11",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-24T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=7ac20c71-132f-491c-afa1-57ec6290a12c"
+     },
+     {
+      "debut": "2026-12-26T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=8b928dee-0fd1-4e17-8286-0e8a2d9e7ddf"
+     },
+     {
+      "debut": "2026-12-27T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=57975439-33c2-49f1-bc91-dbcb5b1815a2"
+     }
+    ],
+    "cle": "cityclub:le-noel-dernest-et-celestine"
    }
   },
   "cityclub:le-poisson-arc-en-ciel": {
