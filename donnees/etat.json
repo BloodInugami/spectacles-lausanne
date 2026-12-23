@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T07:01",
+ "maj": "2026-12-23T10:25",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -266,16 +266,10 @@
    }
   }
  },
- "liberations": [
-  {
-   "cle": "petit-theatre:le-dernier-yeti",
-   "debut": "2026-12-26T14:00:00",
-   "detecte": "2026-12-22"
-  }
- ],
+ "liberations": [],
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
-   "statut": "ouvert",
+   "statut": "complet",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "petit-theatre",
@@ -402,8 +396,8 @@
      },
      {
       "debut": "2026-12-26T14:00:00",
-      "statut": "dispo",
-      "places": 1,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      },
@@ -702,7 +696,7 @@
      {
       "debut": "2027-03-02T19:00:00",
       "statut": "dispo",
-      "places": 27,
+      "places": 23,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
