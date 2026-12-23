@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T14:27",
+ "maj": "2026-12-23T17:24",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1104,38 +1104,6 @@
      }
     ],
     "cle": "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole"
-   }
-  },
-  "leprogramme:unairdefamillehemu@bcvconcerthall": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "leprogramme",
-    "ident": "unairdefamillehemu@bcvconcerthall",
-    "titre": "Un air de famille | HEMU",
-    "lieu": "BCV Concert Hall",
-    "url": "https://vd.leprogramme.ch/concerts/un-air-de-famille-hemu/lausanne/bcv-concert-hall//spectacle-enfants/",
-    "age_min": 8.0,
-    "age_max": 10.0,
-    "periode": "Le 23 Décembre 2026 à 17:00",
-    "duree": "",
-    "ouverture": "",
-    "billetterie": "https://infomaniak.events/fr-ch/concerts/un-air-de-famille/363923d1-14a9-4be9-9c76-01fec2578b00/events/399433",
-    "prix_adulte": null,
-    "prix_enfant": null,
-    "prix_texte": "de 5 à 15 CHF",
-    "image": "https://vd.leprogramme.ch/files/events/slider_image/2026-11-13-095339/1794556419.jpg",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-23T17:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://infomaniak.events/fr-ch/concerts/un-air-de-famille/363923d1-14a9-4be9-9c76-01fec2578b00/events/399433"
-     }
-    ],
-    "cle": "leprogramme:unairdefamillehemu@bcvconcerthall"
    }
   },
   "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon": {
