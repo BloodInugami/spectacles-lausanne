@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T19:24",
+ "maj": "2026-12-23T21:25",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -999,7 +999,7 @@
      {
       "debut": "2027-01-24T11:00:00",
       "statut": "dispo",
-      "places": 76,
+      "places": 73,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
      },
@@ -1052,7 +1052,7 @@
      {
       "debut": "2027-03-07T11:00:00",
       "statut": "dispo",
-      "places": 161,
+      "places": 158,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831299-la-chance"
      },
