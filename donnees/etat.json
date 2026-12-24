@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T09:26",
+ "maj": "2026-12-24T11:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -266,10 +266,16 @@
    }
   }
  },
- "liberations": [],
+ "liberations": [
+  {
+   "cle": "petit-theatre:le-dernier-yeti",
+   "debut": "2026-12-26T17:00:00",
+   "detecte": "2026-12-24"
+  }
+ ],
  "spectacles": {
   "petit-theatre:le-dernier-yeti": {
-   "statut": "complet",
+   "statut": "ouvert",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "petit-theatre",
@@ -403,8 +409,8 @@
      },
      {
       "debut": "2026-12-26T17:00:00",
-      "statut": "complet",
-      "places": null,
+      "statut": "dispo",
+      "places": 2,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      },
