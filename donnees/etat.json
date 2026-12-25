@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T07:01",
+ "maj": "2026-12-25T09:51",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -79,8 +79,8 @@
  ],
  "erreurs": {},
  "navigateur": {
-  "maj": "2026-12-22T07:02",
-  "verifie": "2026-12-22T07:02",
+  "maj": "2026-12-25T09:51",
+  "verifie": "2026-12-25T09:51",
   "resultats": {
    "https://arsenic.ch/spectacle/primala-casse-junk-food": {
     "reps": [
