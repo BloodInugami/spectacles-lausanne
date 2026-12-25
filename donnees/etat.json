@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T22:23",
+ "maj": "2026-12-25T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1782,13 +1782,6 @@
     "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6d6353e2-4d8b-4573-9aa8-6a7d921bf064.webp&w=480&fit=outside&we&q=80",
     "genre": "cinema",
     "representations": [
-     {
-      "debut": "2026-12-24T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=7ac20c71-132f-491c-afa1-57ec6290a12c"
-     },
      {
       "debut": "2026-12-26T15:00:00",
       "statut": "dispo",
