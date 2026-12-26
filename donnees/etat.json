@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T17:27",
+ "maj": "2026-12-26T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -629,7 +629,7 @@
      {
       "debut": "2027-02-27T11:00:00",
       "statut": "dispo",
-      "places": 17,
+      "places": 15,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
      },
@@ -731,7 +731,7 @@
      {
       "debut": "2027-03-07T11:00:00",
       "statut": "dispo",
-      "places": 3,
+      "places": 1,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
