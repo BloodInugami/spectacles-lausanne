@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T19:23",
+ "maj": "2026-12-26T22:25",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -717,7 +717,7 @@
      {
       "debut": "2027-03-06T14:00:00",
       "statut": "dispo",
-      "places": 9,
+      "places": 7,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -953,7 +953,7 @@
      {
       "debut": "2027-01-17T11:00:00",
       "statut": "dispo",
-      "places": 78,
+      "places": 76,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
      },
