@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:27",
+ "maj": "2026-12-26T15:24",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -629,7 +629,7 @@
      {
       "debut": "2027-02-27T11:00:00",
       "statut": "dispo",
-      "places": 15,
+      "places": 13,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
      },
@@ -946,7 +946,7 @@
      {
       "debut": "2027-01-16T17:00:00",
       "statut": "dispo",
-      "places": 72,
+      "places": 70,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
      },
