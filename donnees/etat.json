@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T22:25",
+ "maj": "2026-12-27T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1783,13 +1783,6 @@
     "genre": "cinema",
     "representations": [
      {
-      "debut": "2026-12-26T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-noel-dernest-et-celestine/?seance=8b928dee-0fd1-4e17-8286-0e8a2d9e7ddf"
-     },
-     {
       "debut": "2026-12-27T11:00:00",
       "statut": "dispo",
       "places": null,
@@ -2651,45 +2644,6 @@
      }
     ],
     "cle": "cityclub:patouille-et-momo-les-contes-de-la-foret"
-   }
-  },
-  "cinematheque:shrek": {
-   "statut": "a_verifier",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cinematheque",
-    "ident": "shrek",
-    "titre": "Shrek",
-    "lieu": "Cinémathèque (Capitole)",
-    "url": "https://live.cinematheque.ch/films/shrek",
-    "age_min": 7.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "90 min",
-    "ouverture": "",
-    "billetterie": "https://live.cinematheque.ch/films/shrek",
-    "prix_adulte": 15.0,
-    "prix_enfant": 7.0,
-    "prix_texte": "",
-    "image": "https://live.cinematheque.ch/pictures/af51264dbc6e94ca79440943757867a2.jpg",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-13T15:00:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://live.cinematheque.ch/films/shrek"
-     },
-     {
-      "debut": "2026-12-27T15:00:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://live.cinematheque.ch/films/shrek"
-     }
-    ],
-    "cle": "cinematheque:shrek"
    }
   },
   "cinematheque:le-roi-lion-version-francaise": {
