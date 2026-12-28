@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T07:01",
+ "maj": "2026-12-28T13:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -680,7 +680,7 @@
      {
       "debut": "2027-02-27T11:00:00",
       "statut": "dispo",
-      "places": 13,
+      "places": 9,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
      },
@@ -1057,7 +1057,7 @@
      {
       "debut": "2027-01-24T15:00:00",
       "statut": "dispo",
-      "places": 84,
+      "places": 82,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
      }
