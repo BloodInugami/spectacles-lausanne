@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T18:26",
+ "maj": "2026-12-28T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -1116,45 +1116,6 @@
      }
     ],
     "cle": "marionnettes:la-chance"
-   }
-  },
-  "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole": {
-   "statut": "a_verifier",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "leprogramme",
-    "ident": "lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole",
-    "titre": "La Petite Charlotte fait son cirque | Henri Dès - Sébastien Soldevila",
-    "lieu": "Salle Métropole",
-    "url": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/",
-    "age_min": 4.0,
-    "age_max": null,
-    "periode": "Du 18 au 27 Décembre 2026",
-    "duree": "",
-    "ouverture": "",
-    "billetterie": "https://www.ticketcorner.ch/artist/la-petite-charlotte-fait-son-cirque/?affiliate=LMB#calendar-start=2026-12",
-    "prix_adulte": null,
-    "prix_enfant": null,
-    "prix_texte": "de 47 à 78 CHF",
-    "image": "",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-18T23:59:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/"
-     },
-     {
-      "debut": "2026-12-27T23:59:00",
-      "statut": "inconnu",
-      "places": null,
-      "niveau": null,
-      "lien": "https://vd.leprogramme.ch/concerts/la-petite-charlotte-fait-son-cirque-henri-des-sebastien-soldevila/lausanne/salle-metropole//spectacle-enfants/"
-     }
-    ],
-    "cle": "leprogramme:lapetitecharlottefaitsoncirquehenridessebastiensoldevila@sallemetropole"
    }
   },
   "leprogramme:lecarnavaldesanimauxsaintsaenslesvariationsmusicales@casinodemontbenon": {
