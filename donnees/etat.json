@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T20:24",
+ "maj": "2026-12-29T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -79,8 +79,8 @@
  ],
  "erreurs": {},
  "navigateur": {
-  "maj": "2026-12-25T09:51",
-  "verifie": "2026-12-25T09:51",
+  "maj": "2026-12-29T07:01",
+  "verifie": "2026-12-29T07:01",
   "resultats": {
    "https://arsenic.ch/spectacle/primala-casse-junk-food": {
     "reps": [
@@ -775,7 +775,7 @@
      {
       "debut": "2027-03-06T17:30:00",
       "statut": "dispo",
-      "places": 6,
+      "places": 1,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -1773,101 +1773,6 @@
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
    }
   },
-  "cityclub:le-poisson-arc-en-ciel": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "le-poisson-arc-en-ciel",
-    "titre": "Le Poisson Arc-en-ciel",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
-    "age_min": 6.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "1h09",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6e776e07-dd6a-4255-9d00-29482fd279e8.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-28T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=e60af15c-025f-4029-82d0-68998d4883b4"
-     },
-     {
-      "debut": "2026-12-31T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=899067ee-502f-4742-9f6e-b47a0e8151e2"
-     },
-     {
-      "debut": "2027-01-01T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=00047ff0-4602-4038-8091-b629fdfeff5c"
-     },
-     {
-      "debut": "2027-01-03T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=5abf60db-1d84-462b-aee9-20c1eba7cac3"
-     },
-     {
-      "debut": "2027-01-05T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=83185dcd-e98a-46b8-a01c-54e75dd1675c"
-     },
-     {
-      "debut": "2027-01-08T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=a7f22579-11bc-4f7f-83b7-baf0f18b40fb"
-     },
-     {
-      "debut": "2027-01-10T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=046fe474-28ae-470c-81e0-a2189bc21009"
-     },
-     {
-      "debut": "2027-01-17T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=c32a0f73-d8bc-4ac5-bffa-2db57cd6b27e"
-     },
-     {
-      "debut": "2027-01-20T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=fb86163a-c220-4222-bf35-6d283645583e"
-     },
-     {
-      "debut": "2027-01-24T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=21cdd57d-fa48-415d-8243-a404482d99b0"
-     }
-    ],
-    "cle": "cityclub:le-poisson-arc-en-ciel"
-   }
-  },
   "cityclub:joyeuse-jungle": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1947,6 +1852,94 @@
      }
     ],
     "cle": "cityclub:joyeuse-jungle"
+   }
+  },
+  "cityclub:le-poisson-arc-en-ciel": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "le-poisson-arc-en-ciel",
+    "titre": "Le Poisson Arc-en-ciel",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h09",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2F6e776e07-dd6a-4255-9d00-29482fd279e8.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2026-12-31T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=899067ee-502f-4742-9f6e-b47a0e8151e2"
+     },
+     {
+      "debut": "2027-01-01T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=00047ff0-4602-4038-8091-b629fdfeff5c"
+     },
+     {
+      "debut": "2027-01-03T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=5abf60db-1d84-462b-aee9-20c1eba7cac3"
+     },
+     {
+      "debut": "2027-01-05T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=83185dcd-e98a-46b8-a01c-54e75dd1675c"
+     },
+     {
+      "debut": "2027-01-08T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=a7f22579-11bc-4f7f-83b7-baf0f18b40fb"
+     },
+     {
+      "debut": "2027-01-10T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=046fe474-28ae-470c-81e0-a2189bc21009"
+     },
+     {
+      "debut": "2027-01-17T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=c32a0f73-d8bc-4ac5-bffa-2db57cd6b27e"
+     },
+     {
+      "debut": "2027-01-20T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=fb86163a-c220-4222-bf35-6d283645583e"
+     },
+     {
+      "debut": "2027-01-24T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/le-poisson-arc-en-ciel/?seance=21cdd57d-fa48-415d-8243-a404482d99b0"
+     }
+    ],
+    "cle": "cityclub:le-poisson-arc-en-ciel"
    }
   },
   "cityclub:houdini": {
