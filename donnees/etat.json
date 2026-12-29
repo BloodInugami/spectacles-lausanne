@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T09:26",
+ "maj": "2026-12-29T10:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -529,7 +529,7 @@
      {
       "debut": "2027-01-27T17:00:00",
       "statut": "dispo",
-      "places": 17,
+      "places": 14,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      },
@@ -781,8 +781,8 @@
      },
      {
       "debut": "2027-03-07T11:00:00",
-      "statut": "dispo",
-      "places": 1,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/fusees-au-tkm/"
      },
@@ -997,7 +997,7 @@
      {
       "debut": "2027-01-16T17:00:00",
       "statut": "dispo",
-      "places": 63,
+      "places": 65,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
      },
@@ -1050,7 +1050,7 @@
      {
       "debut": "2027-01-24T11:00:00",
       "statut": "dispo",
-      "places": 73,
+      "places": 71,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831292-un-ocean-damour"
      },
