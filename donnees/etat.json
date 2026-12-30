@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:01",
+ "maj": "2026-12-30T09:27",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -543,14 +543,14 @@
      {
       "debut": "2027-01-30T17:00:00",
       "statut": "dispo",
-      "places": 10,
+      "places": 6,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      },
      {
       "debut": "2027-01-31T14:00:00",
       "statut": "dispo",
-      "places": 14,
+      "places": 10,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      },
