@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T13:24",
+ "maj": "2026-12-30T15:24",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -502,7 +502,7 @@
      {
       "debut": "2026-12-31T21:00:00",
       "statut": "dispo",
-      "places": 6,
+      "places": 3,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
      }
