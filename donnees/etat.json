@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T22:27",
+ "maj": "2026-12-30T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -543,7 +543,7 @@
      {
       "debut": "2027-01-30T17:00:00",
       "statut": "dispo",
-      "places": 14,
+      "places": 10,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/degueu/"
      },
@@ -997,7 +997,7 @@
      {
       "debut": "2027-01-16T17:00:00",
       "statut": "dispo",
-      "places": 63,
+      "places": 61,
       "niveau": null,
       "lien": "https://billetterie-marionnettes-lausanne.mapado.com/event/831285-nosferatu"
      },
