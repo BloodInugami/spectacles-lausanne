@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T17:26",
+ "maj": "2026-12-31T07:01",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -319,192 +319,6 @@
   }
  ],
  "spectacles": {
-  "petit-theatre:le-dernier-yeti": {
-   "statut": "complet",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "petit-theatre",
-    "ident": "le-dernier-yeti",
-    "titre": "Le Dernier Yéti",
-    "lieu": "Petit Théâtre",
-    "url": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/",
-    "age_min": 6.0,
-    "age_max": null,
-    "periode": "Du 2 décembre au 31 décembre 2026",
-    "duree": "65 minutes environ",
-    "ouverture": "",
-    "billetterie": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/",
-    "prix_adulte": 15.0,
-    "prix_enfant": 15.0,
-    "prix_texte": "",
-    "image": "https://lepetittheatre.ch/wp-content/uploads/2026/11/LPT-26-27-LE-DERNIER-YETI-photo-2-©-Philippe-Pache-web-scaled-e1796048027574.jpg",
-    "genre": "spectacle",
-    "representations": [
-     {
-      "debut": "2026-12-02T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-05T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-05T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-06T11:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-06T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-09T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-12T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-12T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-13T11:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-13T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-16T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-19T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-19T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-20T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-23T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-26T14:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-26T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-27T11:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-27T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-29T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-30T15:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-31T17:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     },
-     {
-      "debut": "2026-12-31T21:00:00",
-      "statut": "complet",
-      "places": null,
-      "niveau": null,
-      "lien": "https://lepetittheatre.ch/spectacle/le-dernier-yeti/"
-     }
-    ],
-    "cle": "petit-theatre:le-dernier-yeti"
-   }
-  },
   "petit-theatre:degueu": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1773,87 +1587,6 @@
     "cle": "leprogramme:onconnaitpasencorelachansonversionjeunepublicpaulberrocalrenauddelayborisdegex@cpo"
    }
   },
-  "cityclub:joyeuse-jungle": {
-   "statut": "ouvert",
-   "premier_vu": "2026-12-12",
-   "donnees": {
-    "source": "cityclub",
-    "ident": "joyeuse-jungle",
-    "titre": "Joyeuse Jungle !",
-    "lieu": "CityClub Pully",
-    "url": "https://cityclubpully.ch/events/joyeuse-jungle/",
-    "age_min": 6.0,
-    "age_max": null,
-    "periode": "",
-    "duree": "1h10",
-    "ouverture": "",
-    "billetterie": "https://cityclubpully.ch/events/joyeuse-jungle/",
-    "prix_adulte": 10.0,
-    "prix_enfant": 10.0,
-    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
-    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fdee721cb-4977-41b9-a46a-9c726bf66b2f.webp&w=480&fit=outside&we&q=80",
-    "genre": "cinema",
-    "representations": [
-     {
-      "debut": "2026-12-30T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=a2e15b03-c333-44b9-a3ba-377dc11dc090"
-     },
-     {
-      "debut": "2027-01-02T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=b2cea5cc-513b-4daa-a2dc-9d71984be38e"
-     },
-     {
-      "debut": "2027-01-03T14:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=459e4fab-9ca3-42b9-97a3-8edd717ce8b2"
-     },
-     {
-      "debut": "2027-01-06T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=5d51f1bf-d36c-4d9c-9927-c2b8565a1a3d"
-     },
-     {
-      "debut": "2027-01-09T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=6e48e48b-2ffd-4fbf-8dd5-4ec271768bd6"
-     },
-     {
-      "debut": "2027-01-10T14:30:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=58285f5c-04ef-4f34-9916-088290317ea6"
-     },
-     {
-      "debut": "2027-01-24T11:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=d86d597f-2c31-4643-9503-81c52519b4f3"
-     },
-     {
-      "debut": "2027-01-27T15:00:00",
-      "statut": "dispo",
-      "places": null,
-      "niveau": null,
-      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=99346908-c9cd-4c63-98f8-869fe53a69cb"
-     }
-    ],
-    "cle": "cityclub:joyeuse-jungle"
-   }
-  },
   "cityclub:le-poisson-arc-en-ciel": {
    "statut": "ouvert",
    "premier_vu": "2026-12-12",
@@ -1940,6 +1673,80 @@
      }
     ],
     "cle": "cityclub:le-poisson-arc-en-ciel"
+   }
+  },
+  "cityclub:joyeuse-jungle": {
+   "statut": "ouvert",
+   "premier_vu": "2026-12-12",
+   "donnees": {
+    "source": "cityclub",
+    "ident": "joyeuse-jungle",
+    "titre": "Joyeuse Jungle !",
+    "lieu": "CityClub Pully",
+    "url": "https://cityclubpully.ch/events/joyeuse-jungle/",
+    "age_min": 6.0,
+    "age_max": null,
+    "periode": "",
+    "duree": "1h10",
+    "ouverture": "",
+    "billetterie": "https://cityclubpully.ch/events/joyeuse-jungle/",
+    "prix_adulte": 10.0,
+    "prix_enfant": 10.0,
+    "prix_texte": "10 CHF par entrée, 5 CHF dès le deuxième enfant",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi-kronos.ticketack.com%2Fposters%2Fdee721cb-4977-41b9-a46a-9c726bf66b2f.webp&w=480&fit=outside&we&q=80",
+    "genre": "cinema",
+    "representations": [
+     {
+      "debut": "2027-01-02T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=b2cea5cc-513b-4daa-a2dc-9d71984be38e"
+     },
+     {
+      "debut": "2027-01-03T14:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=459e4fab-9ca3-42b9-97a3-8edd717ce8b2"
+     },
+     {
+      "debut": "2027-01-06T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=5d51f1bf-d36c-4d9c-9927-c2b8565a1a3d"
+     },
+     {
+      "debut": "2027-01-09T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=6e48e48b-2ffd-4fbf-8dd5-4ec271768bd6"
+     },
+     {
+      "debut": "2027-01-10T14:30:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=58285f5c-04ef-4f34-9916-088290317ea6"
+     },
+     {
+      "debut": "2027-01-24T11:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=d86d597f-2c31-4643-9503-81c52519b4f3"
+     },
+     {
+      "debut": "2027-01-27T15:00:00",
+      "statut": "dispo",
+      "places": null,
+      "niveau": null,
+      "lien": "https://cityclubpully.ch/events/joyeuse-jungle/?seance=99346908-c9cd-4c63-98f8-869fe53a69cb"
+     }
+    ],
+    "cle": "cityclub:joyeuse-jungle"
    }
   },
   "cityclub:houdini": {
