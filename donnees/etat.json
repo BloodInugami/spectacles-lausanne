@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T07:01",
+ "maj": "2027-01-01T18:28",
  "vus": [
   "cinematheque:le-poisson-arc-en-ciel",
   "cinematheque:le-roi-lion",
@@ -415,7 +415,7 @@
    }
   },
   "petit-theatre:nos-jours-de-fetes": {
-   "statut": "ouvert",
+   "statut": "complet",
    "premier_vu": "2026-12-12",
    "donnees": {
     "source": "petit-theatre",
@@ -493,8 +493,8 @@
      },
      {
       "debut": "2027-02-27T11:00:00",
-      "statut": "dispo",
-      "places": 3,
+      "statut": "complet",
+      "places": null,
       "niveau": null,
       "lien": "https://lepetittheatre.ch/spectacle/nos-jours-de-fetes/"
      },
